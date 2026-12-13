@@ -1,0 +1,138 @@
+@prefix vsd: <urn:vsd-kakao:> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+vsd:ontology a owl:Ontology ; rdfs:label "Ontologi operasional VSD kakao"@id ; owl:versionInfo "1.0.0" .
+
+vsd:VSDResource a owl:Class ; rdfs:label "VSDResource" ; rdfs:comment "Kelas dasar semua sumber daya paket; setiap simpul mempunyai uri unik."@id .
+
+vsd:Dataset a owl:Class ; rdfs:label "Dataset" ; rdfs:comment "Versi korpus yang menjadi batas administrasi dan ruang lingkup data."@id ; rdfs:subClassOf vsd:VSDResource .
+
+vsd:Source a owl:Class ; rdfs:label "Source" ; rdfs:comment "Publikasi, pedoman, basis data, atau koreksi yang dirujuk."@id ; rdfs:subClassOf vsd:VSDResource .
+
+vsd:TextChunk a owl:Class ; rdfs:label "TextChunk" ; rdfs:comment "Potongan teks bahasa Indonesia beserta konteks dan penunjuk sumber."@id ; rdfs:subClassOf vsd:VSDResource .
+
+vsd:Claim a owl:Class ; rdfs:label "Claim" ; rdfs:comment "Satu pernyataan terarah yang dikurasi dari teks, lengkap dengan jenis bukti dan batas penerapannya."@id ; rdfs:subClassOf vsd:VSDResource .
+
+vsd:Entity a owl:Class ; rdfs:label "Entity" ; rdfs:comment "Entitas domain yang dapat menjadi subjek atau objek klaim."@id ; rdfs:subClassOf vsd:VSDResource .
+
+vsd:Disease a owl:Class ; rdfs:label "Disease" ; rdfs:comment "Penyakit atau sindrom yang dibedakan dari organisme penyebabnya."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:Organism a owl:Class ; rdfs:label "Organism" ; rdfs:comment "Organisme biologis dalam konteks tanaman, jamur, atau isolat penelitian."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:HostPlant a owl:Class ; rdfs:label "HostPlant" ; rdfs:comment "Takson tanaman inang, dalam paket ini Theobroma cacao."@id ; rdfs:subClassOf vsd:Organism .
+
+vsd:Pathogen a owl:Class ; rdfs:label "Pathogen" ; rdfs:comment "Organisme yang memiliki bukti sebagai penyebab penyakit tertentu; label ini tidak selalu berarti penyebab VSD."@id ; rdfs:subClassOf vsd:Organism .
+
+vsd:AssociatedFungus a owl:Class ; rdfs:label "AssociatedFungus" ; rdfs:comment "Jamur yang ditemukan pada tanaman bergejala tanpa klaim patogenisitas yang telah dipastikan."@id ; rdfs:subClassOf vsd:Organism .
+
+vsd:BiocontrolAgent a owl:Class ; rdfs:label "BiocontrolAgent" ; rdfs:comment "Organisme yang digunakan dalam penelitian pengendalian hayati."@id ; rdfs:subClassOf vsd:Organism .
+
+vsd:Isolate a owl:Class ; rdfs:label "Isolate" ; rdfs:comment "Isolat penelitian yang dibedakan dari takson spesiesnya."@id ; rdfs:subClassOf vsd:Organism .
+
+vsd:Taxon a owl:Class ; rdfs:label "Taxon" ; rdfs:comment "Kelompok taksonomi di atas tingkat spesies yang diperlukan dalam penamaan."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:PlantPart a owl:Class ; rdfs:label "PlantPart" ; rdfs:comment "Organ atau jaringan tanaman, termasuk bagian yang berperan sebagai batang atas atau bawah."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:PlantMaterial a owl:Class ; rdfs:label "PlantMaterial" ; rdfs:comment "Bahan tanaman atau kelompok bahan uji, misalnya bibit, biji, dan entres."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:Symptom a owl:Class ; rdfs:label "Symptom" ; rdfs:comment "Gejala atau respons tampak, termasuk perubahan warna dan fitotoksisitas."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:EnvironmentalFactor a owl:Class ; rdfs:label "EnvironmentalFactor" ; rdfs:comment "Faktor lingkungan yang diamati atau diajukan sebagai penjelas."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:Propagule a owl:Class ; rdfs:label "Propagule" ; rdfs:comment "Unit penyebaran biologis, dalam paket ini basidiospora."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:DetectionMethod a owl:Class ; rdfs:label "DetectionMethod" ; rdfs:comment "Metode pengamatan atau identifikasi patogen."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:Intervention a owl:Class ; rdfs:label "Intervention" ; rdfs:comment "Tindakan, bahan, atau kombinasi perlakuan pengelolaan yang dibahas sumber."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:Place a owl:Class ; rdfs:label "Place" ; rdfs:comment "Lokasi geografis dengan tingkat rincian sesuai sumber."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:Cultivar a owl:Class ; rdfs:label "Cultivar" ; rdfs:comment "Klon atau genotipe kakao bernama yang digunakan dalam penelitian."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:GeneticFeature a owl:Class ; rdfs:label "GeneticFeature" ; rdfs:comment "Genom, kelompok gen, atau lokus yang dibahas penelitian genetika."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:ResearchMetric a owl:Class ; rdfs:label "ResearchMetric" ; rdfs:comment "Jenis ukuran penelitian; nilainya disimpan pada Claim dengan unit dan konteks."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:Trait a owl:Class ; rdfs:label "Trait" ; rdfs:comment "Sifat tanaman seperti ketahanan terhadap VSD."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:Process a owl:Class ; rdfs:label "Process" ; rdfs:comment "Proses yang menghubungkan bahan atau organisme, misalnya perpindahan bahan tanam."@id ; rdfs:subClassOf vsd:Entity .
+
+vsd:AFFECTS a owl:ObjectProperty ; rdfs:domain vsd:Disease ; rdfs:range vsd:HostPlant ; rdfs:comment "Penyakit dilaporkan pada tanaman inang."@id .
+
+vsd:CAUSED_BY a owl:ObjectProperty ; rdfs:domain vsd:Disease ; rdfs:range vsd:Pathogen ; rdfs:comment "Identitas penyebab yang didukung sumber."@id .
+
+vsd:COLONIZES a owl:ObjectProperty ; rdfs:domain vsd:Organism ; rdfs:range vsd:PlantPart ; rdfs:comment "Kolonisasi jaringan yang diamati."@id .
+
+vsd:PENETRATES a owl:ObjectProperty ; rdfs:domain vsd:Pathogen ; rdfs:range vsd:PlantPart ; rdfs:comment "Penetrasi jaringan yang ditunjukkan penelitian."@id .
+
+vsd:DISPERSED_BY a owl:ObjectProperty ; rdfs:domain vsd:Propagule ; rdfs:range vsd:EnvironmentalFactor ; rdfs:comment "Faktor pembawa propagul."@id .
+
+vsd:REQUIRES_FOR_GERMINATION a owl:ObjectProperty ; rdfs:domain vsd:Propagule ; rdfs:range vsd:EnvironmentalFactor ; rdfs:comment "Kondisi yang diperlukan bagi perkecambahan."@id .
+
+vsd:HAS_SYMPTOM a owl:ObjectProperty ; rdfs:domain vsd:Disease ; rdfs:range vsd:Symptom ; rdfs:comment "Gejala yang dilaporkan; tidak berarti gejala selalu spesifik."@id .
+
+vsd:DETECTS a owl:ObjectProperty ; rdfs:domain vsd:DetectionMethod ; rdfs:range vsd:Pathogen ; rdfs:comment "Metode mendeteksi organisme dalam konteks sumber."@id .
+
+vsd:ASSOCIATED_WITH a owl:ObjectProperty ; rdfs:domain vsd:AssociatedFungus ; rdfs:range vsd:PlantMaterial ; rdfs:comment "Asosiasi tanpa penetapan sebab penyakit."@id .
+
+vsd:REPORTED_IN a owl:ObjectProperty ; rdfs:domain vsd:Disease ; rdfs:range vsd:Place ; rdfs:comment "Penyakit dilaporkan di lokasi dan waktu sumber."@id .
+
+vsd:HAS_MEASUREMENT a owl:ObjectProperty ; rdfs:domain vsd:Entity ; rdfs:range vsd:ResearchMetric ; rdfs:comment "Pengukuran penelitian dengan nilai, unit, populasi, dan waktu pada Claim."@id .
+
+vsd:RECOMMENDED_FOR a owl:ObjectProperty ; rdfs:domain vsd:Intervention ; rdfs:range vsd:Disease ; rdfs:comment "Anjuran sumber, terpisah dari uji efikasi."@id .
+
+vsd:SHOWED_RESISTANCE_TO a owl:ObjectProperty ; rdfs:domain vsd:Cultivar ; rdfs:range vsd:Disease ; rdfs:comment "Ketahanan relatif dalam percobaan, bukan imunitas."@id .
+
+vsd:HAS_PARENT a owl:ObjectProperty ; rdfs:domain vsd:Cultivar ; rdfs:range vsd:Cultivar ; rdfs:comment "Tetua yang disebutkan pada sumber."@id .
+
+vsd:MORE_SUSCEPTIBLE_TO a owl:ObjectProperty ; rdfs:domain vsd:Cultivar ; rdfs:range vsd:Disease ; rdfs:comment "Kerentanan relatif pada percobaan tertentu."@id .
+
+vsd:NO_SIGNIFICANT_REDUCTION_FOR a owl:ObjectProperty ; rdfs:domain vsd:Cultivar ; rdfs:range vsd:Disease ; rdfs:comment "Tidak ada penurunan signifikan dalam kombinasi batang bawah/atas yang diuji."@id .
+
+vsd:DECREASED_WITH a owl:ObjectProperty ; rdfs:domain vsd:Symptom ; rdfs:range vsd:EnvironmentalFactor ; rdfs:comment "Asosiasi penurunan kejadian gejala dengan faktor lingkungan."@id .
+
+vsd:HYPOTHESIZED_TO_INFLUENCE a owl:ObjectProperty ; rdfs:domain vsd:EnvironmentalFactor ; rdfs:range vsd:Symptom ; rdfs:comment "Penjelasan yang masih berupa hipotesis penulis."@id .
+
+vsd:REDUCED_SEVERITY_OF a owl:ObjectProperty ; rdfs:domain vsd:Intervention ; rdfs:range vsd:Disease ; rdfs:comment "Penekanan intensitas relatif terhadap kontrol dalam penelitian."@id .
+
+vsd:REDUCED_INCIDENCE_OF a owl:ObjectProperty ; rdfs:domain vsd:Intervention ; rdfs:range vsd:Disease ; rdfs:comment "Penurunan kejadian dalam penelitian; angka efikasi diberi konteks."@id .
+
+vsd:NO_CONTROL_OBSERVED_FOR a owl:ObjectProperty ; rdfs:domain vsd:Intervention ; rdfs:range vsd:Disease ; rdfs:comment "Metode tidak memberi pengendalian pada percobaan yang dirujuk."@id .
+
+vsd:NO_CURATIVE_EFFECT_FOR a owl:ObjectProperty ; rdfs:domain vsd:Intervention ; rdfs:range vsd:Disease ; rdfs:comment "Tidak ditemukan efek kuratif dalam percobaan."@id .
+
+vsd:CAN_CAUSE a owl:ObjectProperty ; rdfs:domain vsd:Intervention ; rdfs:range vsd:Symptom ; rdfs:comment "Efek yang mungkin terjadi dan diamati pada perlakuan penelitian."@id .
+
+vsd:CAN_CARRY a owl:ObjectProperty ; rdfs:domain vsd:PlantMaterial ; rdfs:range vsd:Pathogen ; rdfs:comment "Bahan tanaman dapat membawa patogen menurut pedoman."@id .
+
+vsd:TRANSMISSION_NOT_DEMONSTRATED_FOR a owl:ObjectProperty ; rdfs:domain vsd:PlantMaterial ; rdfs:range vsd:Disease ; rdfs:comment "Penularan belum didemonstrasikan; bukan bukti bahwa peluangnya mutlak nol."@id .
+
+vsd:NEAR_QTL a owl:ObjectProperty ; rdfs:domain vsd:GeneticFeature ; rdfs:range vsd:GeneticFeature ; rdfs:comment "Kedekatan genomik dengan QTL; bukan validasi fungsi."@id .
+
+vsd:STUDIED_FOR a owl:ObjectProperty ; rdfs:domain vsd:GeneticFeature ; rdfs:range vsd:Trait ; rdfs:comment "Fitur genom ditelaah terkait sifat."@id .
+
+vsd:ISOLATE_OF a owl:ObjectProperty ; rdfs:domain vsd:Isolate ; rdfs:range vsd:Pathogen ; rdfs:comment "Identitas spesies isolat penelitian."@id .
+
+vsd:INDUCED_SYMPTOM a owl:ObjectProperty ; rdfs:domain vsd:Isolate ; rdfs:range vsd:Symptom ; rdfs:comment "Gejala yang muncul pada percobaan inokulasi."@id .
+
+vsd:NOT_SAME_AS a owl:ObjectProperty ; rdfs:domain vsd:Pathogen ; rdfs:range vsd:Pathogen ; rdfs:comment "Dua organisme dipertahankan berbeda saat normalisasi."@id .
+
+vsd:CONTAINS a owl:ObjectProperty ; rdfs:domain vsd:Dataset ; rdfs:range vsd:VSDResource ; rdfs:comment "Anggota versi dataset ini."@id .
+
+vsd:NAMING_SUPPORTED_BY a owl:ObjectProperty ; rdfs:domain vsd:Entity ; rdfs:range vsd:Source ; rdfs:comment "Sumber yang mendukung identitas atau normalisasi nama entitas."@id .
+
+vsd:CITES a owl:ObjectProperty ; rdfs:domain [ a owl:Class ; owl:unionOf ( vsd:TextChunk vsd:Claim ) ] ; rdfs:range vsd:Source ; rdfs:comment "Sumber yang mendukung teks parafrasa. Sumber pendukung langsung untuk klaim."@id .
+
+vsd:MENTIONS a owl:ObjectProperty ; rdfs:domain vsd:TextChunk ; rdfs:range vsd:VSDResource ; rdfs:comment "Entitas atau publikasi yang disebut potongan teks."@id .
+
+vsd:SUPPORTED_BY a owl:ObjectProperty ; rdfs:domain vsd:Claim ; rdfs:range vsd:TextChunk ; rdfs:comment "Teks yang mendasari klaim."@id .
+
+vsd:HAS_SUBJECT a owl:ObjectProperty ; rdfs:domain vsd:Claim ; rdfs:range vsd:Entity ; rdfs:comment "Tepat satu subjek per klaim dalam paket."@id .
+
+vsd:HAS_OBJECT a owl:ObjectProperty ; rdfs:domain vsd:Claim ; rdfs:range vsd:Entity ; rdfs:comment "Tepat satu objek per klaim dalam paket."@id .
+
+vsd:CORRECTS a owl:ObjectProperty ; rdfs:domain vsd:Source ; rdfs:range vsd:Source ; rdfs:comment "Publikasi koreksi terhadap artikel asal."@id .
+
+# Vocabulary only. Exchange Claim and provenance with instance data.
+# Bare semantic triples lose study context and uncertainty.

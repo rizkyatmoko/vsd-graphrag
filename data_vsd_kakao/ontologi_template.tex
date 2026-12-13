@@ -1,0 +1,143 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=20mm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+\usepackage[table]{xcolor}
+\usepackage{longtable,array,enumitem,fancyhdr,hyperref}
+\usepackage{xurl}
+\Urlmuskip=0mu plus 1mu\relax
+\definecolor{ink}{HTML}{16324F}
+\definecolor{teal}{HTML}{007C83}
+\definecolor{pale}{HTML}{E8F2F4}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=teal,pdftitle={Ontologi VSD Kakao untuk Neo4j Aura},pdfauthor={Korpus VSD Kakao}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{Ontologi VSD Kakao}}
+\fancyhead[R]{\small Versi 1.0.0}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.22}
+\setlist{itemsep=3pt,topsep=4pt,leftmargin=18pt}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\emergencystretch=2em
+\begin{document}
+\begin{titlepage}
+\vspace*{15mm}
+{\sffamily\color{teal}\large DATASET PENYAKIT KAKAO\par}
+\vspace{7mm}
+{\sffamily\bfseries\color{ink}\Huge Ontologi VSD Kakao\par}
+\vspace{5mm}
+{\sffamily\Large Kelas, properti, relasi, dan provenans\par}
+\vspace{3mm}
+{\large Pemetaan ke Neo4j Aura dan kosakata RDFS/OWL\par}
+\vspace{14mm}
+\colorbox{pale}{\parbox{0.91\textwidth}{\vspace{3mm}\textbf{@@COUNTS@@}\par 17 sumber ilmiah/resmi dan 39 potongan teks bahasa Indonesia.\vspace{3mm}}}\par
+\vspace{12mm}
+Versi 1.0.0\par
+Tanggal akses sumber: 30 Oktober 2026\par
+Namespace: \texttt{urn:vsd-kakao:}
+\vfill
+\textbf{Status dokumen}\par
+Ontologi operasional yang disusun untuk korpus ini. Skema mendukung penelusuran bukti, hasil penelitian dengan konteks, dan normalisasi nama. Dokumen ini tidak mengklaim sebagai standar ontologi resmi patologi tumbuhan.
+\end{titlepage}
+\tableofcontents
+\newpage
+\section{Ruang lingkup dan keputusan pemodelan}
+Korpus membahas vascular streak dieback (VSD) pada kakao: identitas patogen, gejala, penularan, sebaran, deteksi, ketahanan klon, dan penelitian pengendalian. Diagnosis pembanding mati ranting oleh Lasiodiplodia ditempatkan sebagai penyakit dan organisme berbeda. Semua sumber yang dipakai pada isi korpus dicantumkan pada bagian pustaka.
+
+Paket ini merupakan korpus awal terkurasi, bukan tinjauan sistematis atau himpunan seluruh publikasi VSD. Teks adalah parafrasa ringkas. Bagian yang tersedia dari setiap sumber dicatat, termasuk ketika yang diperiksa hanya abstrak atau teks terindeks.
+
+\textbf{Penyakit, patogen, dan inang dipisahkan.} VSD adalah Disease; Rhizoctonia theobromae adalah Pathogen; Theobroma cacao adalah HostPlant. Nama patogen pada literatur lama disimpan sebagai aliases menurut S01 dan S16. Lasiodiplodia theobromae memiliki identitas sendiri menurut S17.
+
+\textbf{Klaim memiliki konteks.} Setiap Claim memiliki subjek, predikat, objek, teks pendukung, sumber, jenis bukti, ruang lingkup, dan batas interpretasi. Hasil dari suatu klon, lokasi, tahun, atau metode tidak dipromosikan menjadi hukum umum.
+
+\section{Pertanyaan yang didukung}
+\begin{enumerate}
+\item Apa gejala VSD dan sumber yang menjelaskan tiap gejala?
+\item Nama patogen apa saja yang merujuk pada entitas yang sama?
+\item Di mana VSD kakao dilaporkan, dan pada waktu atau cakupan sumber apa?
+\item Berapa kejadian dan intensitas penyakit pada lokasi penelitian tertentu?
+\item Klon mana yang menunjukkan ketahanan, sebagai batang atas atau batang bawah?
+\item Pengendalian apa yang diuji, dengan metrik, nilai, dan waktu penilaian apa?
+\item Pernyataan mana berupa hipotesis, hasil negatif, atau anjuran pedoman?
+\item Bagaimana menelusuri suatu relasi sampai potongan teks dan pustakanya?
+\end{enumerate}
+
+\section{Arsitektur graf}
+\begin{center}
+\fbox{Entity subjek}\quad $\leftarrow$\quad\fbox{Claim}\quad $\rightarrow$\quad\fbox{Entity objek}\\[4pt]
+{\small Hubungan dari Claim: HAS\_SUBJECT dan HAS\_OBJECT}\\[9pt]
+\fbox{Claim}\quad $\rightarrow$\quad\fbox{TextChunk}\quad $\rightarrow$\quad\fbox{Source}\\[4pt]
+{\small SUPPORTED\_BY \hspace{35mm} CITES}
+\end{center}
+Relasi semantik langsung, misalnya HAS\_SYMPTOM, juga dibuat di antara entitas untuk navigasi graf. Relasi itu menunjuk kembali ke Claim melalui claim\_uri. Claim menjadi tempat utama kualifikasi dan nilai pengukuran. Relasi langsung tidak boleh ditafsirkan sebagai fakta tanpa syarat.
+
+Dataset terhubung melalui CONTAINS ke semua sumber, teks, entitas, dan klaim. Hubungan NAMING\_SUPPORTED\_BY mencatat sumber penamaan entitas. Artikel koreksi S15 terhubung ke S14 dengan CORRECTS.
+
+\section{Daftar kelas dan hierarki}
+Setiap simpul membawa label kelas paling spesifik beserta label leluhurnya. Contoh: patogen memiliki label VSDResource, Entity, Organism, dan Pathogen. Semua URI unik pada label dasar VSDResource.
+@@CLASSES@@
+
+\section{Relasi domain dan range}
+Domain dan range adalah aturan model yang diperiksa saat membangun paket. Neo4j tidak otomatis menegakkan seluruh aturan kelas hanya karena label tersedia. Pewarisan kelas berlaku: Pathogen memenuhi domain Organism.
+\subsection{Relasi semantik}
+@@SEMANTIC@@
+\subsection{Relasi provenans dan administrasi}
+@@PROVENANCE@@
+
+\section{Properti dan tipe data}
+Neo4j menyimpan STRING, INTEGER/FLOAT, BOOLEAN, dan daftar nilai primitif pada paket ini. Tidak ada peta bersarang sebagai properti. Tanggal ditulis dalam STRING ISO 8601; tahun yang tidak diketahui tidak diisi. Daftar authors kosong pada koreksi tanpa penulis berbeda makna dari tahun publikasi yang tidak tersedia.
+@@PROPERTIES@@
+
+\section{Aturan identitas, bukti, dan pengukuran}
+\begin{enumerate}
+\item Identitas global simpul menggunakan URI \texttt{urn:vsd-kakao:} dengan segmen dataset, source, chunk, entity, atau claim. ID lokal S01 dan VSD001 bukan satu namespace yang sama.
+\item Setiap Claim memiliki tepat satu HAS\_SUBJECT dan satu HAS\_OBJECT, minimal satu SUPPORTED\_BY, dan minimal satu CITES. Setiap TextChunk memiliki minimal satu CITES.
+\item Alias hanya digabung berdasarkan dukungan sumber atau variasi penulisan sederhana. Kesamaan epitet theobromae tidak menjadi aturan penggabungan organisme.
+\item Hipotesis penulis mempertahankan ketidakpastian. Asosiasi tidak diubah menjadi sebab. TRANSMISSION\_NOT\_DEMONSTRATED\_FOR tidak berarti probabilitas penularan sama dengan nol.
+\item Sumber asli tetap memakai nama patogen sesuai publikasi. Nama kanonis entitas tidak mengubah judul, bibliografi, atau riwayat tahun publikasi.
+\item Setiap angka menggunakan unit dan metric. Rentang kejadian, intensitas, efikasi relatif, jarak pemangkasan, dan heritabilitas tidak diperlakukan sebagai metrik yang dapat dipertukarkan.
+\item Tahun publikasi, tahun penelitian, urutan tahun percobaan, dan waktu setelah perlakuan disimpan terpisah. Data survei lokal tidak ditafsirkan sebagai statistik nasional.
+\item Claim hasil negatif dibatasi pada kondisi uji. Tidak signifikan bukan bukti tidak ada pengaruh pada semua kondisi. Ketahanan klon bukan imunitas.
+\item Setiap relasi semantik memiliki claim\_id. Beberapa klaim pada pasangan entitas sama dapat disimpan tanpa saling menimpa.
+\item MERGE memakai URI stabil. Pengulangan impor yang sama tidak menggandakan simpul atau relasi. Pembaruan versi memerlukan rencana migrasi; menghapus sebuah baris dari berkas tidak otomatis menghapus data lama.
+\end{enumerate}
+
+\section{Pemetaan Neo4j Aura dan RDFS/OWL}
+Berkas 00\_constraints.cypher membuat uniqueness constraint pada VSDResource.uri. Berkas 01\_import\_vsd.cypher berisi satu pernyataan lengkap dengan data tertanam. Eksekusinya menggunakan MERGE, UNWIND, dan FOREACH serta label/tipe relasi statis. Tidak diperlukan APOC atau akses berkas server [T02, T03].
+
+Di Aura, jalankan constraint kemudian isi berkas impor pada alat Query. Alat Query menjalankan Cypher [T01]. Alat Import memiliki jalur sumber data tersendiri, termasuk CSV [T04]; paket Cypher ini ditujukan untuk Query.
+
+Berkas ontologi\_vsd.ttl mendeklarasikan kelas, pewarisan, object properties, serta domain/range dalam RDFS/OWL. CITES memiliki domain gabungan TextChunk atau Claim, bukan irisan keduanya. Kosakata TTL tidak memuat seluruh instance dan tidak dijalankan sebagai reasoner di Neo4j.
+
+Kardinalitas, bentuk properti, aturan sumber, dan konteks diuji oleh generator dan query pemeriksaan. Uniqueness constraint pada database menegakkan URI. Domain/range OWL merupakan semantik inferensi, bukan pengganti validasi data.
+
+\section{Berkas, validasi, dan penggunaan}
+\begin{longtable}{P{59mm}P{103mm}}
+\rowcolor{pale}Berkas & Fungsi \\ \hline
+00\_constraints.cypher & Constraint identitas global.\\ \hline
+01\_import\_vsd.cypher & Impor dataset melalui satu pernyataan Cypher.\\ \hline
+02\_validate.cypher & Pemeriksaan jumlah, sumber, dan kardinalitas; jalankan tiap pernyataan.\\ \hline
+03\_examples.cypher & Contoh pencarian, pengukuran, alias, dan pustaka.\\ \hline
+korpus\_vsd.txt / .jsonl & Teks dan metadata untuk pemanfaatan ulang.\\ \hline
+sumber.json / daftar\_pustaka.md & Metadata sumber dan daftar pustaka yang dapat dibaca.\\ \hline
+manifest.json & Jumlah simpul/relasi yang diharapkan serta hasil pemeriksaan struktur.\\ \hline
+validation\_report.json & Hasil pengujian eksekusi Neo4j lokal.\\ \hline
+ontologi\_vsd.tex / .pdf & Dokumen ontologi yang dapat diedit dan dibaca.\\ \hline
+ontologi\_vsd.ttl & Kosakata kelas dan object properties RDFS/OWL.\\ \hline
+\end{longtable}
+Jumlah yang diharapkan: @@TOTALS@@. Status pelaksanaan terbaru tersedia pada validation\_report.json. Impor ke akun Aura pengguna tidak dilakukan dalam penyusunan paket.
+
+Paket menyediakan teks, entitas, klaim, dan provenans. Embedding, indeks vektor, dan komponen penjawab GraphRAG belum menjadi bagian paket. Contoh pencarian teks tersedia untuk memeriksa isi dasar.
+
+\section{Daftar pustaka sumber isi korpus}
+Seluruh sumber isi korpus tercantum di bawah. Detail akses dan pemetaan ke potongan teks tersedia pada daftar\_pustaka.md serta simpul Source. Tautan pemeriksaan metadata tambahan dicatat agar asal pemeriksaan bibliografi tidak hilang.
+@@SOURCES@@
+
+\section{Referensi teknis implementasi}
+@@TECH@@
+\end{document}

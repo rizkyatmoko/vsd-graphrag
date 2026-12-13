@@ -1,0 +1,85 @@
+{"uri":"urn:vsd-kakao:entity:vsd","id":"vsd","dataset_id":"vsd-kakao-2026-10-30","name":"VSD","entity_type":"Disease","aliases":["Vascular streak dieback","Vascular Streak Dieback","vascular-streak dieback"],"naming_source_ids":["S02"]}
+{"uri":"urn:vsd-kakao:entity:cacao","id":"cacao","dataset_id":"vsd-kakao-2026-10-30","name":"Theobroma cacao","entity_type":"HostPlant","aliases":["kakao","cacao","cocoa"],"naming_source_ids":["S02"]}
+{"uri":"urn:vsd-kakao:entity:rt","id":"rt","dataset_id":"vsd-kakao-2026-10-30","name":"Rhizoctonia theobromae","entity_type":"Pathogen","aliases":["Ceratobasidium theobromae","Oncobasidium theobromae","Thanatephorus theobromae","ONCOTH"],"naming_source_ids":["S01","S16"]}
+{"uri":"urn:vsd-kakao:entity:xylem","id":"xylem","dataset_id":"vsd-kakao-2026-10-30","name":"Xilem","entity_type":"PlantPart","aliases":["xylem"],"naming_source_ids":["S03"]}
+{"uri":"urn:vsd-kakao:entity:leaf","id":"leaf","dataset_id":"vsd-kakao-2026-10-30","name":"Daun kakao","entity_type":"PlantPart","aliases":[],"naming_source_ids":["S03"]}
+{"uri":"urn:vsd-kakao:entity:stem","id":"stem","dataset_id":"vsd-kakao-2026-10-30","name":"Batang kakao","entity_type":"PlantPart","aliases":[],"naming_source_ids":["S03"]}
+{"uri":"urn:vsd-kakao:entity:seedling","id":"seedling","dataset_id":"vsd-kakao-2026-10-30","name":"Bibit kakao","entity_type":"PlantMaterial","aliases":[],"naming_source_ids":["S03","S04"]}
+{"uri":"urn:vsd-kakao:entity:basidiospore","id":"basidiospore","dataset_id":"vsd-kakao-2026-10-30","name":"Basidiospora","entity_type":"Propagule","aliases":[],"naming_source_ids":["S04"]}
+{"uri":"urn:vsd-kakao:entity:young_leaf","id":"young_leaf","dataset_id":"vsd-kakao-2026-10-30","name":"Daun muda kakao","entity_type":"PlantPart","aliases":[],"naming_source_ids":["S04"]}
+{"uri":"urn:vsd-kakao:entity:wind","id":"wind","dataset_id":"vsd-kakao-2026-10-30","name":"Angin","entity_type":"EnvironmentalFactor","aliases":[],"naming_source_ids":["S04"]}
+{"uri":"urn:vsd-kakao:entity:water","id":"water","dataset_id":"vsd-kakao-2026-10-30","name":"Air bebas","entity_type":"EnvironmentalFactor","aliases":[],"naming_source_ids":["S04"]}
+{"uri":"urn:vsd-kakao:entity:rain","id":"rain","dataset_id":"vsd-kakao-2026-10-30","name":"Curah hujan","entity_type":"EnvironmentalFactor","aliases":[],"naming_source_ids":["S04"]}
+{"uri":"urn:vsd-kakao:entity:chlorosis","id":"chlorosis","dataset_id":"vsd-kakao-2026-10-30","name":"Klorosis","entity_type":"Symptom","aliases":[],"naming_source_ids":["S02"]}
+{"uri":"urn:vsd-kakao:entity:necrosis","id":"necrosis","dataset_id":"vsd-kakao-2026-10-30","name":"Nekrosis","entity_type":"Symptom","aliases":[],"naming_source_ids":["S02"]}
+{"uri":"urn:vsd-kakao:entity:leaf_scar","id":"leaf_scar","dataset_id":"vsd-kakao-2026-10-30","name":"Bekas duduk daun","entity_type":"PlantPart","aliases":[],"naming_source_ids":["S02","S12"]}
+{"uri":"urn:vsd-kakao:entity:dots","id":"dots","dataset_id":"vsd-kakao-2026-10-30","name":"Noktah pada bekas duduk daun","entity_type":"Symptom","aliases":[],"naming_source_ids":["S12"]}
+{"uri":"urn:vsd-kakao:entity:streak","id":"streak","dataset_id":"vsd-kakao-2026-10-30","name":"Garis cokelat xilem","entity_type":"Symptom","aliases":[],"naming_source_ids":["S12"]}
+{"uri":"urn:vsd-kakao:entity:abscission","id":"abscission","dataset_id":"vsd-kakao-2026-10-30","name":"Gugur daun","entity_type":"Symptom","aliases":[],"naming_source_ids":["S12"]}
+{"uri":"urn:vsd-kakao:entity:rempek","id":"rempek","dataset_id":"vsd-kakao-2026-10-30","name":"Rempek","entity_type":"Place","aliases":[],"naming_source_ids":["S12"]}
+{"uri":"urn:vsd-kakao:entity:gangga","id":"gangga","dataset_id":"vsd-kakao-2026-10-30","name":"Gangga","entity_type":"Place","aliases":[],"naming_source_ids":["S12"]}
+{"uri":"urn:vsd-kakao:entity:north_lombok","id":"north_lombok","dataset_id":"vsd-kakao-2026-10-30","name":"Lombok Utara","entity_type":"Place","aliases":[],"naming_source_ids":["S12"]}
+{"uri":"urn:vsd-kakao:entity:pruning","id":"pruning","dataset_id":"vsd-kakao-2026-10-30","name":"Pangkasan sanitasi","entity_type":"Intervention","aliases":[],"naming_source_ids":["S12"]}
+{"uri":"urn:vsd-kakao:entity:branch","id":"branch","dataset_id":"vsd-kakao-2026-10-30","name":"Ranting kakao","entity_type":"PlantPart","aliases":[],"naming_source_ids":["S12"]}
+{"uri":"urn:vsd-kakao:entity:pcr","id":"pcr","dataset_id":"vsd-kakao-2026-10-30","name":"PCR","entity_type":"DetectionMethod","aliases":["Polymerase chain reaction"],"naming_source_ids":["S02"]}
+{"uri":"urn:vsd-kakao:entity:tissue","id":"tissue","dataset_id":"vsd-kakao-2026-10-30","name":"Jaringan kakao","entity_type":"PlantPart","aliases":[],"naming_source_ids":["S02"]}
+{"uri":"urn:vsd-kakao:entity:ramicola","id":"ramicola","dataset_id":"vsd-kakao-2026-10-30","name":"Ceratobasidium ramicola","entity_type":"AssociatedFungus","aliases":[],"naming_source_ids":["S02"]}
+{"uri":"urn:vsd-kakao:entity:symptomatic","id":"symptomatic","dataset_id":"vsd-kakao-2026-10-30","name":"Kakao bergejala VSD","entity_type":"PlantMaterial","aliases":[],"naming_source_ids":["S02"]}
+{"uri":"urn:vsd-kakao:entity:west_sumatra","id":"west_sumatra","dataset_id":"vsd-kakao-2026-10-30","name":"Sumatera Barat","entity_type":"Place","aliases":[],"naming_source_ids":["S05"]}
+{"uri":"urn:vsd-kakao:entity:limapuluh","id":"limapuluh","dataset_id":"vsd-kakao-2026-10-30","name":"Lima Puluh Kota","entity_type":"Place","aliases":["Limapuluh Kota"],"naming_source_ids":["S05"]}
+{"uri":"urn:vsd-kakao:entity:padang_pariaman","id":"padang_pariaman","dataset_id":"vsd-kakao-2026-10-30","name":"Padang Pariaman","entity_type":"Place","aliases":[],"naming_source_ids":["S05"]}
+{"uri":"urn:vsd-kakao:entity:padang","id":"padang","dataset_id":"vsd-kakao-2026-10-30","name":"Kota Padang","entity_type":"Place","aliases":[],"naming_source_ids":["S05"]}
+{"uri":"urn:vsd-kakao:entity:incidence","id":"incidence","dataset_id":"vsd-kakao-2026-10-30","name":"Kejadian penyakit","entity_type":"ResearchMetric","aliases":["insidensi penyakit"],"naming_source_ids":["S05"]}
+{"uri":"urn:vsd-kakao:entity:severity","id":"severity","dataset_id":"vsd-kakao-2026-10-30","name":"Intensitas penyakit","entity_type":"ResearchMetric","aliases":["keparahan penyakit"],"naming_source_ids":["S05"]}
+{"uri":"urn:vsd-kakao:entity:morphology","id":"morphology","dataset_id":"vsd-kakao-2026-10-30","name":"Identifikasi morfologi","entity_type":"DetectionMethod","aliases":[],"naming_source_ids":["S05"]}
+{"uri":"urn:vsd-kakao:entity:clones","id":"clones","dataset_id":"vsd-kakao-2026-10-30","name":"Klon kakao","entity_type":"PlantMaterial","aliases":[],"naming_source_ids":["S06"]}
+{"uri":"urn:vsd-kakao:entity:sulawesi","id":"sulawesi","dataset_id":"vsd-kakao-2026-10-30","name":"Sulawesi","entity_type":"Place","aliases":[],"naming_source_ids":["S06"]}
+{"uri":"urn:vsd-kakao:entity:kw617","id":"kw617","dataset_id":"vsd-kakao-2026-10-30","name":"KW617","entity_type":"Cultivar","aliases":[],"naming_source_ids":["S06"]}
+{"uri":"urn:vsd-kakao:entity:iccri03","id":"iccri03","dataset_id":"vsd-kakao-2026-10-30","name":"ICCRI03","entity_type":"Cultivar","aliases":[],"naming_source_ids":["S06"]}
+{"uri":"urn:vsd-kakao:entity:s1","id":"s1","dataset_id":"vsd-kakao-2026-10-30","name":"Sulawesi 1","entity_type":"Cultivar","aliases":["PBC123","S-1","Sulawesi 01"],"naming_source_ids":["S06","S07"]}
+{"uri":"urn:vsd-kakao:entity:sca6","id":"sca6","dataset_id":"vsd-kakao-2026-10-30","name":"Scavina 6","entity_type":"Cultivar","aliases":["Sca 6"],"naming_source_ids":["S06"]}
+{"uri":"urn:vsd-kakao:entity:resistance","id":"resistance","dataset_id":"vsd-kakao-2026-10-30","name":"Ketahanan VSD","entity_type":"Trait","aliases":[],"naming_source_ids":["S06"]}
+{"uri":"urn:vsd-kakao:entity:heritability","id":"heritability","dataset_id":"vsd-kakao-2026-10-30","name":"Heritabilitas arti luas","entity_type":"ResearchMetric","aliases":[],"naming_source_ids":["S06"]}
+{"uri":"urn:vsd-kakao:entity:mcc01","id":"mcc01","dataset_id":"vsd-kakao-2026-10-30","name":"MCC-01","entity_type":"Cultivar","aliases":["MCC01","M01"],"naming_source_ids":["S06","S07"]}
+{"uri":"urn:vsd-kakao:entity:m05","id":"m05","dataset_id":"vsd-kakao-2026-10-30","name":"M-05","entity_type":"Cultivar","aliases":["M05"],"naming_source_ids":["S07"]}
+{"uri":"urn:vsd-kakao:entity:rb","id":"rb","dataset_id":"vsd-kakao-2026-10-30","name":"RB","entity_type":"Cultivar","aliases":[],"naming_source_ids":["S07"]}
+{"uri":"urn:vsd-kakao:entity:bb01","id":"bb01","dataset_id":"vsd-kakao-2026-10-30","name":"BB-01","entity_type":"Cultivar","aliases":["BB01"],"naming_source_ids":["S07"]}
+{"uri":"urn:vsd-kakao:entity:rootstock","id":"rootstock","dataset_id":"vsd-kakao-2026-10-30","name":"Batang bawah","entity_type":"PlantPart","aliases":[],"naming_source_ids":["S07"]}
+{"uri":"urn:vsd-kakao:entity:scion","id":"scion","dataset_id":"vsd-kakao-2026-10-30","name":"Batang atas","entity_type":"PlantPart","aliases":[],"naming_source_ids":["S07"]}
+{"uri":"urn:vsd-kakao:entity:altitude","id":"altitude","dataset_id":"vsd-kakao-2026-10-30","name":"Ketinggian tempat","entity_type":"EnvironmentalFactor","aliases":[],"naming_source_ids":["S08"]}
+{"uri":"urn:vsd-kakao:entity:temperature","id":"temperature","dataset_id":"vsd-kakao-2026-10-30","name":"Suhu","entity_type":"EnvironmentalFactor","aliases":[],"naming_source_ids":["S08"]}
+{"uri":"urn:vsd-kakao:entity:co2","id":"co2","dataset_id":"vsd-kakao-2026-10-30","name":"Karbon dioksida","entity_type":"EnvironmentalFactor","aliases":["CO2"],"naming_source_ids":["S08"]}
+{"uri":"urn:vsd-kakao:entity:resistance_response","id":"resistance_response","dataset_id":"vsd-kakao-2026-10-30","name":"Respons ketahanan","entity_type":"Trait","aliases":[],"naming_source_ids":["S08"]}
+{"uri":"urn:vsd-kakao:entity:metabolites","id":"metabolites","dataset_id":"vsd-kakao-2026-10-30","name":"Metabolit Trichoderma","entity_type":"Intervention","aliases":[],"naming_source_ids":["S09"]}
+{"uri":"urn:vsd-kakao:entity:balubus","id":"balubus","dataset_id":"vsd-kakao-2026-10-30","name":"Balubus","entity_type":"Place","aliases":[],"naming_source_ids":["S09"]}
+{"uri":"urn:vsd-kakao:entity:amazonicum_lp3","id":"amazonicum_lp3","dataset_id":"vsd-kakao-2026-10-30","name":"Metabolit T. amazonicum LP3","entity_type":"Intervention","aliases":[],"naming_source_ids":["S09"]}
+{"uri":"urn:vsd-kakao:entity:virens_lp1","id":"virens_lp1","dataset_id":"vsd-kakao-2026-10-30","name":"Metabolit T. virens LP1","entity_type":"Intervention","aliases":[],"naming_source_ids":["S09"]}
+{"uri":"urn:vsd-kakao:entity:asperellum","id":"asperellum","dataset_id":"vsd-kakao-2026-10-30","name":"Trichoderma asperellum","entity_type":"BiocontrolAgent","aliases":[],"naming_source_ids":["S10"]}
+{"uri":"urn:vsd-kakao:entity:compost","id":"compost","dataset_id":"vsd-kakao-2026-10-30","name":"Kompos sisa tanaman","entity_type":"Intervention","aliases":[],"naming_source_ids":["S10"]}
+{"uri":"urn:vsd-kakao:entity:combination","id":"combination","dataset_id":"vsd-kakao-2026-10-30","name":"Kombinasi Trichoderma dan kompos","entity_type":"Intervention","aliases":[],"naming_source_ids":["S10"]}
+{"uri":"urn:vsd-kakao:entity:systemic_fungicide","id":"systemic_fungicide","dataset_id":"vsd-kakao-2026-10-30","name":"Fungisida sistemik","entity_type":"Intervention","aliases":[],"naming_source_ids":["S11"]}
+{"uri":"urn:vsd-kakao:entity:foliar_spray","id":"foliar_spray","dataset_id":"vsd-kakao-2026-10-30","name":"Penyemprotan daun","entity_type":"Intervention","aliases":[],"naming_source_ids":["S11"]}
+{"uri":"urn:vsd-kakao:entity:drench","id":"drench","dataset_id":"vsd-kakao-2026-10-30","name":"Kocoran tanah","entity_type":"Intervention","aliases":[],"naming_source_ids":["S11"]}
+{"uri":"urn:vsd-kakao:entity:propiconazole","id":"propiconazole","dataset_id":"vsd-kakao-2026-10-30","name":"Propikonazol","entity_type":"Intervention","aliases":["propiconazole"],"naming_source_ids":["S11"]}
+{"uri":"urn:vsd-kakao:entity:phytotoxicity","id":"phytotoxicity","dataset_id":"vsd-kakao-2026-10-30","name":"Fitotoksisitas","entity_type":"Symptom","aliases":[],"naming_source_ids":["S11"]}
+{"uri":"urn:vsd-kakao:entity:vegetative","id":"vegetative","dataset_id":"vsd-kakao-2026-10-30","name":"Bahan vegetatif kakao","entity_type":"PlantMaterial","aliases":[],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:seed","id":"seed","dataset_id":"vsd-kakao-2026-10-30","name":"Biji kakao","entity_type":"PlantMaterial","aliases":[],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:movement","id":"movement","dataset_id":"vsd-kakao-2026-10-30","name":"Perpindahan bahan tanam","entity_type":"Process","aliases":[],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:budwood","id":"budwood","dataset_id":"vsd-kakao-2026-10-30","name":"Bahan sambungan kakao","entity_type":"PlantMaterial","aliases":["entres kakao"],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:quarantine","id":"quarantine","dataset_id":"vsd-kakao-2026-10-30","name":"Karantina antara","entity_type":"Intervention","aliases":[],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:png","id":"png","dataset_id":"vsd-kakao-2026-10-30","name":"Papua Nugini","entity_type":"Place","aliases":["Papua New Guinea"],"naming_source_ids":["S03","S13"]}
+{"uri":"urn:vsd-kakao:entity:indonesia","id":"indonesia","dataset_id":"vsd-kakao-2026-10-30","name":"Indonesia","entity_type":"Place","aliases":[],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:java","id":"java","dataset_id":"vsd-kakao-2026-10-30","name":"Jawa","entity_type":"Place","aliases":[],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:sumatra","id":"sumatra","dataset_id":"vsd-kakao-2026-10-30","name":"Sumatra","entity_type":"Place","aliases":["Sumatera"],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:kalimantan","id":"kalimantan","dataset_id":"vsd-kakao-2026-10-30","name":"Kalimantan","entity_type":"Place","aliases":[],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:maluku","id":"maluku","dataset_id":"vsd-kakao-2026-10-30","name":"Maluku","entity_type":"Place","aliases":[],"naming_source_ids":["S13"]}
+{"uri":"urn:vsd-kakao:entity:clone26","id":"clone26","dataset_id":"vsd-kakao-2026-10-30","name":"Klon 26","entity_type":"Cultivar","aliases":[],"naming_source_ids":["S14"]}
+{"uri":"urn:vsd-kakao:entity:genome","id":"genome","dataset_id":"vsd-kakao-2026-10-30","name":"Genom kakao","entity_type":"GeneticFeature","aliases":[],"naming_source_ids":["S14"]}
+{"uri":"urn:vsd-kakao:entity:nlr","id":"nlr","dataset_id":"vsd-kakao-2026-10-30","name":"NLR","entity_type":"GeneticFeature","aliases":[],"naming_source_ids":["S14"]}
+{"uri":"urn:vsd-kakao:entity:qtl","id":"qtl","dataset_id":"vsd-kakao-2026-10-30","name":"QTL ketahanan VSD","entity_type":"GeneticFeature","aliases":[],"naming_source_ids":["S14"]}
+{"uri":"urn:vsd-kakao:entity:rhizoctonia","id":"rhizoctonia","dataset_id":"vsd-kakao-2026-10-30","name":"Rhizoctonia","entity_type":"Taxon","aliases":[],"naming_source_ids":["S16"]}
+{"uri":"urn:vsd-kakao:entity:family","id":"family","dataset_id":"vsd-kakao-2026-10-30","name":"Ceratobasidiaceae","entity_type":"Taxon","aliases":[],"naming_source_ids":["S16"]}
+{"uri":"urn:vsd-kakao:entity:lt","id":"lt","dataset_id":"vsd-kakao-2026-10-30","name":"Lasiodiplodia theobromae","entity_type":"Pathogen","aliases":[],"naming_source_ids":["S17"]}
+{"uri":"urn:vsd-kakao:entity:cas0321","id":"cas0321","dataset_id":"vsd-kakao-2026-10-30","name":"CAS0321","entity_type":"Isolate","aliases":[],"naming_source_ids":["S17"]}
+{"uri":"urn:vsd-kakao:entity:other_dieback","id":"other_dieback","dataset_id":"vsd-kakao-2026-10-30","name":"Mati ranting kakao","entity_type":"Disease","aliases":[],"naming_source_ids":["S17"]}
+{"uri":"urn:vsd-kakao:entity:south_sulawesi","id":"south_sulawesi","dataset_id":"vsd-kakao-2026-10-30","name":"Sulawesi Selatan","entity_type":"Place","aliases":[],"naming_source_ids":["S17"]}

@@ -1,0 +1,145 @@
+{
+  "status" : "passed",
+  "environment" : "Isolated local embedded Neo4j; not the user's Aura instance",
+  "engine" : [ {
+    "name" : "Neo4j Kernel",
+    "versions" : [ "2026.03.1" ]
+  }, {
+    "name" : "Cypher",
+    "versions" : [ "5", "25" ]
+  } ],
+  "accessed_on" : "2026-10-30",
+  "nodes" : 199,
+  "relationships" : 768,
+  "first_import" : [ {
+    "sources_loaded" : 17,
+    "claims_loaded" : 57,
+    "dataset" : "vsd-kakao-2026-10-30",
+    "entities_loaded" : 85,
+    "chunks_loaded" : 39
+  } ],
+  "second_import" : [ {
+    "sources_loaded" : 17,
+    "claims_loaded" : 57,
+    "dataset" : "vsd-kakao-2026-10-30",
+    "entities_loaded" : 85,
+    "chunks_loaded" : 39
+  } ],
+  "checks" : [ "Initial import has expected node and relationship counts", "Constraint and import executed twice with unchanged counts", "Jumlah harus sama dengan manifest.json.", "Klaim tanpa sumber: 0.", "Teks tanpa sumber: 0.", "Klaim tanpa teks: 0.", "Subjek dan objek harus tepat satu: hasil 0.", "Relasi semantik tanpa Claim: 0.", "URI duplikat: 0.", "Sumber yang tidak dipakai teks: 0.", "All eight example queries execute and return data", "Semantic edges match Claim predicate, subject, and object", "Every numeric finding has a unit and metric", "Citation IDs and complete bibliographic records are preserved", "Hypotheses remain qualified as hypotheses", "Relationship counts agree for every type" ],
+  "relationship_counts" : [ {
+    "type" : "AFFECTS",
+    "total" : 1
+  }, {
+    "type" : "ASSOCIATED_WITH",
+    "total" : 1
+  }, {
+    "type" : "CAN_CARRY",
+    "total" : 1
+  }, {
+    "type" : "CAN_CAUSE",
+    "total" : 1
+  }, {
+    "type" : "CAUSED_BY",
+    "total" : 2
+  }, {
+    "type" : "CITES",
+    "total" : 98
+  }, {
+    "type" : "COLONIZES",
+    "total" : 1
+  }, {
+    "type" : "CONTAINS",
+    "total" : 198
+  }, {
+    "type" : "CORRECTS",
+    "total" : 1
+  }, {
+    "type" : "DECREASED_WITH",
+    "total" : 1
+  }, {
+    "type" : "DETECTS",
+    "total" : 1
+  }, {
+    "type" : "DISPERSED_BY",
+    "total" : 1
+  }, {
+    "type" : "HAS_MEASUREMENT",
+    "total" : 3
+  }, {
+    "type" : "HAS_OBJECT",
+    "total" : 57
+  }, {
+    "type" : "HAS_PARENT",
+    "total" : 2
+  }, {
+    "type" : "HAS_SUBJECT",
+    "total" : 57
+  }, {
+    "type" : "HAS_SYMPTOM",
+    "total" : 5
+  }, {
+    "type" : "HYPOTHESIZED_TO_INFLUENCE",
+    "total" : 2
+  }, {
+    "type" : "INDUCED_SYMPTOM",
+    "total" : 1
+  }, {
+    "type" : "ISOLATE_OF",
+    "total" : 1
+  }, {
+    "type" : "MENTIONS",
+    "total" : 152
+  }, {
+    "type" : "MORE_SUSCEPTIBLE_TO",
+    "total" : 1
+  }, {
+    "type" : "NAMING_SUPPORTED_BY",
+    "total" : 91
+  }, {
+    "type" : "NEAR_QTL",
+    "total" : 1
+  }, {
+    "type" : "NOT_SAME_AS",
+    "total" : 1
+  }, {
+    "type" : "NO_CONTROL_OBSERVED_FOR",
+    "total" : 2
+  }, {
+    "type" : "NO_CURATIVE_EFFECT_FOR",
+    "total" : 1
+  }, {
+    "type" : "NO_SIGNIFICANT_REDUCTION_FOR",
+    "total" : 2
+  }, {
+    "type" : "PENETRATES",
+    "total" : 1
+  }, {
+    "type" : "RECOMMENDED_FOR",
+    "total" : 2
+  }, {
+    "type" : "REDUCED_INCIDENCE_OF",
+    "total" : 3
+  }, {
+    "type" : "REDUCED_SEVERITY_OF",
+    "total" : 2
+  }, {
+    "type" : "REPORTED_IN",
+    "total" : 10
+  }, {
+    "type" : "REQUIRES_FOR_GERMINATION",
+    "total" : 1
+  }, {
+    "type" : "SHOWED_RESISTANCE_TO",
+    "total" : 4
+  }, {
+    "type" : "STUDIED_FOR",
+    "total" : 1
+  }, {
+    "type" : "SUPPORTED_BY",
+    "total" : 57
+  }, {
+    "type" : "TRANSMISSION_NOT_DEMONSTRATED_FOR",
+    "total" : 1
+  } ],
+  "live_aura_tested" : false
+}

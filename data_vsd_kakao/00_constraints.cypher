@@ -1,0 +1,2 @@
+CREATE CONSTRAINT vsd_resource_uri IF NOT EXISTS
+FOR (n:VSDResource) REQUIRE n.uri IS UNIQUE;

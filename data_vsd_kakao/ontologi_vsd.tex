@@ -1,0 +1,342 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=20mm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+\usepackage[table]{xcolor}
+\usepackage{longtable,array,enumitem,fancyhdr,hyperref}
+\usepackage{xurl}
+\Urlmuskip=0mu plus 1mu\relax
+\definecolor{ink}{HTML}{16324F}
+\definecolor{teal}{HTML}{007C83}
+\definecolor{pale}{HTML}{E8F2F4}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=teal,pdftitle={Ontologi VSD Kakao untuk Neo4j Aura},pdfauthor={Korpus VSD Kakao}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{Ontologi VSD Kakao}}
+\fancyhead[R]{\small Versi 1.0.0}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.22}
+\setlist{itemsep=3pt,topsep=4pt,leftmargin=18pt}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\emergencystretch=2em
+\begin{document}
+\begin{titlepage}
+\vspace*{15mm}
+{\sffamily\color{teal}\large DATASET PENYAKIT KAKAO\par}
+\vspace{7mm}
+{\sffamily\bfseries\color{ink}\Huge Ontologi VSD Kakao\par}
+\vspace{5mm}
+{\sffamily\Large Kelas, properti, relasi, dan provenans\par}
+\vspace{3mm}
+{\large Pemetaan ke Neo4j Aura dan kosakata RDFS/OWL\par}
+\vspace{14mm}
+\colorbox{pale}{\parbox{0.91\textwidth}{\vspace{3mm}\textbf{27 kelas • 85 entitas • 57 klaim}\par 17 sumber ilmiah/resmi dan 39 potongan teks bahasa Indonesia.\vspace{3mm}}}\par
+\vspace{12mm}
+Versi 1.0.0\par
+Tanggal akses sumber: 30 Oktober 2026\par
+Namespace: \texttt{urn:vsd-kakao:}
+\vfill
+\textbf{Status dokumen}\par
+Ontologi operasional yang disusun untuk korpus ini. Skema mendukung penelusuran bukti, hasil penelitian dengan konteks, dan normalisasi nama. Dokumen ini tidak mengklaim sebagai standar ontologi resmi patologi tumbuhan.
+\end{titlepage}
+\tableofcontents
+\newpage
+\section{Ruang lingkup dan keputusan pemodelan}
+Korpus membahas vascular streak dieback (VSD) pada kakao: identitas patogen, gejala, penularan, sebaran, deteksi, ketahanan klon, dan penelitian pengendalian. Diagnosis pembanding mati ranting oleh Lasiodiplodia ditempatkan sebagai penyakit dan organisme berbeda. Semua sumber yang dipakai pada isi korpus dicantumkan pada bagian pustaka.
+
+Paket ini merupakan korpus awal terkurasi, bukan tinjauan sistematis atau himpunan seluruh publikasi VSD. Teks adalah parafrasa ringkas. Bagian yang tersedia dari setiap sumber dicatat, termasuk ketika yang diperiksa hanya abstrak atau teks terindeks.
+
+\textbf{Penyakit, patogen, dan inang dipisahkan.} VSD adalah Disease; Rhizoctonia theobromae adalah Pathogen; Theobroma cacao adalah HostPlant. Nama patogen pada literatur lama disimpan sebagai aliases menurut S01 dan S16. Lasiodiplodia theobromae memiliki identitas sendiri menurut S17.
+
+\textbf{Klaim memiliki konteks.} Setiap Claim memiliki subjek, predikat, objek, teks pendukung, sumber, jenis bukti, ruang lingkup, dan batas interpretasi. Hasil dari suatu klon, lokasi, tahun, atau metode tidak dipromosikan menjadi hukum umum.
+
+\section{Pertanyaan yang didukung}
+\begin{enumerate}
+\item Apa gejala VSD dan sumber yang menjelaskan tiap gejala?
+\item Nama patogen apa saja yang merujuk pada entitas yang sama?
+\item Di mana VSD kakao dilaporkan, dan pada waktu atau cakupan sumber apa?
+\item Berapa kejadian dan intensitas penyakit pada lokasi penelitian tertentu?
+\item Klon mana yang menunjukkan ketahanan, sebagai batang atas atau batang bawah?
+\item Pengendalian apa yang diuji, dengan metrik, nilai, dan waktu penilaian apa?
+\item Pernyataan mana berupa hipotesis, hasil negatif, atau anjuran pedoman?
+\item Bagaimana menelusuri suatu relasi sampai potongan teks dan pustakanya?
+\end{enumerate}
+
+\section{Arsitektur graf}
+\begin{center}
+\fbox{Entity subjek}\quad $\leftarrow$\quad\fbox{Claim}\quad $\rightarrow$\quad\fbox{Entity objek}\\[4pt]
+{\small Hubungan dari Claim: HAS\_SUBJECT dan HAS\_OBJECT}\\[9pt]
+\fbox{Claim}\quad $\rightarrow$\quad\fbox{TextChunk}\quad $\rightarrow$\quad\fbox{Source}\\[4pt]
+{\small SUPPORTED\_BY \hspace{35mm} CITES}
+\end{center}
+Relasi semantik langsung, misalnya HAS\_SYMPTOM, juga dibuat di antara entitas untuk navigasi graf. Relasi itu menunjuk kembali ke Claim melalui claim\_uri. Claim menjadi tempat utama kualifikasi dan nilai pengukuran. Relasi langsung tidak boleh ditafsirkan sebagai fakta tanpa syarat.
+
+Dataset terhubung melalui CONTAINS ke semua sumber, teks, entitas, dan klaim. Hubungan NAMING\_SUPPORTED\_BY mencatat sumber penamaan entitas. Artikel koreksi S15 terhubung ke S14 dengan CORRECTS.
+
+\section{Daftar kelas dan hierarki}
+Setiap simpul membawa label kelas paling spesifik beserta label leluhurnya. Contoh: patogen memiliki label VSDResource, Entity, Organism, dan Pathogen. Semua URI unik pada label dasar VSDResource.
+{\small
+\begin{longtable}{P{32mm}P{29mm}P{99mm}}
+\rowcolor{pale}Kelas & Induk & Definisi \\ \hline
+\endfirsthead
+\rowcolor{pale}Kelas & Induk & Definisi \\ \hline
+\endhead
+\texttt{VSDResource} & -- & Kelas dasar semua sumber daya paket; setiap simpul mempunyai uri unik. \\ \hline
+\texttt{Dataset} & \texttt{VSDResource} & Versi korpus yang menjadi batas administrasi dan ruang lingkup data. \\ \hline
+\texttt{Source} & \texttt{VSDResource} & Publikasi, pedoman, basis data, atau koreksi yang dirujuk. \\ \hline
+\texttt{Text\allowbreak{}Chunk} & \texttt{VSDResource} & Potongan teks bahasa Indonesia beserta konteks dan penunjuk sumber. \\ \hline
+\texttt{Claim} & \texttt{VSDResource} & Satu pernyataan terarah yang dikurasi dari teks, lengkap dengan jenis bukti dan batas penerapannya. \\ \hline
+\texttt{Entity} & \texttt{VSDResource} & Entitas domain yang dapat menjadi subjek atau objek klaim. \\ \hline
+\texttt{Disease} & \texttt{Entity} & Penyakit atau sindrom yang dibedakan dari organisme penyebabnya. \\ \hline
+\texttt{Organism} & \texttt{Entity} & Organisme biologis dalam konteks tanaman, jamur, atau isolat penelitian. \\ \hline
+\texttt{Host\allowbreak{}Plant} & \texttt{Organism} & Takson tanaman inang, dalam paket ini Theobroma cacao. \\ \hline
+\texttt{Pathogen} & \texttt{Organism} & Organisme yang memiliki bukti sebagai penyebab penyakit tertentu; label ini tidak selalu berarti penyebab VSD. \\ \hline
+\texttt{Associated\allowbreak{}Fungus} & \texttt{Organism} & Jamur yang ditemukan pada tanaman bergejala tanpa klaim patogenisitas yang telah dipastikan. \\ \hline
+\texttt{Biocontrol\allowbreak{}Agent} & \texttt{Organism} & Organisme yang digunakan dalam penelitian pengendalian hayati. \\ \hline
+\texttt{Isolate} & \texttt{Organism} & Isolat penelitian yang dibedakan dari takson spesiesnya. \\ \hline
+\texttt{Taxon} & \texttt{Entity} & Kelompok taksonomi di atas tingkat spesies yang diperlukan dalam penamaan. \\ \hline
+\texttt{Plant\allowbreak{}Part} & \texttt{Entity} & Organ atau jaringan tanaman, termasuk bagian yang berperan sebagai batang atas atau bawah. \\ \hline
+\texttt{Plant\allowbreak{}Material} & \texttt{Entity} & Bahan tanaman atau kelompok bahan uji, misalnya bibit, biji, dan entres. \\ \hline
+\texttt{Symptom} & \texttt{Entity} & Gejala atau respons tampak, termasuk perubahan warna dan fitotoksisitas. \\ \hline
+\texttt{Environmental\allowbreak{}Factor} & \texttt{Entity} & Faktor lingkungan yang diamati atau diajukan sebagai penjelas. \\ \hline
+\texttt{Propagule} & \texttt{Entity} & Unit penyebaran biologis, dalam paket ini basidiospora. \\ \hline
+\texttt{Detection\allowbreak{}Method} & \texttt{Entity} & Metode pengamatan atau identifikasi patogen. \\ \hline
+\texttt{Intervention} & \texttt{Entity} & Tindakan, bahan, atau kombinasi perlakuan pengelolaan yang dibahas sumber. \\ \hline
+\texttt{Place} & \texttt{Entity} & Lokasi geografis dengan tingkat rincian sesuai sumber. \\ \hline
+\texttt{Cultivar} & \texttt{Entity} & Klon atau genotipe kakao bernama yang digunakan dalam penelitian. \\ \hline
+\texttt{Genetic\allowbreak{}Feature} & \texttt{Entity} & Genom, kelompok gen, atau lokus yang dibahas penelitian genetika. \\ \hline
+\texttt{Research\allowbreak{}Metric} & \texttt{Entity} & Jenis ukuran penelitian; nilainya disimpan pada Claim dengan unit dan konteks. \\ \hline
+\texttt{Trait} & \texttt{Entity} & Sifat tanaman seperti ketahanan terhadap VSD. \\ \hline
+\texttt{Process} & \texttt{Entity} & Proses yang menghubungkan bahan atau organisme, misalnya perpindahan bahan tanam. \\ \hline
+\end{longtable}
+}
+
+\section{Relasi domain dan range}
+Domain dan range adalah aturan model yang diperiksa saat membangun paket. Neo4j tidak otomatis menegakkan seluruh aturan kelas hanya karena label tersedia. Pewarisan kelas berlaku: Pathogen memenuhi domain Organism.
+\subsection{Relasi semantik}
+{\small
+\begin{longtable}{P{43mm}P{24mm}P{24mm}P{66mm}}
+\rowcolor{pale}Relasi & Domain & Range & Makna \\ \hline
+\endfirsthead
+\rowcolor{pale}Relasi & Domain & Range & Makna \\ \hline
+\endhead
+\texttt{AFFECTS} & \texttt{Disease} & \texttt{Host\allowbreak{}Plant} & Penyakit dilaporkan pada tanaman inang. \\ \hline
+\texttt{CAUSED\_\allowbreak{}BY} & \texttt{Disease} & \texttt{Pathogen} & Identitas penyebab yang didukung sumber. \\ \hline
+\texttt{COLONIZES} & \texttt{Organism} & \texttt{Plant\allowbreak{}Part} & Kolonisasi jaringan yang diamati. \\ \hline
+\texttt{PENETRATES} & \texttt{Pathogen} & \texttt{Plant\allowbreak{}Part} & Penetrasi jaringan yang ditunjukkan penelitian. \\ \hline
+\texttt{DISPERSED\_\allowbreak{}BY} & \texttt{Propagule} & \texttt{Environmental\allowbreak{}Factor} & Faktor pembawa propagul. \\ \hline
+\texttt{REQUIRES\_\allowbreak{}FOR\_\allowbreak{}GERMINATION} & \texttt{Propagule} & \texttt{Environmental\allowbreak{}Factor} & Kondisi yang diperlukan bagi perkecambahan. \\ \hline
+\texttt{HAS\_\allowbreak{}SYMPTOM} & \texttt{Disease} & \texttt{Symptom} & Gejala yang dilaporkan; tidak berarti gejala selalu spesifik. \\ \hline
+\texttt{DETECTS} & \texttt{Detection\allowbreak{}Method} & \texttt{Pathogen} & Metode mendeteksi organisme dalam konteks sumber. \\ \hline
+\texttt{ASSOCIATED\_\allowbreak{}WITH} & \texttt{Associated\allowbreak{}Fungus} & \texttt{Plant\allowbreak{}Material} & Asosiasi tanpa penetapan sebab penyakit. \\ \hline
+\texttt{REPORTED\_\allowbreak{}IN} & \texttt{Disease} & \texttt{Place} & Penyakit dilaporkan di lokasi dan waktu sumber. \\ \hline
+\texttt{HAS\_\allowbreak{}MEASUREMENT} & \texttt{Entity} & \texttt{Research\allowbreak{}Metric} & Pengukuran penelitian dengan nilai, unit, populasi, dan waktu pada Claim. \\ \hline
+\texttt{RECOMMENDED\_\allowbreak{}FOR} & \texttt{Intervention} & \texttt{Disease} & Anjuran sumber, terpisah dari uji efikasi. \\ \hline
+\texttt{SHOWED\_\allowbreak{}RESISTANCE\_\allowbreak{}TO} & \texttt{Cultivar} & \texttt{Disease} & Ketahanan relatif dalam percobaan, bukan imunitas. \\ \hline
+\texttt{HAS\_\allowbreak{}PARENT} & \texttt{Cultivar} & \texttt{Cultivar} & Tetua yang disebutkan pada sumber. \\ \hline
+\texttt{MORE\_\allowbreak{}SUSCEPTIBLE\_\allowbreak{}TO} & \texttt{Cultivar} & \texttt{Disease} & Kerentanan relatif pada percobaan tertentu. \\ \hline
+\texttt{NO\_\allowbreak{}SIGNIFICANT\_\allowbreak{}REDUCTION\_\allowbreak{}FOR} & \texttt{Cultivar} & \texttt{Disease} & Tidak ada penurunan signifikan dalam kombinasi batang bawah/atas yang diuji. \\ \hline
+\texttt{DECREASED\_\allowbreak{}WITH} & \texttt{Symptom} & \texttt{Environmental\allowbreak{}Factor} & Asosiasi penurunan kejadian gejala dengan faktor lingkungan. \\ \hline
+\texttt{HYPOTHESIZED\_\allowbreak{}TO\_\allowbreak{}INFLUENCE} & \texttt{Environmental\allowbreak{}Factor} & \texttt{Symptom} & Penjelasan yang masih berupa hipotesis penulis. \\ \hline
+\texttt{REDUCED\_\allowbreak{}SEVERITY\_\allowbreak{}OF} & \texttt{Intervention} & \texttt{Disease} & Penekanan intensitas relatif terhadap kontrol dalam penelitian. \\ \hline
+\texttt{REDUCED\_\allowbreak{}INCIDENCE\_\allowbreak{}OF} & \texttt{Intervention} & \texttt{Disease} & Penurunan kejadian dalam penelitian; angka efikasi diberi konteks. \\ \hline
+\texttt{NO\_\allowbreak{}CONTROL\_\allowbreak{}OBSERVED\_\allowbreak{}FOR} & \texttt{Intervention} & \texttt{Disease} & Metode tidak memberi pengendalian pada percobaan yang dirujuk. \\ \hline
+\texttt{NO\_\allowbreak{}CURATIVE\_\allowbreak{}EFFECT\_\allowbreak{}FOR} & \texttt{Intervention} & \texttt{Disease} & Tidak ditemukan efek kuratif dalam percobaan. \\ \hline
+\texttt{CAN\_\allowbreak{}CAUSE} & \texttt{Intervention} & \texttt{Symptom} & Efek yang mungkin terjadi dan diamati pada perlakuan penelitian. \\ \hline
+\texttt{CAN\_\allowbreak{}CARRY} & \texttt{Plant\allowbreak{}Material} & \texttt{Pathogen} & Bahan tanaman dapat membawa patogen menurut pedoman. \\ \hline
+\texttt{TRANSMISSION\_\allowbreak{}NOT\_\allowbreak{}DEMONSTRATED\_\allowbreak{}FOR} & \texttt{Plant\allowbreak{}Material} & \texttt{Disease} & Penularan belum didemonstrasikan; bukan bukti bahwa peluangnya mutlak nol. \\ \hline
+\texttt{NEAR\_\allowbreak{}QTL} & \texttt{Genetic\allowbreak{}Feature} & \texttt{Genetic\allowbreak{}Feature} & Kedekatan genomik dengan QTL; bukan validasi fungsi. \\ \hline
+\texttt{STUDIED\_\allowbreak{}FOR} & \texttt{Genetic\allowbreak{}Feature} & \texttt{Trait} & Fitur genom ditelaah terkait sifat. \\ \hline
+\texttt{ISOLATE\_\allowbreak{}OF} & \texttt{Isolate} & \texttt{Pathogen} & Identitas spesies isolat penelitian. \\ \hline
+\texttt{INDUCED\_\allowbreak{}SYMPTOM} & \texttt{Isolate} & \texttt{Symptom} & Gejala yang muncul pada percobaan inokulasi. \\ \hline
+\texttt{NOT\_\allowbreak{}SAME\_\allowbreak{}AS} & \texttt{Pathogen} & \texttt{Pathogen} & Dua organisme dipertahankan berbeda saat normalisasi. \\ \hline
+\end{longtable}
+}
+\subsection{Relasi provenans dan administrasi}
+{\small
+\begin{longtable}{P{40mm}P{25mm}P{25mm}P{67mm}}
+\rowcolor{pale}Relasi & Domain & Range & Makna \\ \hline
+\endfirsthead
+\rowcolor{pale}Relasi & Domain & Range & Makna \\ \hline
+\endhead
+\texttt{CONTAINS} & \texttt{Dataset} & \texttt{VSDResource} & Anggota versi dataset ini. \\ \hline
+\texttt{NAMING\_\allowbreak{}SUPPORTED\_\allowbreak{}BY} & \texttt{Entity} & \texttt{Source} & Sumber yang mendukung identitas atau normalisasi nama entitas. \\ \hline
+\texttt{CITES} & \texttt{Text\allowbreak{}Chunk} & \texttt{Source} & Sumber yang mendukung teks parafrasa. \\ \hline
+\texttt{MENTIONS} & \texttt{Text\allowbreak{}Chunk} & \texttt{VSDResource} & Entitas atau publikasi yang disebut potongan teks. \\ \hline
+\texttt{SUPPORTED\_\allowbreak{}BY} & \texttt{Claim} & \texttt{Text\allowbreak{}Chunk} & Teks yang mendasari klaim. \\ \hline
+\texttt{CITES} & \texttt{Claim} & \texttt{Source} & Sumber pendukung langsung untuk klaim. \\ \hline
+\texttt{HAS\_\allowbreak{}SUBJECT} & \texttt{Claim} & \texttt{Entity} & Tepat satu subjek per klaim dalam paket. \\ \hline
+\texttt{HAS\_\allowbreak{}OBJECT} & \texttt{Claim} & \texttt{Entity} & Tepat satu objek per klaim dalam paket. \\ \hline
+\texttt{CORRECTS} & \texttt{Source} & \texttt{Source} & Publikasi koreksi terhadap artikel asal. \\ \hline
+\end{longtable}
+}
+
+\section{Properti dan tipe data}
+Neo4j menyimpan STRING, INTEGER/FLOAT, BOOLEAN, dan daftar nilai primitif pada paket ini. Tidak ada peta bersarang sebagai properti. Tanggal ditulis dalam STRING ISO 8601; tahun yang tidak diketahui tidak diisi. Daftar authors kosong pada koreksi tanpa penulis berbeda makna dari tahun publikasi yang tidak tersedia.
+{\small
+\begin{longtable}{P{25mm}P{48mm}P{28mm}P{56mm}}
+\rowcolor{pale}Pemilik & Properti & Tipe / aturan & Makna \\ \hline
+\endfirsthead
+\rowcolor{pale}Pemilik & Properti & Tipe / aturan & Makna \\ \hline
+\endhead
+VSDResource & \texttt{uri} & STRING; wajib, unik & Identitas dengan namespace urn:vsd-kakao:. \\ \hline
+VSDResource & \texttt{id} & STRING; wajib & ID lokal, unik di dalam kelasnya. \\ \hline
+VSDResource & \texttt{dataset\_\allowbreak{}id} & STRING; wajib & Versi dataset pemilik sumber daya. \\ \hline
+Entity & \texttt{name} & STRING; wajib & Nama kanonis untuk tampilan. \\ \hline
+Entity & \texttt{aliases} & LIST<STRING>; wajib; boleh kosong & Nama alternatif yang diarahkan ke entitas sama. \\ \hline
+Entity & \texttt{entity\_\allowbreak{}type} & STRING; wajib & Kelas paling spesifik menurut model. \\ \hline
+Entity & \texttt{naming\_\allowbreak{}source\_\allowbreak{}ids} & LIST<STRING>; minimal satu & Asal dukungan nama/normalisasi. \\ \hline
+Source & \texttt{title}, \texttt{publication}, \texttt{bibliography}, \texttt{url} & STRING; wajib & Identitas pustaka dan tautan rujukan. \\ \hline
+Source & \texttt{authors} & LIST<STRING>; wajib; bisa kosong & Urutan penulis; kosong jika sumber koreksi tidak memberi nama penulis. \\ \hline
+Source & \texttt{year} & INTEGER; opsional & Tahun publikasi; tidak diisi untuk halaman tanpa tahun. \\ \hline
+Source & \texttt{doi}, \texttt{volume}, \texttt{issue}, \texttt{pages}, \texttt{isbn} & STRING; opsional & Metadata sesuai jenis sumber; tidak diinventarisasi bila tidak diketahui. \\ \hline
+Source & \texttt{access\_\allowbreak{}level}, \texttt{access\_\allowbreak{}note}, \texttt{accessed\_\allowbreak{}on} & STRING; wajib & Bagian sumber yang diperiksa dan tanggal akses ISO 8601. \\ \hline
+Source & \texttt{consulted\_\allowbreak{}urls} & LIST<STRING>; minimal satu & Lokasi artikel, repositori, atau rekaman bibliografis yang digunakan. \\ \hline
+Source & \texttt{metadata\_\allowbreak{}crosscheck\_\allowbreak{}urls} & LIST<STRING>; opsional & Tautan tambahan pemeriksaan metadata; bukan sumber fakta penyakit baru. \\ \hline
+TextChunk & \texttt{title}, \texttt{text}, \texttt{source\_\allowbreak{}locator} & STRING; wajib & Teks parafrasa dan lokasi pendukung di sumber. \\ \hline
+TextChunk & \texttt{evidence\_\allowbreak{}type}, \texttt{scope}, \texttt{limitations} & STRING; wajib & Jenis bukti, konteks, dan batas interpretasi. \\ \hline
+TextChunk & \texttt{source\_\allowbreak{}ids}, \texttt{entities} & LIST<STRING>; wajib & ID sumber dan nama entitas yang disebutkan. \\ \hline
+Claim & \texttt{statement}, \texttt{predicate} & STRING; wajib & Pernyataan atomik serta nama tipe relasi semantik. \\ \hline
+Claim & \texttt{subject\_\allowbreak{}uri}, \texttt{object\_\allowbreak{}uri} & STRING; wajib & URI subjek dan objek; konsisten dengan hubungan HAS\_SUBJECT/HAS\_OBJECT. \\ \hline
+Claim & \texttt{evidence\_\allowbreak{}type}, \texttt{scope}, \texttt{limitations} & STRING; wajib & Kualifikasi klaim; hipotesis dan anjuran tidak diubah menjadi sebab pasti. \\ \hline
+Claim & \texttt{chunk\_\allowbreak{}ids}, \texttt{source\_\allowbreak{}ids} & LIST<STRING>; minimal satu & Jejak ke teks dan sumber, juga direpresentasikan sebagai hubungan graf. \\ \hline
+Claim & \texttt{value}, \texttt{value\_\allowbreak{}min}, \texttt{value\_\allowbreak{}max} & FLOAT atau INTEGER; opsional & Nilai yang dilaporkan sumber; tidak mengisi angka yang tidak tersedia. \\ \hline
+Claim & \texttt{unit}, \texttt{metric} & STRING; wajib jika bernilai angka & Unit dan definisi ukuran; percent dibedakan dari poin persentase. \\ \hline
+Claim & \texttt{publication\_\allowbreak{}year}, \texttt{study\_\allowbreak{}year}, \texttt{trial\_\allowbreak{}year}, \texttt{as\_\allowbreak{}of\_\allowbreak{}year} & INTEGER; opsional & Tahun publikasi, penelitian, urutan tahun percobaan, atau batas waktu informasi. \\ \hline
+Claim & \texttt{location}, \texttt{plant\_\allowbreak{}stage}, \texttt{plant\_\allowbreak{}role}, \texttt{application} & STRING; opsional & Konteks biologis dan perlakuan yang membatasi klaim. \\ \hline
+Claim & \texttt{followup\_\allowbreak{}months}, \texttt{months\_\allowbreak{}after\_\allowbreak{}first\_\allowbreak{}application}, \texttt{months\_\allowbreak{}after\_\allowbreak{}inoculation} & INTEGER; opsional & Durasi menurut sumber dalam bulan. \\ \hline
+Claim & \texttt{observation\_\allowbreak{}date} & STRING; opsional & Tanggal pengamatan ISO 8601. \\ \hline
+Claim & \texttt{scions} & LIST<STRING>; opsional & Batang atas yang dipakai dalam percobaan batang bawah. \\ \hline
+Relasi semantik & \texttt{claim\_\allowbreak{}id}, \texttt{claim\_\allowbreak{}uri}, \texttt{dataset\_\allowbreak{}id} & STRING; wajib & Identitas pernyataan; memungkinkan beberapa bukti/konteks pada pasangan entitas sama. \\ \hline
+Relasi semantik & \texttt{evidence\_\allowbreak{}type}, \texttt{scope} & STRING; wajib & Salinan kualifikasi dari Claim untuk pembacaan visual graf. \\ \hline
+Relasi semantik & \texttt{source\_\allowbreak{}ids}, \texttt{chunk\_\allowbreak{}ids} & LIST<STRING>; minimal satu & ID asal bukti; rincian dan angka dibaca pada Claim. \\ \hline
+\end{longtable}
+}
+
+\section{Aturan identitas, bukti, dan pengukuran}
+\begin{enumerate}
+\item Identitas global simpul menggunakan URI \texttt{urn:vsd-kakao:} dengan segmen dataset, source, chunk, entity, atau claim. ID lokal S01 dan VSD001 bukan satu namespace yang sama.
+\item Setiap Claim memiliki tepat satu HAS\_SUBJECT dan satu HAS\_OBJECT, minimal satu SUPPORTED\_BY, dan minimal satu CITES. Setiap TextChunk memiliki minimal satu CITES.
+\item Alias hanya digabung berdasarkan dukungan sumber atau variasi penulisan sederhana. Kesamaan epitet theobromae tidak menjadi aturan penggabungan organisme.
+\item Hipotesis penulis mempertahankan ketidakpastian. Asosiasi tidak diubah menjadi sebab. TRANSMISSION\_NOT\_DEMONSTRATED\_FOR tidak berarti probabilitas penularan sama dengan nol.
+\item Sumber asli tetap memakai nama patogen sesuai publikasi. Nama kanonis entitas tidak mengubah judul, bibliografi, atau riwayat tahun publikasi.
+\item Setiap angka menggunakan unit dan metric. Rentang kejadian, intensitas, efikasi relatif, jarak pemangkasan, dan heritabilitas tidak diperlakukan sebagai metrik yang dapat dipertukarkan.
+\item Tahun publikasi, tahun penelitian, urutan tahun percobaan, dan waktu setelah perlakuan disimpan terpisah. Data survei lokal tidak ditafsirkan sebagai statistik nasional.
+\item Claim hasil negatif dibatasi pada kondisi uji. Tidak signifikan bukan bukti tidak ada pengaruh pada semua kondisi. Ketahanan klon bukan imunitas.
+\item Setiap relasi semantik memiliki claim\_id. Beberapa klaim pada pasangan entitas sama dapat disimpan tanpa saling menimpa.
+\item MERGE memakai URI stabil. Pengulangan impor yang sama tidak menggandakan simpul atau relasi. Pembaruan versi memerlukan rencana migrasi; menghapus sebuah baris dari berkas tidak otomatis menghapus data lama.
+\end{enumerate}
+
+\section{Pemetaan Neo4j Aura dan RDFS/OWL}
+Berkas 00\_constraints.cypher membuat uniqueness constraint pada VSDResource.uri. Berkas 01\_import\_vsd.cypher berisi satu pernyataan lengkap dengan data tertanam. Eksekusinya menggunakan MERGE, UNWIND, dan FOREACH serta label/tipe relasi statis. Tidak diperlukan APOC atau akses berkas server [T02, T03].
+
+Di Aura, jalankan constraint kemudian isi berkas impor pada alat Query. Alat Query menjalankan Cypher [T01]. Alat Import memiliki jalur sumber data tersendiri, termasuk CSV [T04]; paket Cypher ini ditujukan untuk Query.
+
+Berkas ontologi\_vsd.ttl mendeklarasikan kelas, pewarisan, object properties, serta domain/range dalam RDFS/OWL. CITES memiliki domain gabungan TextChunk atau Claim, bukan irisan keduanya. Kosakata TTL tidak memuat seluruh instance dan tidak dijalankan sebagai reasoner di Neo4j.
+
+Kardinalitas, bentuk properti, aturan sumber, dan konteks diuji oleh generator dan query pemeriksaan. Uniqueness constraint pada database menegakkan URI. Domain/range OWL merupakan semantik inferensi, bukan pengganti validasi data.
+
+\section{Berkas, validasi, dan penggunaan}
+\begin{longtable}{P{59mm}P{103mm}}
+\rowcolor{pale}Berkas & Fungsi \\ \hline
+00\_constraints.cypher & Constraint identitas global.\\ \hline
+01\_import\_vsd.cypher & Impor dataset melalui satu pernyataan Cypher.\\ \hline
+02\_validate.cypher & Pemeriksaan jumlah, sumber, dan kardinalitas; jalankan tiap pernyataan.\\ \hline
+03\_examples.cypher & Contoh pencarian, pengukuran, alias, dan pustaka.\\ \hline
+korpus\_vsd.txt / .jsonl & Teks dan metadata untuk pemanfaatan ulang.\\ \hline
+sumber.json / daftar\_pustaka.md & Metadata sumber dan daftar pustaka yang dapat dibaca.\\ \hline
+manifest.json & Jumlah simpul/relasi yang diharapkan serta hasil pemeriksaan struktur.\\ \hline
+validation\_report.json & Hasil pengujian eksekusi Neo4j lokal.\\ \hline
+ontologi\_vsd.tex / .pdf & Dokumen ontologi yang dapat diedit dan dibaca.\\ \hline
+ontologi\_vsd.ttl & Kosakata kelas dan object properties RDFS/OWL.\\ \hline
+\end{longtable}
+Jumlah yang diharapkan: 199 simpul dan 768 relasi, termasuk 57 relasi semantik berprovenans. Status pelaksanaan terbaru tersedia pada validation\_report.json. Impor ke akun Aura pengguna tidak dilakukan dalam penyusunan paket.
+
+Paket menyediakan teks, entitas, klaim, dan provenans. Embedding, indeks vektor, dan komponen penjawab GraphRAG belum menjadi bagian paket. Contoh pencarian teks tersedia untuk memeriksa isi dasar.
+
+\section{Daftar pustaka sumber isi korpus}
+Seluruh sumber isi korpus tercantum di bawah. Detail akses dan pemetaan ke potongan teks tersedia pada daftar\_pustaka.md serta simpul Source. Tautan pemeriksaan metadata tambahan dicatat agar asal pemeriksaan bibliografi tidak hilang.
+\subsection*{S01}
+European and Mediterranean Plant Protection Organization. (tanpa tahun). Rhizoctonia theobromae (ONCOTH). EPPO Global Database. \url{https://gd.eppo.int/taxon/ONCOTH}
+{\small\textbf{Akses:} Nama pilihan, sinonim, dan kode organisme diperiksa. Tahun pembaruan entri tidak tercantum; tahun akses bukan tahun publikasi.}
+
+\subsection*{S02}
+Samuels, G. J., Ismaiel, A., Rosmana, A., Junaid, M., Guest, D., McMahon, P., Keane, P., Purwantara, A., Lambert, S., Rodriguez-Carres, M., \& Cubeta, M. A. (2012). Vascular Streak Dieback of cacao in Southeast Asia and Melanesia: in planta detection of the pathogen and a new taxonomy. Fungal Biology, 116(1), 11–23. \url{https://doi.org/10.1016/j.funbio.2011.07.009}
+{\small\textbf{Akses:} Metadata penulis diperiksa melalui PubMed; isi korpus dibatasi pada abstrak, highlights, dan cuplikan artikel penerbit yang tersedia melalui penelusuran. Tahun edisi 2012; terbit daring awal pada 2011.}
+
+\subsection*{S03}
+Keane, P. J., Flentje, N. T., \& Lamb, K. P. (1972). Investigation of Vascular-Streak Dieback of Cocoa in Papua New Guinea. Australian Journal of Biological Sciences, 25(3), 553–564. \url{https://doi.org/10.1071/BI9720553}
+{\small\textbf{Akses:} Ringkasan penelitian pada halaman CSIRO/ConnectSci diperiksa; tidak diklaim sebagai pembacaan seluruh PDF.}
+
+\subsection*{S04}
+Keane, P. J. (1981). Epidemiology of vascular-streak dieback of cocoa. Annals of Applied Biology, 98(2), 227–241. \url{https://doi.org/10.1111/j.1744-7348.1981.tb00756.x}
+{\small\textbf{Akses:} Bagian Summary dibaca. Angka epidemiologi dipertahankan sebagai hasil penelitian historis.}
+
+\subsection*{S05}
+Trisno, J., Reflin, \& Martinius. (2016). Vascular Streak Dieback: Penyakit Baru Tanaman Kakao di Sumatera Barat. Jurnal Fitopatologi Indonesia, 12(4), 142. \url{https://doi.org/10.14692/jfi.12.4.142}
+{\small\textbf{Akses:} Halaman awal 142 mengikuti metadata How to Cite jurnal; rentang halaman akhir tidak ditambahkan tanpa verifikasi. Nama tunggal Reflin dan Martinius tidak diduplikasi.}
+
+\subsection*{S06}
+McMahon, P. J., Susilo, A. W., Parawansa, A. K., Bryceson, S. R., Nurlaila, Mulia, S., Saftar, A., Purwantara, A., bin Purung, H., Lambert, S., Guest, D. I., \& Keane, P. J. (2018). Testing local cacao selections in Sulawesi for resistance to vascular streak dieback. Crop Protection, 109, 24–32. \url{https://doi.org/10.1016/j.cropro.2018.02.026}
+{\small\textbf{Akses:} Daftar penulis diperiksa pada halaman pertama PDF yang terindeks. Halaman repositori hanya menonjolkan satu depositor; seluruh penulis artikel tetap dicantumkan.}
+
+\subsection*{S07}
+Asman, A., Purung, M. H. B., Lambert, S., Amiruddin, A., \& Rosmana, A. (2021). Effect of rootstock and scion on resistance of cocoa clones to vascular streak dieback caused by Ceratobasidium theobromae. Annals of Agricultural Sciences, 66(1), 25–30. \url{https://doi.org/10.1016/j.aoas.2021.02.005}
+{\small\textbf{Akses:} Abstrak penerbit dan sitasi resmi Universitas Hasanuddin diperiksa; hasil dibatasi pada kombinasi sambungan yang diuji selama 18 bulan.}
+
+\subsection*{S08}
+Bryceson, S. R., Morgan, J. W., McMahon, P. J., \& Keane, P. J. (2023). A sudden and widespread change in symptoms and incidence of vascular streak dieback of cocoa (Theobroma cacao) linked to environmental change in Sulawesi, Indonesia. Agriculture, Ecosystems \& Environment, 350, 108466. \url{https://doi.org/10.1016/j.agee.2023.108466}
+{\small\textbf{Akses:} Pembukaan langsung penerbit ditolak 403, tetapi highlights dan bagian abstrak tersedia melalui indeks penelusuran. Rincian metode yang tidak terlihat tidak ditambahkan. Urutan penulis juga diperiksa pada daftar pustaka artikel RJLS dan dokumen ANSES.}
+{\small Pemeriksaan metadata tambahan: \url{https://doi.org/10.21776/ub.rjls.2023.010.02.2}}
+{\small Pemeriksaan metadata tambahan: \url{https://www.anses.fr/system/files/SANTVEG2024-SA-0147_0.pdf}}
+
+\subsection*{S09}
+Harni, R., Amaria, W., Syafaruddin, \& Mahsunah, A. H. (2017). Potensi Metabolit Sekunder Trichoderma spp. untuk Mengendalikan Penyakit Vascular Streak Dieback (VSD) pada Bibit Kakao. Jurnal Tanaman Industri dan Penyegar, 4(2), 57–66. \url{https://doi.org/10.21082/jtidp.v4n2.2017.p57-66}
+{\small\textbf{Akses:} PDF artikel pada repositori Kementerian Pertanian: abstrak, metode, hasil, dan kesimpulan yang relevan diperiksa melalui teks PDF. Angka merupakan penekanan intensitas relatif terhadap kontrol.}
+{\small Pemeriksaan metadata tambahan: \url{https://tanamanindustri.brmp.pertanian.go.id/berita/sinergi-trichoderma-dan-mikoriza-strategi-bioproteksi-cerdas-pertanian-berkelanjutan}}
+
+\subsection*{S10}
+Rosmana, A., Taufik, M., Asman, A., Jayanti, N. J., \& Hakkar, A. A. (2019). Dynamic of Vascular Streak Dieback Disease Incidence on Susceptible Cacao Treated with Composted Plant Residues and Trichoderma asperellum in Field. Agronomy, 9(10), 650. \url{https://doi.org/10.3390/agronomy9100650}
+{\small\textbf{Akses:} Halaman artikel sempat mengembalikan 429; abstrak lengkap diperiksa pada halaman edisi Agronomy 9(10) yang terindeks. Tidak diklaim sebagai pembacaan seluruh artikel.}
+
+\subsection*{S11}
+Prior, C. (1987). Chemical control of vascular-streak dieback disease of cocoa in Papua New Guinea. Plant Pathology, 36(3), 355–360. \url{https://doi.org/10.1111/j.1365-3059.1987.tb02243.x}
+{\small\textbf{Akses:} Temuan fungisida diperlakukan sebagai bukti historis penelitian, bukan rekomendasi produk, dosis, atau izin penggunaan saat ini.}
+
+\subsection*{S12}
+Dinas Pertanian dan Ketahanan Pangan Provinsi Nusa Tenggara Barat. (2024, 30 April). Pengamatan Penyakit VSD (Vascular Streak Dieback) yang Menyerang Tanaman Kakao. \url{https://distanketapang.ntbprov.go.id/pengamatan-penyakit-vsd-vascular-streak-dieback-yang-menyerang-tanaman-kakao/}
+{\small\textbf{Akses:} Artikel lengkap tampil pada hasil indeks penelusuran; pembukaan langsung mengalami timeout. Penulis personal hanya ditampilkan sebagai admin sehingga digunakan nama lembaga.}
+
+\subsection*{S13}
+End, M. J., Daymond, A. J., \& Hadley, P. (Eds.). (2024). Technical Guidelines for the Safe Movement of Cacao Germplasm. Revised from the FAO/IPGRI Technical Guidelines No. 20 (Fifth Update, 2024). Global Cacao Genetic Resources Network (CacaoNet), Bioversity International. ISBN 978-92-9255-328-9. \url{https://www.cacaonet.org/fileadmin/templates/CacaoNet/Uploads/publications/Safe_Movement_Guidelines_2024_ENGLISH_VERSION.pdf}
+{\small\textbf{Akses:} Bab 8.4 tentang VSD, khususnya 8.4.3, 8.4.5, dan 8.4.6, diperiksa melalui teks PDF. Pembaruan bab oleh Julie Flood. Pedoman pertukaran plasma nutfah penelitian; bukan aturan perdagangan atau peraturan Indonesia.}
+
+\subsection*{S14}
+Tobias, P. A., Downs, J., Epaina, P., Singh, G., Park, R. F., Edwards, R. J., Brugman, E., Zulkifli, A., Muhammad, J., Purwantara, A., \& Guest, D. I. (2024). Parental assigned chromosomes for cultivated cacao provides insights into genetic architecture underlying resistance to vascular streak dieback. The Plant Genome, 17(4), e20524. \url{https://doi.org/10.1002/tpg2.20524}
+{\small\textbf{Akses:} Abstrak dan bagian terkait rancangan genom serta kandidat ketahanan diperiksa. Koreksi tahun 2026 tercatat sebagai S15.}
+
+\subsection*{S15}
+Correction to “Parental assigned chromosomes for cultivated cacao provides insights into genetic architecture underlying resistance to vascular streak dieback”. (2026). The Plant Genome, 19(1), e70211. \url{https://doi.org/10.1002/tpg2.70211}
+{\small\textbf{Akses:} Sitasi resmi koreksi tidak memuat daftar penulis tersendiri; entri pustaka dimulai dengan judul. Isi koreksi diperiksa pada penerbit dan PMC.}
+
+\subsection*{S16}
+O’Donnell, R. P., Linde, C. C., \& May, T. W. (2025). Rise up, Rhizoctonia: moving to one fungus, one name in the Ceratobasidiaceae (Agaricomycetes, Cantharellales). Persoonia, 54, 285–325. \url{https://doi.org/10.3114/persoonia.2025.54.09}
+{\small\textbf{Akses:} Abstrak dan entri R. theobromae di halaman cetak 314 diperiksa. Kombinasi R. theobromae tercatat berasal dari 2013; tidak diklaim baru diperkenalkan pada 2025.}
+
+\subsection*{S17}
+Asman, A., Rosmana, A., Bailey, B. A., Ali, S. S., Iwanami, T., Sjam, S., Amin, N., \& Kuswinanti, T. (2024). Pathogenicity of Lasiodiplodia theobromae isolated from cocoa dieback disease in South Sulawesi, Indonesia. Journal of Phytopathology, 172(4), e13352. \url{https://doi.org/10.1111/jph.13352}
+{\small\textbf{Akses:} Digunakan untuk diagnosis pembanding mati ranting. L. theobromae tidak dimasukkan sebagai sinonim R. theobromae atau sebagai penyebab VSD dalam korpus ini.}
+
+
+\section{Referensi teknis implementasi}
+\textbf{T01}. Neo4j. (tanpa tahun). Query. Neo4j Aura documentation. \url{https://neo4j.com/docs/aura/query/introduction/} Diakses 30 Oktober 2026.\par
+\textbf{T02}. Neo4j. (tanpa tahun). MERGE. Cypher Manual. \url{https://neo4j.com/docs/cypher-manual/current/clauses/merge/} Diakses 30 Oktober 2026.\par
+\textbf{T03}. Neo4j. (tanpa tahun). UNWIND. Cypher Manual. \url{https://neo4j.com/docs/cypher-manual/current/clauses/unwind/} Diakses 30 Oktober 2026.\par
+\textbf{T04}. Neo4j. (tanpa tahun). Import. Neo4j Aura documentation. \url{https://neo4j.com/docs/aura/import/introduction/} Diakses 30 Oktober 2026.\par
+\textbf{T05}. Neo4j. (tanpa tahun). Hello world. Java Reference. \url{https://neo4j.com/docs/java-reference/current/java-embedded/hello-world/} Diakses 30 Oktober 2026.\par
+\end{document}
