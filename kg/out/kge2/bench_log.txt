@@ -1,0 +1,42 @@
+[hpo] PairRE: valid MRR=0.683 (100s, 13 pruned) {'model': 'PairRE', 'embedding_dim': 256, 'lr': 0.04826728115867163, 'batch_size': 128, 'loss': 'bce', 'label_smoothing': 0.0, 'n3': 0.0, 'weight_decay': 1e-06}
+[hpo] BoxE: valid MRR=0.659 (185s, 19 pruned) {'model': 'BoxE', 'embedding_dim': 64, 'lr': 0.029552571177775287, 'batch_size': 1024, 'loss': 'ce', 'label_smoothing': 0.1, 'n3': 0.01, 'weight_decay': 1e-05}
+[hpo] CompGCN: valid MRR=0.674 (264s, 19 pruned) {'model': 'CompGCN', 'embedding_dim': 256, 'lr': 0.003474437411641183, 'batch_size': 128, 'loss': 'ce', 'label_smoothing': 0.0, 'n3': 0.01, 'weight_decay': 1e-06}
+sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    [hpo] NodePiece: valid MRR=0.399 (90s, 11 pruned) {'model': 'NodePiece', 'embedding_dim': 256, 'lr': 0.01487720137959928, 'batch_size': 128, 'loss': 'ce', 'label_smoothing': 0.0, 'n3': 0.05, 'weight_decay': 1e-06, 'num_tokens': 4}
+[hpo] OPAL-T-RotatE: valid MRR=0.563 (111s, 12 pruned) {'model': 'RotatE', 'embedding_dim': 256, 'lr': 0.03991102052915742, 'batch_size': 128, 'loss': 'bce', 'label_smoothing': 0.1, 'n3': 0.0, 'weight_decay': 0.0, 'type_constrained': True, 'text_init': True, 'prov_weights': True, 'rules': 1.0, 'polarity': 0.3}
+[hpo] OPAL-T-ComplEx: valid MRR=0.308 (81s, 24 pruned) {'model': 'ComplEx', 'embedding_dim': 32, 'lr': 0.024458848388542655, 'batch_size': 128, 'loss': 'bce', 'label_smoothing': 0.0, 'n3': 0.01, 'weight_decay': 0.0, 'type_constrained': True, 'text_init': True, 'prov_weights': True, 'rules': 0.5, 'polarity': 1.0}
+sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    [cv] split 0 (test=25, entailed=1): pathcount=0.427, TransE=0.614, DistMult=0.570, ComplEx=0.636, RotatE=0.618, TuckER=0.651, PairRE=0.609, BoxE=0.552, CompGCN=0.554, NodePiece=0.354, OPAL-T-RotatE=0.468, OPAL-T-ComplEx=0.462
+sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    [cv] split 1 (test=28, entailed=3): pathcount=0.539, TransE=0.693, DistMult=0.604, ComplEx=0.660, RotatE=0.686, TuckER=0.658, PairRE=0.705, BoxE=0.590, CompGCN=0.696, NodePiece=0.464, OPAL-T-RotatE=0.596, OPAL-T-ComplEx=0.592
+sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    [cv] split 2 (test=30, entailed=3): pathcount=0.478, TransE=0.581, DistMult=0.446, ComplEx=0.609, RotatE=0.628, TuckER=0.560, PairRE=0.596, BoxE=0.568, CompGCN=0.557, NodePiece=0.355, OPAL-T-RotatE=0.483, OPAL-T-ComplEx=0.396
+sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    [cv] split 3 (test=28, entailed=3): pathcount=0.429, TransE=0.537, DistMult=0.505, ComplEx=0.665, RotatE=0.626, TuckER=0.605, PairRE=0.566, BoxE=0.492, CompGCN=0.565, NodePiece=0.385, OPAL-T-RotatE=0.479, OPAL-T-ComplEx=0.537
+sampling:   0%|          | 0.00/233 [00:00<?, ?it/s]                                                    [cv] split 4 (test=34, entailed=5): pathcount=0.397, TransE=0.573, DistMult=0.509, ComplEx=0.591, RotatE=0.617, TuckER=0.519, PairRE=0.569, BoxE=0.509, CompGCN=0.548, NodePiece=0.359, OPAL-T-RotatE=0.460, OPAL-T-ComplEx=0.458
+{
+ "random": 0.243,
+ "random+OPAL-I": 0.3,
+ "popularity": 0.358,
+ "popularity+OPAL-I": 0.37,
+ "pathcount": 0.453,
+ "pathcount+OPAL-I": 0.45,
+ "TransE": 0.598,
+ "TransE+OPAL-I": 0.572,
+ "DistMult": 0.524,
+ "DistMult+OPAL-I": 0.515,
+ "ComplEx": 0.63,
+ "ComplEx+OPAL-I": 0.589,
+ "RotatE": 0.634,
+ "RotatE+OPAL-I": 0.597,
+ "TuckER": 0.594,
+ "TuckER+OPAL-I": 0.561,
+ "PairRE": 0.607,
+ "PairRE+OPAL-I": 0.566,
+ "BoxE": 0.541,
+ "BoxE+OPAL-I": 0.518,
+ "CompGCN": 0.583,
+ "CompGCN+OPAL-I": 0.546,
+ "NodePiece": 0.383,
+ "NodePiece+OPAL-I": 0.403,
+ "OPAL-T-RotatE": 0.496,
+ "OPAL-T-RotatE+OPAL-I": 0.495,
+ "OPAL-T-ComplEx": 0.487,
+ "OPAL-T-ComplEx+OPAL-I": 0.487
+}
+done in 1084s

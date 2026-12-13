@@ -1,0 +1,525 @@
+{
+ "target": "Neo4j Aura",
+ "loaded": {
+  "1_constraints.cypher": [],
+  "2_curated_vsd.cypher": [
+   {
+    "dataset": "vsd-kakao-2026-10-30",
+    "sources_loaded": 17,
+    "entities_loaded": 85,
+    "chunks_loaded": 39,
+    "claims_loaded": 57
+   }
+  ],
+  "3_enrichment.cypher": [
+   {
+    "dataset": "vsd-kakao-enrichment-2026-11-08",
+    "sources_loaded": 17,
+    "entities_loaded": 121,
+    "chunks_loaded": 30
+   },
+   {
+    "dataset": "vsd-kakao-enrichment-2026-11-08",
+    "claims_loaded": 100
+   },
+   {
+    "dataset": "vsd-kakao-enrichment-2026-11-08",
+    "claims_loaded": 100
+   },
+   {
+    "dataset": "vsd-kakao-enrichment-2026-11-08",
+    "claims_loaded": 81
+   }
+  ],
+  "4_kge_predictions.cypher": [
+   {
+    "kge_run": "kge-2026-11-08",
+    "datasets_linked": 2
+   },
+   {
+    "predictions_loaded": 70
+   },
+   {
+    "predictions_loaded": 70
+   },
+   {
+    "predictions_loaded": 70
+   },
+   {
+    "predictions_loaded": 40
+   }
+  ]
+ },
+ "checks": [
+  [
+   {
+    "nodes": 900,
+    "relationships": 4105,
+    "expected_nodes": 900,
+    "expected_relationships": 4105,
+    "ok": true
+   }
+  ],
+  [
+   {
+    "kind": "Claim",
+    "got": 338,
+    "expected": 338,
+    "ok": true
+   },
+   {
+    "kind": "Dataset",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "kind": "Entity",
+    "got": 206,
+    "expected": 206,
+    "ok": true
+   },
+   {
+    "kind": "KGERun",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "kind": "PredictedClaim",
+    "got": 250,
+    "expected": 250,
+    "ok": true
+   },
+   {
+    "kind": "Source",
+    "got": 34,
+    "expected": 34,
+    "ok": true
+   },
+   {
+    "kind": "TextChunk",
+    "got": 69,
+    "expected": 69,
+    "ok": true
+   }
+  ],
+  [
+   {
+    "type": "AFFECTS",
+    "got": 15,
+    "expected": 15,
+    "ok": true
+   },
+   {
+    "type": "ASSOCIATED_WITH",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "ASSOCIATED_WITH_ORGANISM",
+    "got": 8,
+    "expected": 8,
+    "ok": true
+   },
+   {
+    "type": "BELONGS_TO_TAXON",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "CAN_CARRY",
+    "got": 3,
+    "expected": 3,
+    "ok": true
+   },
+   {
+    "type": "CAN_CAUSE",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "CAN_TRANSMIT",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "CAUSED_BY",
+    "got": 4,
+    "expected": 4,
+    "ok": true
+   },
+   {
+    "type": "CAUSES_SYMPTOM",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "CAUSE_NOT_SUPPORTED",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "CITES",
+    "got": 419,
+    "expected": 419,
+    "ok": true
+   },
+   {
+    "type": "COLONIZES",
+    "got": 4,
+    "expected": 4,
+    "ok": true
+   },
+   {
+    "type": "CONTAINS",
+    "got": 647,
+    "expected": 647,
+    "ok": true
+   },
+   {
+    "type": "CORRECTS",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "DECREASED_WITH",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "DETECTS",
+    "got": 11,
+    "expected": 11,
+    "ok": true
+   },
+   {
+    "type": "DISPERSED_BY",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "DOUBTFUL_HOST",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "EXTENDS",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "GENERATED_BY",
+    "got": 250,
+    "expected": 250,
+    "ok": true
+   },
+   {
+    "type": "GENOME_OF",
+    "got": 3,
+    "expected": 3,
+    "ok": true
+   },
+   {
+    "type": "HAS_HOST",
+    "got": 4,
+    "expected": 4,
+    "ok": true
+   },
+   {
+    "type": "HAS_MEASUREMENT",
+    "got": 20,
+    "expected": 20,
+    "ok": true
+   },
+   {
+    "type": "HAS_OBJECT",
+    "got": 338,
+    "expected": 338,
+    "ok": true
+   },
+   {
+    "type": "HAS_PARENT",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "HAS_SUBJECT",
+    "got": 338,
+    "expected": 338,
+    "ok": true
+   },
+   {
+    "type": "HAS_SYMPTOM",
+    "got": 27,
+    "expected": 27,
+    "ok": true
+   },
+   {
+    "type": "HYPOTHESIZED_TO_INFLUENCE",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "INDUCED_SYMPTOM",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "ISOLATED_FROM",
+    "got": 3,
+    "expected": 3,
+    "ok": true
+   },
+   {
+    "type": "ISOLATE_OF",
+    "got": 4,
+    "expected": 4,
+    "ok": true
+   },
+   {
+    "type": "KGE_PREDICTED",
+    "got": 250,
+    "expected": 250,
+    "ok": true
+   },
+   {
+    "type": "LOCATED_IN",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "MEMBER_OF_GENUS",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "MENTIONS",
+    "got": 423,
+    "expected": 423,
+    "ok": true
+   },
+   {
+    "type": "MORE_SUSCEPTIBLE_TO",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "NAMING_SUPPORTED_BY",
+    "got": 259,
+    "expected": 259,
+    "ok": true
+   },
+   {
+    "type": "NEAR_QTL",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "NOT_SAME_AS",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "NO_CONTROL_OBSERVED_FOR",
+    "got": 3,
+    "expected": 3,
+    "ok": true
+   },
+   {
+    "type": "NO_CURATIVE_EFFECT_FOR",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "NO_SIGNIFICANT_REDUCTION_FOR",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "ORIGINATES_FROM",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "PART_OF",
+    "got": 60,
+    "expected": 60,
+    "ok": true
+   },
+   {
+    "type": "PATHWAY_FOR",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "PENETRATES",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "PHYLOGENETICALLY_CLOSE_TO",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "PREDICTED_TO_ENCODE",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "PREDICTS_OBJECT",
+    "got": 250,
+    "expected": 250,
+    "ok": true
+   },
+   {
+    "type": "PREDICTS_SUBJECT",
+    "got": 250,
+    "expected": 250,
+    "ok": true
+   },
+   {
+    "type": "PRESENT_IN",
+    "got": 27,
+    "expected": 27,
+    "ok": true
+   },
+   {
+    "type": "RECOMMENDED_FOR",
+    "got": 8,
+    "expected": 8,
+    "ok": true
+   },
+   {
+    "type": "REDUCED_INCIDENCE_OF",
+    "got": 4,
+    "expected": 4,
+    "ok": true
+   },
+   {
+    "type": "REDUCED_SEVERITY_OF",
+    "got": 4,
+    "expected": 4,
+    "ok": true
+   },
+   {
+    "type": "REPORTED_IN",
+    "got": 66,
+    "expected": 66,
+    "ok": true
+   },
+   {
+    "type": "REQUIRES_FOR_GERMINATION",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "SECONDARY_COLONIZER_IN",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "SHOWED_RESISTANCE_TO",
+    "got": 7,
+    "expected": 7,
+    "ok": true
+   },
+   {
+    "type": "SHOWED_SYMPTOM",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "STUDIED_FOR",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "SUPPORTED_BY",
+    "got": 339,
+    "expected": 339,
+    "ok": true
+   },
+   {
+    "type": "SUSPECTED_PATHWAY_FOR",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "TESTED_ON",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "TESTED_POSITIVE_FOR",
+    "got": 1,
+    "expected": 1,
+    "ok": true
+   },
+   {
+    "type": "TRAINED_ON",
+    "got": 2,
+    "expected": 2,
+    "ok": true
+   },
+   {
+    "type": "TRANSMISSION_NOT_DEMONSTRATED_FOR",
+    "got": 3,
+    "expected": 3,
+    "ok": true
+   },
+   {
+    "type": "USES_AGENT",
+    "got": 5,
+    "expected": 5,
+    "ok": true
+   }
+  ],
+  [
+   {
+    "claims_without_source": 0,
+    "claims_without_text": 0,
+    "chunks_without_source": 0,
+    "claims_with_bad_subject_or_object": 0,
+    "semantic_edges_without_claim": 0,
+    "predictions_without_entities": 0,
+    "nodes_without_uri": 0
+   }
+  ]
+ ],
+ "status": "passed",
+ "problems": []
+}

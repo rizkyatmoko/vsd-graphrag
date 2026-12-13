@@ -1,0 +1,303 @@
+{
+ "description": "Post-hoc checks of KGE-predicted links (8 Nov 2026). A check never turns a prediction into a curated Claim; it records what was found so a curator can decide. Status values: didukung_sumber_korpus (a source already in the corpus states it, but no claim encoded it), didukung_sumber_sekunder (a secondary source found online states it), didukung_dengan_catatan (supported but with a caveat that matters), tidak_terverifikasi (only unattributed or unreachable mentions), tidak_ditemukan (targeted search found nothing for this host/place).",
+ "checks": [
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "myanmar",
+   "checked_on": "2026-11-08",
+   "status": "didukung_sumber_sekunder",
+   "note": "DOST-PCAARRD (2016) lists Burma among places with reported VSD cases on cacao.",
+   "sources": [
+    {
+     "citation": "DOST-PCAARRD S&T Media Service (2016, 17 Aug). Agencies convene on detection and control of cacao disease.",
+     "url": "https://newport.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/agencies-convene-on-detection-and-control-of-cacao-disease"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "thailand",
+   "checked_on": "2026-11-08",
+   "status": "didukung_sumber_sekunder",
+   "note": "DOST-PCAARRD (2016) lists Southern Thailand among places with reported VSD cases on cacao.",
+   "sources": [
+    {
+     "citation": "DOST-PCAARRD S&T Media Service (2016, 17 Aug). Agencies convene on detection and control of cacao disease.",
+     "url": "https://newport.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/agencies-convene-on-detection-and-control-of-cacao-disease"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "philippines",
+   "checked_on": "2026-11-08",
+   "status": "didukung_dengan_catatan",
+   "note": "DOST-PCAARRD (2016) lists the Southern Philippines among places with VSD cases, but a 2017 study attributed VSD-like symptoms on cacao in Davao to Lasiodiplodia theobromae, the look-alike the curated package keeps separate (C057). Needs pathogen-confirmed reports.",
+   "sources": [
+    {
+     "citation": "DOST-PCAARRD S&T Media Service (2016, 17 Aug). Agencies convene on detection and control of cacao disease.",
+     "url": "https://newport.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/agencies-convene-on-detection-and-control-of-cacao-disease"
+    },
+    {
+     "citation": "Lasiodiplodia theobromae causes vascular streak dieback (VSD)-like symptoms of cacao in Davao Region, Philippines (2017), DLSU repository record.",
+     "url": "https://animorepository.dlsu.edu.ph/faculty_research/4010"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "india",
+   "checked_on": "2026-11-08",
+   "status": "didukung_sumber_sekunder",
+   "note": "A Kerala Agricultural University thesis abstract (seen via search index; record page did not render) states VSD was first reported in India in 1981 and spread to all cocoa tracts; TNAU Agritech notes KAU released VSD-resistant cocoa varieties CCRP-1 to CCRP-7.",
+   "sources": [
+    {
+     "citation": "Kerala Agricultural University M.Sc. thesis record, KrishiKosh handle 1/5810110091 (abstract via search index).",
+     "url": "https://krishikosh.egranth.ac.in/handle/1/5810110091"
+    },
+    {
+     "citation": "TNAU Agritech Portal: Crop Protection, cocoa diseases.",
+     "url": "https://agritech.tnau.ac.in/crop_protection/cocoa_4.html"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "kerala",
+   "checked_on": "2026-11-08",
+   "status": "didukung_sumber_sekunder",
+   "note": "Same evidence as India: KAU thesis abstract (via search index) and KAU's VSD-resistant CCRP varieties.",
+   "sources": [
+    {
+     "citation": "Kerala Agricultural University M.Sc. thesis record, KrishiKosh handle 1/5810110091 (abstract via search index).",
+     "url": "https://krishikosh.egranth.ac.in/handle/1/5810110091"
+    },
+    {
+     "citation": "TNAU Agritech Portal: Crop Protection, cocoa diseases.",
+     "url": "https://agritech.tnau.ac.in/crop_protection/cocoa_4.html"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "sabah",
+   "checked_on": "2026-11-08",
+   "status": "didukung_sumber_sekunder",
+   "note": "DOST-PCAARRD (2016): VSD has been a major problem in large commercial plantations in West Malaysia and Sabah.",
+   "sources": [
+    {
+     "citation": "DOST-PCAARRD S&T Media Service (2016, 17 Aug). Agencies convene on detection and control of cacao disease.",
+     "url": "https://newport.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/agencies-convene-on-detection-and-control-of-cacao-disease"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "west_malaysia",
+   "checked_on": "2026-11-08",
+   "status": "didukung_sumber_sekunder",
+   "note": "DOST-PCAARRD (2016): VSD has been a major problem in large commercial plantations in West Malaysia and Sabah.",
+   "sources": [
+    {
+     "citation": "DOST-PCAARRD S&T Media Service (2016, 17 Aug). Agencies convene on detection and control of cacao disease.",
+     "url": "https://newport.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/agencies-convene-on-detection-and-control-of-cacao-disease"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "hainan",
+   "checked_on": "2026-11-08",
+   "status": "tidak_terverifikasi",
+   "note": "Only an unattributed search summary mentions Hainan Island among VSD areas (citing Guest & Keane 2007); a direct search found no report of VSD on cacao in Hainan.",
+   "sources": []
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "china",
+   "checked_on": "2026-11-08",
+   "status": "tidak_terverifikasi",
+   "note": "As for Hainan: no direct report of VSD on cacao in China found; EPPO presence may reflect other hosts.",
+   "sources": []
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "cambodia",
+   "checked_on": "2026-11-08",
+   "status": "tidak_ditemukan",
+   "note": "Searches found R. theobromae in Cambodia only on cassava (CWBD, Leiva et al. 2023); no cacao VSD report found. Likely a host-transfer error of the presence -> report pattern.",
+   "sources": []
+  },
+  {
+   "head": "cwbd",
+   "relation": "REPORTED_IN",
+   "tail": "suriname",
+   "checked_on": "2026-11-08",
+   "status": "didukung_dengan_catatan",
+   "note": "EPPO: R. theobromae first recorded in Suriname in 2025, in cassava fields in the Marowijne region (EPPO RS 2026/072); CELOS attributed the cassava disease to a fungus (StarNeuws, 27 Feb 2026). Not officially confirmed by the NPPO.",
+   "sources": [
+    {
+     "citation": "EPPO Global Database. Rhizoctonia theobromae (ONCOTH), distribution: Suriname (accessed 8 Nov 2026).",
+     "url": "https://gd.eppo.int/taxon/ONCOTH/distribution/SR"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "french_guiana",
+   "checked_on": "2026-11-08",
+   "status": "didukung_dengan_catatan",
+   "note": "Only a 2026 preprint (S29): young cacao next to CWBD cassava showed vascular necrosis and was PCR-positive for R. theobromae; the authors state causality is not established. Not a VSD report in the curated sense.",
+   "sources": [
+    {
+     "citation": "Sayadi Maazou et al. (2026). Cassava witches' broom disease in French Guiana: a threat to cacao cultivation and its biodiversity? bioRxiv (preprint).",
+     "url": "https://bio.sciencecast.org/casts/sm82i41qjho6"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "para",
+   "checked_on": "2026-11-08",
+   "status": "tidak_ditemukan",
+   "note": "R. theobromae in Pará is documented on cassava (CWBD) only. Note that cacao 'witches' broom' in Brazil is a different disease (Moniliophthora perniciosa). Likely a host-transfer error of the presence -> report pattern.",
+   "sources": [
+    {
+     "citation": "Ceci, M. (2025). Fungo vindo da Ásia destrói plantações de mandioca da região Norte. Revista Pesquisa FAPESP.",
+     "url": "https://revistapesquisa.fapesp.br/fungo-vindo-da-asia-destroi-plantacoes-de-mandioca-da-regiao-norte/"
+    }
+   ]
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "amapa",
+   "checked_on": "2026-11-08",
+   "status": "tidak_ditemukan",
+   "note": "R. theobromae in Amapá is documented on cassava (CWBD) only; no cacao VSD report found.",
+   "sources": []
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "brazil",
+   "checked_on": "2026-11-08",
+   "status": "tidak_ditemukan",
+   "note": "R. theobromae in Brazil is documented on cassava (CWBD) only; cacao 'witches' broom' in Brazil is Moniliophthora perniciosa, a different disease.",
+   "sources": []
+  },
+  {
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "tail": "laos",
+   "checked_on": "2026-11-08",
+   "status": "tidak_ditemukan",
+   "note": "Searches found R. theobromae in Laos only on cassava (CWBD; isolate LAO1); no cacao VSD report found. Likely a host-transfer error of the presence -> report pattern.",
+   "sources": []
+  },
+  {
+   "head": "morphology",
+   "relation": "DETECTS",
+   "tail": "rt",
+   "status": "didukung_sumber_korpus",
+   "note": "S05 (chunk VSD016): West Sumatra identification used morphology of hyphae, basidiocarps and basidiospores (no PCR); S33: basidiocarp spore and basidium dimensions matched C. theobromae. Not encoded as a claim in v1.0.0.",
+   "sources": [
+    {
+     "citation": "Trisno, Reflin & Martinius (2016). Jurnal Fitopatologi Indonesia 12(4):142 [S05].",
+     "url": "https://doi.org/10.14692/jfi.12.4.142"
+    },
+    {
+     "citation": "Parawansa et al. (2022). Tropical Plant Pathology 47:754-769 [S33].",
+     "url": "https://doi.org/10.1007/s40858-022-00526-9"
+    }
+   ],
+   "checked_on": "2026-11-08"
+  },
+  {
+   "head": "cwbd",
+   "relation": "CAUSED_BY",
+   "tail": "rt",
+   "status": "didukung_dengan_catatan",
+   "note": "IPPC (S20) calls R. theobromae the strongly supported causal agent of CWBD in Lao PDR and the Philippines; isolates from CWBD cassava were identified as C. theobromae (S24, S31). Koch's postulates are not reported as complete, so the graph keeps ASSOCIATED_WITH_ORGANISM.",
+   "sources": [
+    {
+     "citation": "IPPC Pest Alert, Rhizoctonia theobromae (27 Nov 2025) [S20].",
+     "url": "https://ippc.int/en/core-activities/capacity-development/programmes/strenghtening-pest-outbreak-alert-and-response-systems/pest-alerts-d/2/"
+    },
+    {
+     "citation": "Gil-Ordóñez et al. (2024). Scientific Reports 14:18139 [S24].",
+     "url": "https://doi.org/10.1038/s41598-024-69061-8"
+    }
+   ],
+   "checked_on": "2026-11-08"
+  },
+  {
+   "head": "cwbd",
+   "relation": "AFFECTS",
+   "tail": "cacao",
+   "status": "didukung_dengan_catatan",
+   "note": "Only the 2026 French Guiana preprint (S29): cacao planted beside CWBD cassava developed vascular necrosis and was PCR-positive for R. theobromae (100% identical to the cassava sequences). Causality not established; symptoms on cacao would be VSD-like, so 'CWBD affects cacao' is better read as 'the CWBD-associated fungus can infect cacao'.",
+   "sources": [
+    {
+     "citation": "Sayadi Maazou et al. (2026). bioRxiv preprint [S29].",
+     "url": "https://bio.sciencecast.org/casts/sm82i41qjho6"
+    }
+   ],
+   "checked_on": "2026-11-08"
+  },
+  {
+   "head": "rt",
+   "relation": "COLONIZES",
+   "tail": "leaf_scar",
+   "status": "didukung_sumber_korpus",
+   "note": "S20 (chunk ENR005): basidiospores are released from infected leaf scars or petiole surfaces under humid conditions, which requires colonised leaf scars; S12 describes discoloured dots on cut leaf scars.",
+   "sources": [
+    {
+     "citation": "IPPC Pest Alert, Rhizoctonia theobromae (27 Nov 2025) [S20].",
+     "url": "https://ippc.int/en/core-activities/capacity-development/programmes/strenghtening-pest-outbreak-alert-and-response-systems/pest-alerts-d/2/"
+    }
+   ],
+   "checked_on": "2026-11-08"
+  },
+  {
+   "head": "budwood",
+   "relation": "CAN_CARRY",
+   "tail": "rt",
+   "status": "didukung_sumber_korpus",
+   "note": "S13 (CacaoNet 2024) warns that vegetative material from infested areas can carry the VSD pathogen (claim C043 on 'Bahan vegetatif kakao'); budwood is vegetative material and is held in intermediate quarantine for this reason (chunk VSD032).",
+   "sources": [
+    {
+     "citation": "End, Daymond & Hadley (eds.) (2024). Technical Guidelines for the Safe Movement of Cacao Germplasm [S13].",
+     "url": "https://www.cacaonet.org/fileadmin/templates/CacaoNet/Uploads/publications/Safe_Movement_Guidelines_2024_ENGLISH_VERSION.pdf"
+    }
+   ],
+   "checked_on": "2026-11-08"
+  },
+  {
+   "head": "tool_use",
+   "relation": "PATHWAY_FOR",
+   "tail": "rt",
+   "status": "didukung_sumber_sekunder",
+   "note": "For the US Ceratobasidium the EPPO Alert List (S21) suspects pruning/grafting tools; for R. theobromae on cassava in Brazil, Revista Pesquisa FAPESP (S34) reports that spores likely arrived on tools or infected plants and recommends cleaning tools. Not demonstrated experimentally.",
+   "sources": [
+    {
+     "citation": "Ceci, M. (2025). Revista Pesquisa FAPESP [S34].",
+     "url": "https://revistapesquisa.fapesp.br/fungo-vindo-da-asia-destroi-plantacoes-de-mandioca-da-regiao-norte/"
+    }
+   ],
+   "checked_on": "2026-11-08"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+[qa-A] split 0: 15 questions (431s)
+[qa-A] split 1: 11 questions (763s)
+[qa-A] split 2: 19 questions (1287s)
+Traceback (most recent call last):
+  File "<project>\kg\scripts\graphrag_eval.py", line 238, in <module>
+    main()
+  File "<project>\kg\scripts\graphrag_eval.py", line 234, in main
+    stage_qa()
+  File "<project>\kg\scripts\graphrag_eval.py", line 146, in stage_qa
+    ans = fn()["answer"]
+          ^^^^
+  File "<project>\kg\scripts\graphrag_eval.py", line 142, in <lambda>
+    ("kg", lambda: rag_kg.answer(q, mode="graph", n_chunks=0)),
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\kg\scripts\graphrag.py", line 170, in answer
+    return dict(answer=chat(SYSTEM, f"{ctx}\n\nQuestion: {question}"), context=r)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\kg\scripts\graphrag.py", line 62, in chat
+    d = _post("/api/chat", {"model": LLM_MODEL, "think": False, "stream": False,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\kg\scripts\graphrag.py", line 49, in _post
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Python312\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error

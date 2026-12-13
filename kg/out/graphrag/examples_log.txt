@@ -1,0 +1,43 @@
+Q: What causes vascular streak dieback of cacao?
+  none : Vascular streak dieback (VSD) of cacao is caused by the fungus **_Crinipellina siamensis_** (formerly placed in the genus *Phytophthora* as *Phytophthora virescens*, but it is now recognized as a true fungus, not an oomycete).
+
+Key points:
+
+- **Pathogen:** _Crinipellina siamensis_ (syn. _Phytophthor
+  graph: Based on the context facts, vascular streak dieback (VSD) of cacao is caused by **Rhizoctonia theobromae**.
+
+**Supporting facts:**
+- [C002] VSD CAUSED_BY Rhizoctonia theobromae. "Patogen VSD dinormalisasi sebagai Rhizoctonia theobromae."
+- [E032] VSD CAUSED_BY Rhizoctonia theobromae. "IPPC menyataka
+
+Q: Which organism is associated with cassava witches' broom disease?
+  none : Cassava witches' broom disease is caused by the fungus **Crinipella clipei** (also known as *Crinipella sinensis*). This ascomycete fungus infects cassava (*Manihot esculenta*) and causes the characteristic proliferation of shoots, resulting in the "witches' broom" symptom where dense clusters of sm
+  graph: The organism associated with cassava witches' broom disease is **Rhizoctonia theobromae**.
+
+Supporting facts:
+- [E186] "R. theobromae terasosiasi dengan wabah sapu setan singkong di Brasil."
+- [E142] "Isolat dari singkong bergejala CWBD diidentifikasi sebagai C. theobromae."
+- [E187] "R. theobromae 
+
+Q: Can cocoa seed transmit vascular streak dieback?
+  none : **No.** Cocoa seed is **not** a recognized means of transmitting Vascular Streak Dieback (VSD).
+
+VSD is caused by the bacterium *Xylella fastidiosa* subsp. *paucillata*. The primary transmission routes are:
+
+- **Insect vectors** – primarily the cocoa mirid bug *Sylvia megnini* (and possibly other le
+  graph: Yes. According to the context, transmission of vascular streak dieback (VSD) through cocoa seed has not been demonstrated.
+
+- [C044] Biji kakao TRANSMISSION_NOT_DEMONSTRATED_FOR VSD. "Pedoman melaporkan bahwa penularan VSD melalui biji belum didemonstrasikan."
+- [E161] VSD TRANSMISSION_NOT_DEMONSTRA
+
+Q: Which cocoa clones showed resistance to VSD?
+  none : **VSD** stands for **Vascular Streak Dieback**, a disease of cocoa (*Theobroma cacao*) caused by the bacterium ***Corynebacterium michiganense*** (syn. *C. pseudomycola*).
+
+Cocoa clones that have shown resistance or tolerance to VSD include:
+
+- **CCN-48** (also known as **TETRA** or **Tete**) — a hy
+  graph: Based on the context facts, the following cocoa clones showed resistance to VSD:
+
+- **PBC123** [E202] - showed consistently high resistance to VSD across three counties in Sulawesi. In field trials, PBC123 had a symptomatic leaf proportion of 32.6% [ENR028].
+- **M-05** [E203] - showed consistently h
+

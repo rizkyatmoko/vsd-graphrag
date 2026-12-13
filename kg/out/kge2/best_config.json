@@ -1,0 +1,10 @@
+{
+ "model": "RotatE",
+ "embedding_dim": 32,
+ "lr": 0.005954553793888988,
+ "batch_size": 128,
+ "loss": "ce",
+ "label_smoothing": 0.0,
+ "n3": 0.001,
+ "weight_decay": 1e-06
+}

@@ -1,0 +1,442 @@
+[
+ {
+  "uri": "urn:vsd-kakao:source:S18",
+  "id": "S18",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "European and Mediterranean Plant Protection Organization"
+  ],
+  "year": null,
+  "title": "Rhizoctonia theobromae (ONCOTH): distribution",
+  "publication": "EPPO Global Database",
+  "type": "basis_data_sebaran_resmi",
+  "url": "https://gd.eppo.int/taxon/ONCOTH/distribution",
+  "doi": null,
+  "access_level": "halaman_basis_data_dibaca",
+  "access_note": "Tabel sebaran dibaca 8 November 2026. Status berlaku untuk organisme pada semua inang; tabel tidak memuat tahun laporan pertama.",
+  "bibliography": "European and Mediterranean Plant Protection Organization. (tanpa tahun). Rhizoctonia theobromae (ONCOTH): distribution. EPPO Global Database. Diakses 8 November 2026.",
+  "consulted_urls": [
+   "https://gd.eppo.int/taxon/ONCOTH/distribution"
+  ]
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S19",
+  "id": "S19",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "European and Mediterranean Plant Protection Organization"
+  ],
+  "year": null,
+  "title": "Rhizoctonia theobromae (ONCOTH): host plants",
+  "publication": "EPPO Global Database",
+  "type": "basis_data_inang_resmi",
+  "url": "https://gd.eppo.int/taxon/ONCOTH/hosts",
+  "doi": null,
+  "access_level": "halaman_basis_data_dibaca",
+  "access_note": "Daftar inang dibaca 8 November 2026. EPPO menyatakan kategori inang bersifat indikatif.",
+  "bibliography": "European and Mediterranean Plant Protection Organization. (tanpa tahun). Rhizoctonia theobromae (ONCOTH): host plants. EPPO Global Database. Diakses 8 November 2026.",
+  "consulted_urls": [
+   "https://gd.eppo.int/taxon/ONCOTH/hosts"
+  ]
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S20",
+  "id": "S20",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "IPPC Secretariat",
+   "POARS Steering Group"
+  ],
+  "year": 2025,
+  "title": "IPPC Pest Alert – Rhizoctonia theobromae (Cantharellales: Ceratobasidiaceae)",
+  "publication": "International Plant Protection Convention (IPPC)",
+  "type": "peringatan_hama_resmi",
+  "url": "https://ippc.int/en/core-activities/capacity-development/programmes/strenghtening-pest-outbreak-alert-and-response-systems/pest-alerts-d/2/",
+  "doi": null,
+  "access_level": "halaman_resmi_dibaca",
+  "access_note": "Halaman peringatan dibaca 8 November 2026. Tanggal terbit 27 November 2025. Penomoran rujukan di halaman tidak konsisten.",
+  "bibliography": "IPPC Secretariat. (2025, 27 November). IPPC Pest Alert – Rhizoctonia theobromae (Cantharellales: Ceratobasidiaceae). POARS, International Plant Protection Convention.",
+  "consulted_urls": [
+   "https://ippc.int/en/core-activities/capacity-development/programmes/strenghtening-pest-outbreak-alert-and-response-systems/pest-alerts-d/2/"
+  ],
+  "date_published": "2025-11-27"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S21",
+  "id": "S21",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "European and Mediterranean Plant Protection Organization"
+  ],
+  "year": 2026,
+  "title": "EPPO Alert List – Vascular streak dieback (woody ornamentals, USA)",
+  "publication": "EPPO Alert List",
+  "type": "daftar_waspada_resmi",
+  "url": "https://eppo.int/ACTIVITIES/plant_quarantine/alert_list_fungi/vascular_streak_dieback",
+  "doi": null,
+  "access_level": "halaman_resmi_dibaca",
+  "access_note": "Halaman Alert List dibaca 8 November 2026; merujuk EPPO RS 2024/110 dan RS 2026/014. Tahun mengikuti pembaruan terakhir yang dirujuk halaman.",
+  "bibliography": "European and Mediterranean Plant Protection Organization. (2026). EPPO Alert List – Vascular streak dieback. Diakses 8 November 2026.",
+  "consulted_urls": [
+   "https://eppo.int/ACTIVITIES/plant_quarantine/alert_list_fungi/vascular_streak_dieback"
+  ]
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S22",
+  "id": "S22",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "K. H. Belay",
+   "S. Abdelrazek",
+   "S. Kaur",
+   "R. Mazloom",
+   "D. Bily",
+   "T. Gyatso",
+   "F. A. Avin",
+   "J. Bonkowski",
+   "P. Liyanapathiranage",
+   "L. Rodriguez Salamanca",
+   "L. S. Heath",
+   "F. Baysal-Gurel",
+   "B. A. Vinatzer"
+  ],
+  "year": 2026,
+  "title": "Genomic insights into Ceratobasidium sp. associated with vascular streak dieback of woody ornamentals in the United States using a metagenomic sequencing approach",
+  "publication": "Microbiology Spectrum",
+  "type": "artikel_penelitian",
+  "url": "https://doi.org/10.1128/spectrum.02523-25",
+  "doi": "10.1128/spectrum.02523-25",
+  "access_level": "teks_lengkap_sebagian_dibaca",
+  "access_note": "Teks lengkap PMC12955466 dibaca sekitar 100.000 karakter pertama (pendahuluan, metode, hasil, sebagian diskusi). Nama penulis dicatat dalam bentuk inisial sesuai sumber.",
+  "bibliography": "Belay, K. H., Abdelrazek, S., Kaur, S., Mazloom, R., Bily, D., Gyatso, T., Avin, F. A., Bonkowski, J., Liyanapathiranage, P., Rodriguez Salamanca, L., Heath, L. S., Baysal-Gurel, F., & Vinatzer, B. A. (2026). Genomic insights into Ceratobasidium sp. associated with vascular streak dieback of woody ornamentals in the United States using a metagenomic sequencing approach. Microbiology Spectrum, 14(3), e02523-25.",
+  "consulted_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955466"
+  ],
+  "volume": "14",
+  "issue": "3",
+  "pages": "e02523-25"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S23",
+  "id": "S23",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "A. M. Leiva",
+   "J. M. Pardo",
+   "W. Arinaitwe",
+   "et al."
+  ],
+  "year": 2023,
+  "title": "Ceratobasidium sp. is associated with cassava witches' broom disease, a re-emerging threat to cassava cultivation in Southeast Asia",
+  "publication": "Scientific Reports",
+  "type": "artikel_penelitian",
+  "url": "https://doi.org/10.1038/s41598-023-49735-5",
+  "doi": "10.1038/s41598-023-49735-5",
+  "access_level": "abstrak_dan_ringkasan_terindeks",
+  "access_note": "Isi dibatasi pada abstrak dan ringkasan terindeks (PMC10728180, DOAJ) serta abstrak konferensi APPS 2023 (CGSpace hdl 10568/138757). Daftar penulis lengkap belum diverifikasi.",
+  "bibliography": "Leiva, A. M., Pardo, J. M., Arinaitwe, W., et al. (2023). Ceratobasidium sp. is associated with cassava witches' broom disease, a re-emerging threat to cassava cultivation in Southeast Asia. Scientific Reports, 13, 22500.",
+  "consulted_urls": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10728180/",
+   "https://cgspace.cgiar.org/items/99a244f4-bda5-4941-a584-caa435283ae0/full"
+  ],
+  "volume": "13",
+  "pages": "22500"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S24",
+  "id": "S24",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "A. Gil-Ordóñez",
+   "J. M. Pardo",
+   "S. Sheat",
+   "et al."
+  ],
+  "year": 2024,
+  "title": "Isolation, genome analysis and tissue localization of Ceratobasidium theobromae, a new encounter pathogen of cassava in Southeast Asia",
+  "publication": "Scientific Reports",
+  "type": "artikel_penelitian",
+  "url": "https://doi.org/10.1038/s41598-024-69061-8",
+  "doi": "10.1038/s41598-024-69061-8",
+  "access_level": "abstrak_dan_ringkasan_terindeks",
+  "access_note": "Isi dibatasi pada abstrak terindeks (DOAJ, Alliance Bioversity-CIAT). Daftar penulis lengkap belum diverifikasi.",
+  "bibliography": "Gil-Ordóñez, A., Pardo, J. M., Sheat, S., et al. (2024). Isolation, genome analysis and tissue localization of Ceratobasidium theobromae, a new encounter pathogen of cassava in Southeast Asia. Scientific Reports, 14(1), 18139.",
+  "consulted_urls": [
+   "https://alliancebioversityciat.org/publications-data/isolation-genome-analysis-and-tissue-localization-ceratobasidium-theobromae-new"
+  ],
+  "volume": "14",
+  "issue": "1",
+  "pages": "18139"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S25",
+  "id": "S25",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "Shahin S. Ali",
+   "Asman Asman",
+   "Jonathan Shao",
+   "Amanda P. Firmansyah",
+   "Agung W. Susilo",
+   "Ade Rosmana",
+   "Peter McMahon",
+   "Muhammad Junaid",
+   "David Guest",
+   "Tee Yei Kheng",
+   "Lyndel W. Meinhardt",
+   "Bryan A. Bailey"
+  ],
+  "year": 2019,
+  "title": "Draft genome sequence of fastidious pathogen Ceratobasidium theobromae, which causes vascular-streak dieback in Theobroma cacao",
+  "publication": "Fungal Biology and Biotechnology",
+  "type": "artikel_penelitian",
+  "url": "https://doi.org/10.1186/s40694-019-0077-6",
+  "doi": "10.1186/s40694-019-0077-6",
+  "access_level": "abstrak_dibaca",
+  "access_note": "Isi dibatasi pada abstrak (PMC6767637).",
+  "bibliography": "Ali, S. S., Asman, A., Shao, J., Firmansyah, A. P., Susilo, A. W., Rosmana, A., McMahon, P., Junaid, M., Guest, D., Kheng, T. Y., Meinhardt, L. W., & Bailey, B. A. (2019). Draft genome sequence of fastidious pathogen Ceratobasidium theobromae, which causes vascular-streak dieback in Theobroma cacao. Fungal Biology and Biotechnology, 6, 14.",
+  "consulted_urls": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6767637/"
+  ],
+  "volume": "6",
+  "pages": "14"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S26",
+  "id": "S26",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "David Guest",
+   "Philip Keane"
+  ],
+  "year": 2007,
+  "title": "Vascular-Streak Dieback: A New Encounter Disease of Cacao in Papua New Guinea and Southeast Asia Caused by the Obligate Basidiomycete Oncobasidium theobromae",
+  "publication": "Phytopathology",
+  "type": "artikel_ulasan",
+  "url": "https://doi.org/10.1094/PHYTO-97-12-1654",
+  "doi": "10.1094/PHYTO-97-12-1654",
+  "access_level": "abstrak_dibaca",
+  "access_note": "Isi dibatasi pada abstrak (APS, PubMed).",
+  "bibliography": "Guest, D., & Keane, P. (2007). Vascular-Streak Dieback: A New Encounter Disease of Cacao in Papua New Guinea and Southeast Asia Caused by the Obligate Basidiomycete Oncobasidium theobromae. Phytopathology, 97(12), 1654–1657.",
+  "consulted_urls": [
+   "https://apsnet.org/publications/phytopathology/2007/December/Pages/97_12_1654.aspx"
+  ],
+  "volume": "97",
+  "issue": "12",
+  "pages": "1654–1657"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S27",
+  "id": "S27",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "A. Rosmana",
+   "N. Nasaruddin",
+   "H. Hendarto",
+   "A. A. Hakkar",
+   "N. Agriansyah"
+  ],
+  "year": 2016,
+  "title": "Endophytic Association of Trichoderma asperellum within Theobroma cacao Suppresses Vascular Streak Dieback Incidence and Promotes Side Graft Growth",
+  "publication": "Mycobiology",
+  "type": "artikel_penelitian",
+  "url": "https://doi.org/10.5941/MYCO.2016.44.3.180",
+  "doi": "10.5941/MYCO.2016.44.3.180",
+  "access_level": "teks_lengkap_dibaca",
+  "access_note": "Teks lengkap PMC5078131 dibaca. Angka kejadian pada abstrak dan bagian hasil sedikit berbeda; korpus memakai bagian hasil.",
+  "bibliography": "Rosmana, A., Nasaruddin, N., Hendarto, H., Hakkar, A. A., & Agriansyah, N. (2016). Endophytic Association of Trichoderma asperellum within Theobroma cacao Suppresses Vascular Streak Dieback Incidence and Promotes Side Graft Growth. Mycobiology, 44(3), 180–186.",
+  "consulted_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5078131"
+  ],
+  "volume": "44",
+  "issue": "3",
+  "pages": "180–186"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S28",
+  "id": "S28",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "Wouter Vanhove",
+   "Niels Vanhoudt",
+   "Patrick Van Damme"
+  ],
+  "year": 2016,
+  "title": "Biocontrol of vascular streak dieback (Ceratobasidium theobromae) on cacao through induced systemic resistance and direct antagonism",
+  "publication": "Biocontrol Science and Technology",
+  "type": "artikel_penelitian",
+  "url": "https://doi.org/10.1080/09583157.2015.1128527",
+  "doi": "10.1080/09583157.2015.1128527",
+  "access_level": "abstrak_dan_ringkasan_terindeks",
+  "access_note": "Halaman penerbit menolak akses (HTTP 403); isi dibatasi pada abstrak terindeks (AGRIS, CORE). Volume dan halaman belum diverifikasi.",
+  "bibliography": "Vanhove, W., Vanhoudt, N., & Van Damme, P. (2016). Biocontrol of vascular streak dieback (Ceratobasidium theobromae) on cacao through induced systemic resistance and direct antagonism. Biocontrol Science and Technology.",
+  "consulted_urls": [
+   "https://agris.fao.org/search/en/records/65de9d944c5aef494fdcc0cd",
+   "https://core.ac.uk/works/11289354"
+  ]
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S29",
+  "id": "S29",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "A.-R. Sayadi Maazou",
+   "F. Doare",
+   "E. Louisanna",
+   "H. Vignes",
+   "D. Tharreau",
+   "H. Adreit",
+   "C. Cayron",
+   "G. M. Ten Hoopen"
+  ],
+  "year": 2026,
+  "title": "Cassava witches' broom disease in French Guiana: a threat to cacao cultivation and its biodiversity?",
+  "publication": "bioRxiv (pracetak, belum ditelaah sejawat)",
+  "type": "pracetak",
+  "url": "https://bio.sciencecast.org/casts/sm82i41qjho6",
+  "doi": "10.64898/2026.04.05.716555",
+  "access_level": "ringkasan_pracetak_dibaca",
+  "access_note": "Pracetak 8 April 2026, belum ditelaah sejawat. DOI dicatat sesuai halaman ScienceCast dan belum diverifikasi di bioRxiv.",
+  "bibliography": "Sayadi Maazou, A.-R., Doare, F., Louisanna, E., Vignes, H., Tharreau, D., Adreit, H., Cayron, C., & Ten Hoopen, G. M. (2026). Cassava witches' broom disease in French Guiana: a threat to cacao cultivation and its biodiversity? bioRxiv (preprint).",
+  "consulted_urls": [
+   "https://bio.sciencecast.org/casts/sm82i41qjho6"
+  ],
+  "preprint": true
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S30",
+  "id": "S30",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "S. A. S. Oliveira",
+   "S. Sheat",
+   "P. Margaria",
+   "et al."
+  ],
+  "year": 2025,
+  "title": "Rhizoctonia theobromae associated with a severe witches' broom outbreak in cassava of the Brazilian rainforest and evidence of its Southeast Asian origin",
+  "publication": "bioRxiv (pracetak, belum ditelaah sejawat)",
+  "type": "pracetak",
+  "url": "https://doi.org/10.1101/2025.02.14.638269",
+  "doi": "10.1101/2025.02.14.638269",
+  "access_level": "ringkasan_terindeks",
+  "access_note": "Pracetak Februari 2025, belum ditelaah sejawat; isi dibatasi pada ringkasan terindeks dan rujukan IPPC. Daftar penulis lengkap belum diverifikasi.",
+  "bibliography": "Oliveira, S. A. S., Sheat, S., Margaria, P., et al. (2025). Rhizoctonia theobromae associated with a severe witches' broom outbreak in cassava of the Brazilian rainforest and evidence of its Southeast Asian origin. bioRxiv (preprint).",
+  "consulted_urls": [
+   "https://www.biorxiv.org/content/10.1101/2025.02.14.638269.full.pdf"
+  ],
+  "preprint": true
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S31",
+  "id": "S31",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "D. M. Landicho",
+   "R. J. M. Montañez",
+   "V. S. Manayon",
+   "et al."
+  ],
+  "year": 2025,
+  "title": "Detection, isolation, and identification of Rhizoctonia theobromae associated with Cassava witches' broom disease in the Philippines",
+  "publication": "Physiological and Molecular Plant Pathology",
+  "type": "artikel_penelitian",
+  "url": "https://gd.eppo.int/taxon/ONCOTH/distribution/PH",
+  "doi": null,
+  "access_level": "metadata_dan_rujukan_basis_data",
+  "access_note": "Judul, jurnal, dan provinsi deteksi diambil dari rujukan EPPO dan IPPC; abstrak dan teks lengkap belum dibaca.",
+  "bibliography": "Landicho, D. M., Montañez, R. J. M., Manayon, V. S., et al. (2025). Detection, isolation, and identification of Rhizoctonia theobromae associated with Cassava witches' broom disease in the Philippines. Physiological and Molecular Plant Pathology, 140, 102872.",
+  "consulted_urls": [
+   "https://gd.eppo.int/taxon/ONCOTH/distribution/PH"
+  ],
+  "volume": "140",
+  "pages": "102872"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S32",
+  "id": "S32",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "J. M. Pardo",
+   "A. Gil-Ordóñez",
+   "A. M. Leiva",
+   "et al."
+  ],
+  "year": 2024,
+  "title": "First report of cassava witches' broom disease and Ceratobasidium theobromae in the Americas",
+  "publication": "New Disease Reports",
+  "type": "laporan_penyakit_baru",
+  "url": "https://cgiar.org/research/publication/first-report-cassava-witches-broom-disease-ceratobasidium-theobromae-americas",
+  "doi": null,
+  "access_level": "metadata_dan_ringkasan_basis_data",
+  "access_note": "Isi dibatasi pada ringkasan EPPO Reporting Service dan rujukan IPPC.",
+  "bibliography": "Pardo, J. M., Gil-Ordóñez, A., Leiva, A. M., et al. (2024). First report of cassava witches' broom disease and Ceratobasidium theobromae in the Americas. New Disease Reports, 50(1), e70002.",
+  "consulted_urls": [
+   "https://cgiar.org/research/publication/first-report-cassava-witches-broom-disease-ceratobasidium-theobromae-americas"
+  ],
+  "volume": "50",
+  "issue": "1",
+  "pages": "e70002"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S33",
+  "id": "S33",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "A. K. Parawansa",
+   "et al."
+  ],
+  "year": 2022,
+  "title": "Severity and changed symptoms of vascular streak dieback caused by Ceratobasidium theobromae in several cocoa (Theobroma cacao) clones in Sulawesi, Indonesia",
+  "publication": "Tropical Plant Pathology",
+  "type": "artikel_penelitian",
+  "url": "https://doi.org/10.1007/s40858-022-00526-9",
+  "doi": "10.1007/s40858-022-00526-9",
+  "access_level": "abstrak_terindeks",
+  "access_note": "Isi dibatasi pada abstrak terindeks (X-MOL, Pestinfo). Ringkasan hanya menyebut nama keluarga penulis pertama; inisial disimpulkan dari S06 dan daftar penulis lengkap belum diverifikasi.",
+  "bibliography": "Parawansa, A. K., et al. (2022). Severity and changed symptoms of vascular streak dieback caused by Ceratobasidium theobromae in several cocoa (Theobroma cacao) clones in Sulawesi, Indonesia. Tropical Plant Pathology, 47, 754–769.",
+  "consulted_urls": [
+   "https://x-mol.com/paper/1563596011459547136"
+  ],
+  "volume": "47",
+  "pages": "754–769"
+ },
+ {
+  "uri": "urn:vsd-kakao:source:S34",
+  "id": "S34",
+  "dataset_id": "vsd-kakao-enrichment-2026-11-08",
+  "accessed_on": "2026-11-08",
+  "authors": [
+   "Mariana Ceci"
+  ],
+  "year": 2025,
+  "title": "Fungo vindo da Ásia destrói plantações de mandioca da região Norte",
+  "publication": "Revista Pesquisa FAPESP",
+  "type": "artikel_media_sains",
+  "url": "https://revistapesquisa.fapesp.br/fungo-vindo-da-asia-destroi-plantacoes-de-mandioca-da-regiao-norte/",
+  "doi": null,
+  "access_level": "teks_lengkap_dibaca",
+  "access_note": "Artikel media sains, terbit daring 15 November 2025 (diperbarui 2 Desember 2025). Bukan publikasi penelitian primer.",
+  "bibliography": "Ceci, M. (2025, 15 November). Fungo vindo da Ásia destrói plantações de mandioca da região Norte. Revista Pesquisa FAPESP, 358.",
+  "consulted_urls": [
+   "https://revistapesquisa.fapesp.br/fungo-vindo-da-asia-destroi-plantacoes-de-mandioca-da-regiao-norte/"
+  ],
+  "date_published": "2025-11-15"
+ }
+]

@@ -1,0 +1,16 @@
+device=cuda (NVIDIA GeForce RTX 5060 Ti) entities=233 relations=55 semantic=291 background=232
+[hpo] TransE: best valid MRR=0.709 (52s, 23 pruned) {'model': 'TransE', 'embedding_dim': 32, 'lr': 0.02519951508592281, 'batch_size': 128, 'loss': 'bce', 'label_smoothing': 0.0, 'n3': 0.0, 'weight_decay': 1e-05, 'scoring_fct_norm': 1}
+[hpo] DistMult: best valid MRR=0.597 (44s, 15 pruned) {'model': 'DistMult', 'embedding_dim': 64, 'lr': 0.03204526619856627, 'batch_size': 1024, 'loss': 'ce', 'label_smoothing': 0.0, 'n3': 0.01, 'weight_decay': 1e-06}
+[hpo] ComplEx: best valid MRR=0.700 (197s, 22 pruned) {'model': 'ComplEx', 'embedding_dim': 64, 'lr': 0.04738159547885419, 'batch_size': 128, 'loss': 'ce', 'label_smoothing': 0.1, 'n3': 0.01, 'weight_decay': 0.0}
+[hpo] RotatE: best valid MRR=0.716 (123s, 19 pruned) {'model': 'RotatE', 'embedding_dim': 32, 'lr': 0.005954553793888988, 'batch_size': 128, 'loss': 'ce', 'label_smoothing': 0.0, 'n3': 0.001, 'weight_decay': 1e-06}
+[hpo] TuckER: best valid MRR=0.723 (104s, 16 pruned) {'model': 'TuckER', 'embedding_dim': 64, 'lr': 0.016667793929078478, 'batch_size': 256, 'loss': 'ce', 'label_smoothing': 0.1, 'n3': 0.05, 'weight_decay': 1e-05, 'relation_dim': 64, 'dropout': 0.43609781956569144}
+[cv] split 0 (test=25): random=0.241, popularity=0.332, pathcount=0.427, TransE=0.614, DistMult=0.570, ComplEx=0.636, RotatE=0.618, TuckER=0.651
+[cv] split 1 (test=28): random=0.223, popularity=0.386, pathcount=0.539, TransE=0.693, DistMult=0.604, ComplEx=0.660, RotatE=0.686, TuckER=0.658
+[cv] split 2 (test=30): random=0.245, popularity=0.362, pathcount=0.478, TransE=0.581, DistMult=0.446, ComplEx=0.609, RotatE=0.628, TuckER=0.560
+[cv] split 3 (test=28): random=0.276, popularity=0.343, pathcount=0.429, TransE=0.537, DistMult=0.505, ComplEx=0.665, RotatE=0.626, TuckER=0.605
+[cv] split 4 (test=34): random=0.232, popularity=0.363, pathcount=0.397, TransE=0.573, DistMult=0.509, ComplEx=0.591, RotatE=0.617, TuckER=0.519
+[final] ensemble of ['RotatE', 'ComplEx', 'TransE']
+[final] wrote 225 predictions {'kandidat_baru': 164, 'tersirat_hierarki': 6, 'tersirat_laporan_penyakit': 7, 'jalur_relasi_negatif': 35, 'bertentangan_dengan_klaim': 10, 'tersirat_relasi_lebih_kuat': 3}
+[ablation] 10/16 (211s)
+[ablation] RotatE: typed MRR curated-only 0.732 -> with enrichment 0.741 (n=16)
+done in 1008s

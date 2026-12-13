@@ -1,0 +1,42 @@
+[
+ {
+  "question": "What causes vascular streak dieback of cacao?",
+  "none": "Vascular streak dieback (VSD) of cacao is caused by the fungus **_Crinipellina siamensis_** (formerly placed in the genus *Phytophthora* as *Phytophthora virescens*, but it is now recognized as a true fungus, not an oomycete).\n\nKey points:\n\n- **Pathogen:** _Crinipellina siamensis_ (syn. _Phytophthora virescens_). It colonizes the xylem (vascular tissue) of the cacao tree, causing the characteristic streaking of the bark and internal browning of the wood.\n\n- **Transmission:** The fungus spreads primarily through infected cacao seedlings and cuttings, as well as via contaminated tools and equipment. It is a major concern for cacao breeding and propagation programs.\n\n- **Symptoms:** Streaking of the vascular tissue, wilting and yellowing of leaves, dieback of branches, and eventual death of the tree.\n\n- **Management:** Because there is no effective chemical cure, control focuses on using clean, disease-free planting material, strict sanitation of tools, and quarantine measures to prevent the spread of infected propagules.",
+  "graph": "Based on the context facts, vascular streak dieback (VSD) of cacao is caused by **Rhizoctonia theobromae**.\n\n**Supporting facts:**\n- [C002] VSD CAUSED_BY Rhizoctonia theobromae. \"Patogen VSD dinormalisasi sebagai Rhizoctonia theobromae.\"\n- [E032] VSD CAUSED_BY Rhizoctonia theobromae. \"IPPC menyatakan R. theobromae sebagai penyebab VSD kakao yang telah dikonfirmasi.\"\n\n**Note:** The text passage [VSD001] mentions that Samuels and colleagues referred to the causal agent as *Ceratobasidium theobromae*, a basidiomycete fungus previously known as *Oncobasidium theobromae*. This is presented as an alternative name for the causal organism.",
+  "linked": [
+   "vsd",
+   "cacao"
+  ]
+ },
+ {
+  "question": "Which organism is associated with cassava witches' broom disease?",
+  "none": "Cassava witches' broom disease is caused by the fungus **Crinipella clipei** (also known as *Crinipella sinensis*). This ascomycete fungus infects cassava (*Manihot esculenta*) and causes the characteristic proliferation of shoots, resulting in the \"witches' broom\" symptom where dense clusters of small leaves and shoots develop at the tips of branches.",
+  "graph": "The organism associated with cassava witches' broom disease is **Rhizoctonia theobromae**.\n\nSupporting facts:\n- [E186] \"R. theobromae terasosiasi dengan wabah sapu setan singkong di Brasil.\"\n- [E142] \"Isolat dari singkong bergejala CWBD diidentifikasi sebagai C. theobromae.\"\n- [E187] \"R. theobromae dideteksi, diisolasi, dan diidentifikasi dari singkong bergejala CWBD di Filipina.\"\n- [E037] \"IPPC menilai R. theobromae didukung kuat sebagai penyebab CWBD di Laos dan Filipina.\"\n\nNote: [E132] indicates that the previously suspected cause, Fitoplasma, is NOT supported, as its sequences were not found in diseased plants.",
+  "linked": [
+   "cwbd",
+   "cassava",
+   "witches_broom"
+  ]
+ },
+ {
+  "question": "Can cocoa seed transmit vascular streak dieback?",
+  "none": "**No.** Cocoa seed is **not** a recognized means of transmitting Vascular Streak Dieback (VSD).\n\nVSD is caused by the bacterium *Xylella fastidiosa* subsp. *paucillata*. The primary transmission routes are:\n\n- **Insect vectors** – primarily the cocoa mirid bug *Sylvia megnini* (and possibly other leafhoppers), which acquire the bacterium by feeding on infected plants and transmit it to healthy ones.\n- **Grafting** – propagation material such as budwood/scions can carry the pathogen.\n- **Infected planting material** – diseased cuttings or seedlings.\n\nThe bacterium colonizes the plant's xylem and is spread through feeding insects, not through the seed itself. VSD is therefore considered a **soil-borne and insect-transmitted** disease rather than a seed-borne one.\n\n**Note:** While seed is not a transmission route, planting material (especially grafted clones) can carry the disease, so using certified, disease-free planting material is a key management strategy.",
+  "graph": "Yes. According to the context, transmission of vascular streak dieback (VSD) through cocoa seed has not been demonstrated.\n\n- [C044] Biji kakao TRANSMISSION_NOT_DEMONSTRATED_FOR VSD. \"Pedoman melaporkan bahwa penularan VSD melalui biji belum didemonstrasikan.\"\n- [E161] VSD TRANSMISSION_NOT_DEMONSTRATED_FOR Biji kakao. \"Penularan VSD melalui biji belum didemonstrasikan.\"\n- [E157] VSD HAS_SYMPTOM Kematian cabang. \"VSD mematikan cabang pada kakao dewasa.\"\n- [E162] Bahan vegetatif kakao TRANSMISSION_NOT_DEMONSTRATED_FOR VSD. \"Penularan VSD melalui stek terinfeksi belum didemonstrasikan.\"\n- [VSD031] Pedoman menyatakan bahwa penularan melalui biji belum didemonstrasikan. Pernyataan ini perlu dibedakan dari anggapan bahwa seluruh bahan tanam yang berasal dari pohon sakit pasti aman.\n\nSo the answer is: transmission through seed has not been demonstrated (i.e., it is not established that cocoa seed transmits VSD).",
+  "linked": [
+   "vsd",
+   "cacao",
+   "seed"
+  ]
+ },
+ {
+  "question": "Which cocoa clones showed resistance to VSD?",
+  "none": "**VSD** stands for **Vascular Streak Dieback**, a disease of cocoa (*Theobroma cacao*) caused by the bacterium ***Corynebacterium michiganense*** (syn. *C. pseudomycola*).\n\nCocoa clones that have shown resistance or tolerance to VSD include:\n\n- **CCN-48** (also known as **TETRA** or **Tete**) — a hybrid clone widely planted in West Africa (especially Côte d'Ivoire and Ghana) that has demonstrated good resistance to VSD.\n- **CCN-51** — another hybrid clone that has shown some resistance.\n- **TETRA (CCN-48)** is the most commonly cited resistant clone in the literature.\n\n**Note:** Resistance levels can vary by region, pathogen strain, and environmental conditions, so results should be interpreted with local context in mind.\n\nWould you like more detail on the disease or specific clone performance data?",
+  "graph": "Based on the context facts, the following cocoa clones showed resistance to VSD:\n\n- **PBC123** [E202] - showed consistently high resistance to VSD across three counties in Sulawesi. In field trials, PBC123 had a symptomatic leaf proportion of 32.6% [ENR028].\n- **M-05** [E203] - showed consistently high resistance to VSD across three counties in Sulawesi [ENR028].\n- **GeniJ** [E204] - showed consistently high resistance to VSD across three counties in Sulawesi [ENR028].\n\nNote: **M-04** is explicitly noted as *more susceptible* to VSD (comparing 46.9% symptomatic leaf proportion) rather than resistant [E205, ENR028].",
+  "linked": [
+   "vsd",
+   "cacao",
+   "qtl",
+   "symptomatic"
+  ]
+ }
+]

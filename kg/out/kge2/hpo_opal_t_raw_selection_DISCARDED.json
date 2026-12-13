@@ -1,0 +1,44 @@
+{
+ "OPAL-T-RotatE": {
+  "best_valid_mrr": 0.5629425803335337,
+  "config": {
+   "model": "RotatE",
+   "embedding_dim": 256,
+   "lr": 0.03991102052915742,
+   "batch_size": 128,
+   "loss": "bce",
+   "label_smoothing": 0.1,
+   "n3": 0.0,
+   "weight_decay": 0.0,
+   "type_constrained": true,
+   "text_init": true,
+   "prov_weights": true,
+   "rules": 1.0,
+   "polarity": 0.3
+  },
+  "trials": 40,
+  "pruned": 12,
+  "seconds": 110.6
+ },
+ "OPAL-T-ComplEx": {
+  "best_valid_mrr": 0.30782689375213684,
+  "config": {
+   "model": "ComplEx",
+   "embedding_dim": 32,
+   "lr": 0.024458848388542655,
+   "batch_size": 128,
+   "loss": "bce",
+   "label_smoothing": 0.0,
+   "n3": 0.01,
+   "weight_decay": 0.0,
+   "type_constrained": true,
+   "text_init": true,
+   "prov_weights": true,
+   "rules": 0.5,
+   "polarity": 1.0
+  },
+  "trials": 40,
+  "pruned": 24,
+  "seconds": 81.1
+ }
+}

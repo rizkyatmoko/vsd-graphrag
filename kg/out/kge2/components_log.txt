@@ -1,0 +1,12 @@
+[components] split 0 done
+[components] split 1 done
+[components] split 2 done
+[components] split 3 done
+[components] split 4 done
+backbone   typed MRR 0.634  diff +0.000 [+0.000, +0.000]
++TC        typed MRR 0.591  diff -0.044 [-0.079, -0.009]
++RA        typed MRR 0.605  diff -0.029 [-0.055, -0.004]
++PN        typed MRR 0.619  diff -0.016 [-0.034, +0.004]
++TI        typed MRR 0.645  diff +0.010 [-0.024, +0.045]
++PW        typed MRR 0.629  diff -0.005 [-0.019, +0.008]
+all five   typed MRR 0.563  diff -0.072 [-0.115, -0.030]

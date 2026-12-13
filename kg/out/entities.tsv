@@ -1,0 +1,207 @@
+id	name	entity_type	layer
+vsd	VSD	Disease	curated
+cacao	Theobroma cacao	HostPlant	curated
+rt	Rhizoctonia theobromae	Pathogen	curated
+xylem	Xilem	PlantPart	curated
+leaf	Daun kakao	PlantPart	curated
+stem	Batang kakao	PlantPart	curated
+seedling	Bibit kakao	PlantMaterial	curated
+basidiospore	Basidiospora	Propagule	curated
+young_leaf	Daun muda kakao	PlantPart	curated
+wind	Angin	EnvironmentalFactor	curated
+water	Air bebas	EnvironmentalFactor	curated
+rain	Curah hujan	EnvironmentalFactor	curated
+chlorosis	Klorosis	Symptom	curated
+necrosis	Nekrosis	Symptom	curated
+leaf_scar	Bekas duduk daun	PlantPart	curated
+dots	Noktah pada bekas duduk daun	Symptom	curated
+streak	Garis cokelat xilem	Symptom	curated
+abscission	Gugur daun	Symptom	curated
+rempek	Rempek	Place	curated
+gangga	Gangga	Place	curated
+north_lombok	Lombok Utara	Place	curated
+pruning	Pangkasan sanitasi	Intervention	curated
+branch	Ranting kakao	PlantPart	curated
+pcr	PCR	DetectionMethod	curated
+tissue	Jaringan kakao	PlantPart	curated
+ramicola	Ceratobasidium ramicola	AssociatedFungus	curated
+symptomatic	Kakao bergejala VSD	PlantMaterial	curated
+west_sumatra	Sumatera Barat	Place	curated
+limapuluh	Lima Puluh Kota	Place	curated
+padang_pariaman	Padang Pariaman	Place	curated
+padang	Kota Padang	Place	curated
+incidence	Kejadian penyakit	ResearchMetric	curated
+severity	Intensitas penyakit	ResearchMetric	curated
+morphology	Identifikasi morfologi	DetectionMethod	curated
+clones	Klon kakao	PlantMaterial	curated
+sulawesi	Sulawesi	Place	curated
+kw617	KW617	Cultivar	curated
+iccri03	ICCRI03	Cultivar	curated
+s1	Sulawesi 1	Cultivar	curated
+sca6	Scavina 6	Cultivar	curated
+resistance	Ketahanan VSD	Trait	curated
+heritability	Heritabilitas arti luas	ResearchMetric	curated
+mcc01	MCC-01	Cultivar	curated
+m05	M-05	Cultivar	curated
+rb	RB	Cultivar	curated
+bb01	BB-01	Cultivar	curated
+rootstock	Batang bawah	PlantPart	curated
+scion	Batang atas	PlantPart	curated
+altitude	Ketinggian tempat	EnvironmentalFactor	curated
+temperature	Suhu	EnvironmentalFactor	curated
+co2	Karbon dioksida	EnvironmentalFactor	curated
+resistance_response	Respons ketahanan	Trait	curated
+metabolites	Metabolit Trichoderma	Intervention	curated
+balubus	Balubus	Place	curated
+amazonicum_lp3	Metabolit T. amazonicum LP3	Intervention	curated
+virens_lp1	Metabolit T. virens LP1	Intervention	curated
+asperellum	Trichoderma asperellum	BiocontrolAgent	curated
+compost	Kompos sisa tanaman	Intervention	curated
+combination	Kombinasi Trichoderma dan kompos	Intervention	curated
+systemic_fungicide	Fungisida sistemik	Intervention	curated
+foliar_spray	Penyemprotan daun	Intervention	curated
+drench	Kocoran tanah	Intervention	curated
+propiconazole	Propikonazol	Intervention	curated
+phytotoxicity	Fitotoksisitas	Symptom	curated
+vegetative	Bahan vegetatif kakao	PlantMaterial	curated
+seed	Biji kakao	PlantMaterial	curated
+movement	Perpindahan bahan tanam	Process	curated
+budwood	Bahan sambungan kakao	PlantMaterial	curated
+quarantine	Karantina antara	Intervention	curated
+png	Papua Nugini	Place	curated
+indonesia	Indonesia	Place	curated
+java	Jawa	Place	curated
+sumatra	Sumatra	Place	curated
+kalimantan	Kalimantan	Place	curated
+maluku	Maluku	Place	curated
+clone26	Klon 26	Cultivar	curated
+genome	Genom kakao	GeneticFeature	curated
+nlr	NLR	GeneticFeature	curated
+qtl	QTL ketahanan VSD	GeneticFeature	curated
+rhizoctonia	Rhizoctonia	Taxon	curated
+family	Ceratobasidiaceae	Taxon	curated
+lt	Lasiodiplodia theobromae	Pathogen	curated
+cas0321	CAS0321	Isolate	curated
+other_dieback	Mati ranting kakao	Disease	curated
+south_sulawesi	Sulawesi Selatan	Place	curated
+cwbd	Cassava witches' broom disease	Disease	enrichment
+vsd_ornamental	VSD tanaman hias berkayu (AS)	Disease	enrichment
+cassava	Manihot esculenta	HostPlant	enrichment
+lonicera	Lonicera japonica	HostPlant	enrichment
+avocado	Persea americana	HostPlant	enrichment
+redbud	Cercis canadensis	HostPlant	enrichment
+acer_freemanii	Acer × freemanii	HostPlant	enrichment
+cornus_florida	Cornus florida	HostPlant	enrichment
+acer	Acer (genus)	HostPlant	enrichment
+cornus	Cornus (genus)	HostPlant	enrichment
+carpinus	Carpinus (genus)	HostPlant	enrichment
+catalpa	Catalpa (genus)	HostPlant	enrichment
+magnolia	Magnolia (genus)	HostPlant	enrichment
+prunus	Prunus (genus)	HostPlant	enrichment
+quercus	Quercus (genus)	HostPlant	enrichment
+viburnum	Viburnum (genus)	HostPlant	enrichment
+csp_us	Ceratobasidium sp. (VSD AS)	AssociatedFungus	enrichment
+botryosphaeria	Botryosphaeria spp.	AssociatedFungus	enrichment
+phomopsis	Phomopsis spp.	AssociatedFungus	enrichment
+phytoplasma	Fitoplasma	Pathogen	enrichment
+t_harzianum	Trichoderma harzianum	BiocontrolAgent	enrichment
+bacillus	Bacillus sp.	BiocontrolAgent	enrichment
+enterobacter	Enterobacter spp.	BiocontrolAgent	enrichment
+lao1	LAO1	Isolate	enrichment
+ct2	CT2	Isolate	enrichment
+gudang4	Gudang 4	Isolate	enrichment
+ct_genome_cacao	Draf genom C. theobromae asal kakao (2019)	GeneticFeature	enrichment
+ct_genome_cassava	Genom C. theobromae asal singkong (2024)	GeneticFeature	enrichment
+csp_us_genomes	Draf genom Ceratobasidium sp. AS (17 rakitan)	GeneticFeature	enrichment
+effectors	Protein efektor tersekresi	GeneticFeature	enrichment
+cwde	Enzim pendegradasi dinding sel tanaman	GeneticFeature	enrichment
+genome_size	Ukuran genom	ResearchMetric	enrichment
+gene_count	Jumlah gen penyandi protein	ResearchMetric	enrichment
+effector_count	Jumlah efektor terprediksi	ResearchMetric	enrichment
+gc_content	Kandungan G+C	ResearchMetric	enrichment
+yield_loss	Kehilangan hasil	ResearchMetric	enrichment
+spread_distance	Jarak sebaran infeksi alami	ResearchMetric	enrichment
+host_range	Kisaran inang	ResearchMetric	enrichment
+unsellable_stock	Proporsi stok pembibitan tidak layak jual	ResearchMetric	enrichment
+symptomatic_leaf_share	Proporsi daun bergejala	ResearchMetric	enrichment
+leaf_scorch	Tepi daun hangus	Symptom	enrichment
+wilting	Layu	Symptom	enrichment
+stunting	Pertumbuhan kerdil	Symptom	enrichment
+branch_dieback	Kematian cabang	Symptom	enrichment
+plant_death	Kematian tanaman	Symptom	enrichment
+canker	Kanker batang	Symptom	enrichment
+witches_broom	Sapu setan (proliferasi tunas)	Symptom	enrichment
+vascular_necrosis	Nekrosis pembuluh	Symptom	enrichment
+white_mycelium	Lapisan miselium putih pada tunas	Symptom	enrichment
+epidermis	Epidermis batang	PlantPart	enrichment
+cassava_cuttings	Stek batang singkong	PlantMaterial	enrichment
+fg_cacao	Kakao muda di samping singkong bergejala CWBD (Guyana Prancis)	PlantMaterial	enrichment
+grafting	Penyambungan (grafting)	Process	enrichment
+plant_trade	Perdagangan dan perpindahan bahan tanam jarak jauh	Process	enrichment
+tool_use	Alat pangkas dan sambung	Process	enrichment
+clean_planting	Bahan tanam bebas Ceratobasidium	Intervention	enrichment
+quarantine_protocol	Protokol karantina tumbuhan	Intervention	enrichment
+removal_burning	Pembongkaran dan pembakaran tanaman terinfeksi	Intervention	enrichment
+tool_sanitation	Sanitasi alat pertanian	Intervention	enrichment
+scion_soak_asperellum	Perendaman entres dengan T. asperellum saat sambung samping	Intervention	enrichment
+bacterial_elicitor	Inokulasi elisitor bakteri	Intervention	enrichment
+harzianum_treatment	Perlakuan T. harzianum	Intervention	enrichment
+asperellum_isr	T. asperellum sebagai elisitor ketahanan sistemik	Intervention	enrichment
+qpcr	PCR real-time (qPCR)	DetectionMethod	enrichment
+metagenomics	Sekuensing metagenomik	DetectionMethod	enrichment
+rnascope	RNAscope (hibridisasi in situ)	DetectionMethod	enrichment
+transcriptomics	Transkriptomik jaringan batang	DetectionMethod	enrichment
+pbc123	PBC123	Cultivar	enrichment
+genij	GeniJ	Cultivar	enrichment
+m04	M-04	Cultivar	enrichment
+southeast_asia	Asia Tenggara	Place	enrichment
+melanesia	Melanesia	Place	enrichment
+south_america	Amerika Selatan	Place	enrichment
+north_america	Amerika Utara	Place	enrichment
+malaysia	Malaysia	Place	enrichment
+philippines	Filipina	Place	enrichment
+thailand	Thailand	Place	enrichment
+vietnam	Vietnam	Place	enrichment
+myanmar	Myanmar	Place	enrichment
+cambodia	Kamboja	Place	enrichment
+laos	Laos	Place	enrichment
+china	Tiongkok	Place	enrichment
+india	India	Place	enrichment
+brazil	Brasil	Place	enrichment
+french_guiana	Guyana Prancis	Place	enrichment
+suriname	Suriname	Place	enrichment
+usa	Amerika Serikat	Place	enrichment
+sabah	Sabah	Place	enrichment
+west_malaysia	Malaysia Barat	Place	enrichment
+hainan	Hainan	Place	enrichment
+guangdong	Guangdong	Place	enrichment
+kerala	Kerala	Place	enrichment
+tamil_nadu	Tamil Nadu	Place	enrichment
+amapa	Amapá	Place	enrichment
+para	Pará	Place	enrichment
+oiapoque	Oiapoque	Place	enrichment
+almeirim	Almeirim	Place	enrichment
+ntb	Nusa Tenggara Barat	Place	enrichment
+alabama	Alabama	Place	enrichment
+florida	Florida	Place	enrichment
+indiana	Indiana	Place	enrichment
+maryland	Maryland	Place	enrichment
+missouri	Missouri	Place	enrichment
+north_carolina	North Carolina	Place	enrichment
+oklahoma	Oklahoma	Place	enrichment
+oregon	Oregon	Place	enrichment
+pennsylvania	Pennsylvania	Place	enrichment
+south_carolina	South Carolina	Place	enrichment
+tennessee	Tennessee	Place	enrichment
+virginia	Virginia	Place	enrichment
+texas	Texas	Place	enrichment
+isabela	Isabela	Place	enrichment
+pangasinan	Pangasinan	Place	enrichment
+quezon	Quezon (provinsi)	Place	enrichment
+albay	Albay	Place	enrichment
+camarines_sur	Camarines Sur	Place	enrichment
+leyte	Leyte	Place	enrichment
+bohol	Bohol	Place	enrichment
+bukidnon	Bukidnon	Place	enrichment
+zamboanga_del_sur	Zamboanga del Sur	Place	enrichment
+zamboanga_del_norte	Zamboanga del Norte	Place	enrichment

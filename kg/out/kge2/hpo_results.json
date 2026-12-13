@@ -1,0 +1,129 @@
+{
+ "PairRE": {
+  "best_valid_mrr": 0.6830443837302982,
+  "config": {
+   "model": "PairRE",
+   "embedding_dim": 256,
+   "lr": 0.04826728115867163,
+   "batch_size": 128,
+   "loss": "bce",
+   "label_smoothing": 0.0,
+   "n3": 0.0,
+   "weight_decay": 1e-06
+  },
+  "trials": 40,
+  "pruned": 13,
+  "seconds": 99.8
+ },
+ "BoxE": {
+  "best_valid_mrr": 0.6593279162269816,
+  "config": {
+   "model": "BoxE",
+   "embedding_dim": 64,
+   "lr": 0.029552571177775287,
+   "batch_size": 1024,
+   "loss": "ce",
+   "label_smoothing": 0.1,
+   "n3": 0.01,
+   "weight_decay": 1e-05
+  },
+  "trials": 40,
+  "pruned": 19,
+  "seconds": 185.4
+ },
+ "CompGCN": {
+  "best_valid_mrr": 0.6737860363072588,
+  "config": {
+   "model": "CompGCN",
+   "embedding_dim": 256,
+   "lr": 0.003474437411641183,
+   "batch_size": 128,
+   "loss": "ce",
+   "label_smoothing": 0.0,
+   "n3": 0.01,
+   "weight_decay": 1e-06
+  },
+  "trials": 40,
+  "pruned": 19,
+  "seconds": 263.6
+ },
+ "NodePiece": {
+  "best_valid_mrr": 0.3985245654501402,
+  "config": {
+   "model": "NodePiece",
+   "embedding_dim": 256,
+   "lr": 0.01487720137959928,
+   "batch_size": 128,
+   "loss": "ce",
+   "label_smoothing": 0.0,
+   "n3": 0.05,
+   "weight_decay": 1e-06,
+   "num_tokens": 4
+  },
+  "trials": 40,
+  "pruned": 11,
+  "seconds": 90.1
+ },
+ "NodePiece-A": {
+  "best_valid_mrr": 0.6056852661295611,
+  "config": {
+   "model": "NodePiece",
+   "embedding_dim": 128,
+   "lr": 0.022010592426840614,
+   "batch_size": 128,
+   "loss": "ce",
+   "label_smoothing": 0.1,
+   "n3": 0.0,
+   "weight_decay": 1e-06,
+   "num_tokens": 2,
+   "anchors": true,
+   "num_anchors": 64,
+   "num_anchor_tokens": 8
+  },
+  "trials": 40,
+  "pruned": 13,
+  "seconds": 87.3
+ },
+ "OPAL-T-RotatE": {
+  "best_valid_mrr": 0.7006573913120403,
+  "config": {
+   "model": "RotatE",
+   "embedding_dim": 32,
+   "lr": 0.049556753679386494,
+   "batch_size": 256,
+   "loss": "ce",
+   "label_smoothing": 0.0,
+   "n3": 0.001,
+   "weight_decay": 1e-05,
+   "type_constrained": true,
+   "text_init": true,
+   "prov_weights": true,
+   "rules": 0.5,
+   "polarity": 0.1
+  },
+  "trials": 40,
+  "pruned": 9,
+  "seconds": 95.4
+ },
+ "OPAL-T-ComplEx": {
+  "best_valid_mrr": 0.6844853497442632,
+  "config": {
+   "model": "ComplEx",
+   "embedding_dim": 32,
+   "lr": 0.04919747320778991,
+   "batch_size": 256,
+   "loss": "ce",
+   "label_smoothing": 0.2,
+   "n3": 0.01,
+   "weight_decay": 1e-05,
+   "type_constrained": true,
+   "text_init": true,
+   "prov_weights": true,
+   "rules": 0.25,
+   "polarity": 0.1
+  },
+  "trials": 40,
+  "pruned": 15,
+  "seconds": 212.7
+ }
+}

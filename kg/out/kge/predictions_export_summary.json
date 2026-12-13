@@ -1,0 +1,6 @@
+{
+ "n_rows": 250,
+ "n_global": 225,
+ "n_query_only": 25,
+ "n_with_literature_check": 15
+}

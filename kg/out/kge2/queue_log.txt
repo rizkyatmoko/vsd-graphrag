@@ -1,0 +1,7 @@
+[queue] bench2 finished
+[queue] components exit 0
+[queue] openworld exit 0
+[queue] predict exit 0
+[queue] examples exit 0
+[queue] qa exit 1
+[queue] ALL DONE

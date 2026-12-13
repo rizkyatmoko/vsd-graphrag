@@ -1,0 +1,55 @@
+@prefix vsd: <urn:vsd-kakao:> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+vsd:ontology-enrichment a owl:Ontology ; owl:imports vsd:ontology ; owl:versionInfo "1.1.0" ;
+  rdfs:label "Perluasan ontologi VSD: pengayaan lintas komoditas"@id .
+
+vsd:PRESENT_IN a owl:ObjectProperty ; rdfs:domain vsd:Organism ; rdfs:range vsd:Place ; rdfs:comment "Keberadaan organisme di wilayah menurut basis data atau peringatan resmi; mencakup semua inang."@id .
+
+vsd:PART_OF a owl:ObjectProperty ; rdfs:domain vsd:Place ; rdfs:range vsd:Place ; rdfs:comment "Hierarki administratif atau kawasan untuk penelusuran graf."@id .
+
+vsd:HAS_HOST a owl:ObjectProperty ; rdfs:domain vsd:Pathogen ; rdfs:range vsd:HostPlant ; rdfs:comment "Tanaman yang tercatat sebagai inang organisme; status inang disimpan pada Claim."@id .
+
+vsd:DOUBTFUL_HOST a owl:ObjectProperty ; rdfs:domain vsd:Pathogen ; rdfs:range vsd:HostPlant ; rdfs:comment "Inang yang dicatat sumber sebagai diragukan."@id .
+
+vsd:ASSOCIATED_WITH_ORGANISM a owl:ObjectProperty ; rdfs:domain vsd:Disease ; rdfs:range vsd:Organism ; rdfs:comment "Asosiasi penyakit dengan organisme yang konsisten atau didukung kuat tanpa penetapan sebab final."@id .
+
+vsd:CAUSE_NOT_SUPPORTED a owl:ObjectProperty ; rdfs:domain vsd:Disease ; rdfs:range vsd:Organism ; rdfs:comment "Organisme yang pernah diduga penyebab tetapi tidak didukung data sumber."@id .
+
+vsd:PHYLOGENETICALLY_CLOSE_TO a owl:ObjectProperty ; rdfs:domain vsd:Organism ; rdfs:range vsd:Organism ; rdfs:comment "Kedekatan filogenetik; bukan identitas spesies."@id .
+
+vsd:GENOME_OF a owl:ObjectProperty ; rdfs:domain vsd:GeneticFeature ; rdfs:range vsd:Organism ; rdfs:comment "Rakitan genom milik organisme atau isolat."@id .
+
+vsd:PREDICTED_TO_ENCODE a owl:ObjectProperty ; rdfs:domain vsd:GeneticFeature ; rdfs:range vsd:GeneticFeature ; rdfs:comment "Prediksi bioinformatika kandungan gen; bukan validasi fungsi."@id .
+
+vsd:ISOLATED_FROM a owl:ObjectProperty ; rdfs:domain vsd:Isolate ; rdfs:range vsd:HostPlant ; rdfs:comment "Inang asal isolat penelitian."@id .
+
+vsd:ORIGINATES_FROM a owl:ObjectProperty ; rdfs:domain vsd:Isolate ; rdfs:range vsd:Place ; rdfs:comment "Wilayah asal isolat penelitian."@id .
+
+vsd:CAN_TRANSMIT a owl:ObjectProperty ; rdfs:domain vsd:Process ; rdfs:range vsd:Organism ; rdfs:comment "Proses yang terbukti dapat memindahkan organisme dalam percobaan."@id .
+
+vsd:PATHWAY_FOR a owl:ObjectProperty ; rdfs:domain vsd:Process ; rdfs:range vsd:Organism ; rdfs:comment "Jalur penyebaran yang dinilai lembaga atau penulis; bukan pengukuran penularan."@id .
+
+vsd:SUSPECTED_PATHWAY_FOR a owl:ObjectProperty ; rdfs:domain vsd:Process ; rdfs:range vsd:Organism ; rdfs:comment "Jalur penyebaran yang masih berupa dugaan."@id .
+
+vsd:USES_AGENT a owl:ObjectProperty ; rdfs:domain vsd:Intervention ; rdfs:range vsd:BiocontrolAgent ; rdfs:comment "Agen hayati yang dipakai perlakuan."@id .
+
+vsd:TESTED_ON a owl:ObjectProperty ; rdfs:domain vsd:Intervention ; rdfs:range vsd:Cultivar ; rdfs:comment "Klon tempat perlakuan diuji."@id .
+
+vsd:SECONDARY_COLONIZER_IN a owl:ObjectProperty ; rdfs:domain vsd:Organism ; rdfs:range vsd:Disease ; rdfs:comment "Organisme oportunis yang mengolonisasi jaringan yang telah dilemahkan penyakit."@id .
+
+vsd:CAUSES_SYMPTOM a owl:ObjectProperty ; rdfs:domain vsd:Organism ; rdfs:range vsd:Symptom ; rdfs:comment "Gejala yang ditimbulkan organisme menurut sumber."@id .
+
+vsd:BELONGS_TO_TAXON a owl:ObjectProperty ; rdfs:domain [ a owl:Class ; owl:unionOf ( vsd:Organism vsd:Taxon ) ] ; rdfs:range vsd:Taxon ; rdfs:comment "Penempatan taksonomi."@id .
+
+vsd:MEMBER_OF_GENUS a owl:ObjectProperty ; rdfs:domain vsd:HostPlant ; rdfs:range vsd:HostPlant ; rdfs:comment "Spesies tanaman inang termasuk genus tanaman inang."@id .
+
+vsd:TESTED_POSITIVE_FOR a owl:ObjectProperty ; rdfs:domain vsd:PlantMaterial ; rdfs:range vsd:Organism ; rdfs:comment "Bahan tanaman positif dalam uji deteksi organisme."@id .
+
+vsd:SHOWED_SYMPTOM a owl:ObjectProperty ; rdfs:domain vsd:PlantMaterial ; rdfs:range vsd:Symptom ; rdfs:comment "Gejala yang tampak pada bahan tanaman uji."@id .
+
+vsd:LOCATED_IN a owl:ObjectProperty ; rdfs:domain vsd:PlantMaterial ; rdfs:range vsd:Place ; rdfs:comment "Lokasi bahan tanaman uji."@id .
+
+# Range of vsd:DETECTS widened in the enrichment to also accept: AssociatedFungus.
+vsd:EXTENDS a owl:ObjectProperty ; rdfs:domain vsd:Dataset ; rdfs:range vsd:Dataset ; rdfs:comment "Dataset pengayaan yang memperluas dataset dasar."@id .

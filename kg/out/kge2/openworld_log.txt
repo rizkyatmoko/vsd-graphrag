@@ -1,0 +1,19 @@
+[openworld] split 0 done
+[openworld] split 1 done
+[openworld] split 2 done
+[openworld] split 3 done
+[openworld] split 4 done
+standard  pathcount  0.453 -> 0.450  (-0.003 [-0.009,+0.003])  entailed 0.656->0.702  non-entailed 0.429->0.421
+standard  RotatE     0.634 -> 0.597  (-0.037 [-0.061,-0.012])  entailed 0.694->0.836  non-entailed 0.628->0.570
+standard  ComplEx    0.630 -> 0.589  (-0.041 [-0.065,-0.016])  entailed 0.686->0.851  non-entailed 0.624->0.559
+standard  PairRE     0.607 -> 0.566  (-0.041 [-0.061,-0.023])  entailed 0.719->0.772  non-entailed 0.594->0.542
+standard  TransE     0.598 -> 0.572  (-0.026 [-0.050,-0.003])  entailed 0.581->0.772  non-entailed 0.600->0.549
+standard  TuckER     0.594 -> 0.561  (-0.033 [-0.055,-0.010])  entailed 0.636->0.804  non-entailed 0.589->0.533
+standard  CompGCN    0.586 -> 0.556  (-0.031 [-0.052,-0.010])  entailed 0.728->0.837  non-entailed 0.570->0.523
+ontology  pathcount  0.480 -> 0.503  (+0.024 [+0.009,+0.041])  entailed 0.771->1.000  non-entailed 0.446->0.446
+ontology  RotatE     0.642 -> 0.669  (+0.027 [+0.011,+0.045])  entailed 0.743->1.000  non-entailed 0.630->0.630
+ontology  ComplEx    0.635 -> 0.666  (+0.031 [+0.014,+0.050])  entailed 0.701->1.000  non-entailed 0.628->0.628
+ontology  PairRE     0.621 -> 0.644  (+0.024 [+0.010,+0.040])  entailed 0.772->1.000  non-entailed 0.603->0.603
+ontology  TransE     0.603 -> 0.643  (+0.040 [+0.020,+0.062])  entailed 0.612->1.000  non-entailed 0.602->0.602
+ontology  TuckER     0.608 -> 0.639  (+0.031 [+0.013,+0.052])  entailed 0.699->1.000  non-entailed 0.597->0.597
+ontology  CompGCN    0.602 -> 0.628  (+0.026 [+0.011,+0.043])  entailed 0.746->1.000  non-entailed 0.585->0.585

@@ -1,0 +1,4115 @@
+{
+ "config": {
+  "model": "RotatE",
+  "embedding_dim": 32,
+  "lr": 0.005954553793888988,
+  "batch_size": 128,
+  "loss": "ce",
+  "label_smoothing": 0.0,
+  "n3": 0.001,
+  "weight_decay": 1e-06
+ },
+ "items": [
+  {
+   "split": 0,
+   "head": "rt",
+   "relation": "PRESENT_IN",
+   "gold": [
+    "cambodia",
+    "west_malaysia"
+   ],
+   "known": [
+    "myanmar",
+    "amapa",
+    "para",
+    "brazil",
+    "philippines",
+    "png",
+    "china",
+    "sabah",
+    "sulawesi",
+    "sumatra",
+    "suriname",
+    "tamil_nadu",
+    "thailand",
+    "french_guiana",
+    "vietnam",
+    "guangdong",
+    "hainan",
+    "india",
+    "indonesia",
+    "java",
+    "kalimantan",
+    "kerala",
+    "laos",
+    "malaysia",
+    "maluku"
+   ],
+   "test_triples": [
+    [
+     "rt",
+     "PRESENT_IN",
+     "cambodia"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "west_malaysia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "cambodia",
+     "score": 0.0007519295322708786
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "west_malaysia",
+     "score": 0.0003960910253226757
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "ntb",
+     "score": 0.00037243490805849433
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "south_sulawesi",
+     "score": 0.00032851911964826286
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "padang_pariaman",
+     "score": 0.0002579063002485782
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "java",
+    "kalimantan",
+    "png"
+   ],
+   "known": [
+    "sulawesi",
+    "sumatra",
+    "indonesia",
+    "rempek",
+    "padang",
+    "padang_pariaman",
+    "limapuluh",
+    "vietnam",
+    "malaysia",
+    "maluku",
+    "southeast_asia",
+    "melanesia"
+   ],
+   "test_triples": [
+    [
+     "vsd",
+     "REPORTED_IN",
+     "java"
+    ],
+    [
+     "vsd",
+     "REPORTED_IN",
+     "kalimantan"
+    ],
+    [
+     "vsd",
+     "REPORTED_IN",
+     "png"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "java",
+     "score": 0.00022414950944948941
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "ntb",
+     "score": 0.00018796618678607047
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "myanmar",
+     "score": 0.00015244456881191581
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "thailand",
+     "score": 0.00014265258505474776
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "philippines",
+     "score": 0.0001400411711074412
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "vsd_ornamental",
+   "relation": "HAS_SYMPTOM",
+   "gold": [
+    "streak",
+    "branch_dieback"
+   ],
+   "known": [
+    "wilting",
+    "chlorosis",
+    "stunting",
+    "leaf_scorch",
+    "plant_death"
+   ],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "HAS_SYMPTOM",
+     "streak"
+    ],
+    [
+     "vsd_ornamental",
+     "HAS_SYMPTOM",
+     "branch_dieback"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "streak",
+     "score": 0.00018587290833238512
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "white_mycelium",
+     "score": 0.00013891825801692903
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "witches_broom",
+     "score": 0.00013539459905587137
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "phytotoxicity",
+     "score": 9.434990352019668e-05
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "vascular_necrosis",
+     "score": 6.558949098689482e-05
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "vsd",
+   "relation": "CAUSED_BY",
+   "gold": [
+    "rt"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "vsd",
+     "CAUSED_BY",
+     "rt"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd",
+     "relation": "CAUSED_BY",
+     "tail": "lt",
+     "score": 3.5089178709313273e-05
+    },
+    {
+     "head": "vsd",
+     "relation": "CAUSED_BY",
+     "tail": "rt",
+     "score": 1.684962808212731e-05
+    },
+    {
+     "head": "vsd",
+     "relation": "CAUSED_BY",
+     "tail": "phytoplasma",
+     "score": 1.2366741430014372e-05
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "removal_burning",
+   "relation": "RECOMMENDED_FOR",
+   "gold": [
+    "vsd_ornamental"
+   ],
+   "known": [
+    "cwbd"
+   ],
+   "test_triples": [
+    [
+     "removal_burning",
+     "RECOMMENDED_FOR",
+     "vsd_ornamental"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "vsd",
+     "score": 0.0003132743004243821
+    },
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "vsd_ornamental",
+     "score": 6.452916568377987e-05
+    },
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "other_dieback",
+     "score": 2.4980376110761426e-05
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "vsd_ornamental",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "florida",
+    "oklahoma"
+   ],
+   "known": [
+    "missouri",
+    "alabama",
+    "indiana",
+    "north_carolina",
+    "tennessee",
+    "texas",
+    "oregon",
+    "usa",
+    "pennsylvania",
+    "virginia",
+    "south_carolina",
+    "maryland"
+   ],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "REPORTED_IN",
+     "florida"
+    ],
+    [
+     "vsd_ornamental",
+     "REPORTED_IN",
+     "oklahoma"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "oklahoma",
+     "score": 0.00045535387471318245
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "florida",
+     "score": 0.0004521865339484066
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "south_sulawesi",
+     "score": 0.00010313083475921303
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "kalimantan",
+     "score": 7.777426071697846e-05
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "amapa",
+     "score": 6.896066042827442e-05
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "cwbd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "amapa"
+   ],
+   "known": [
+    "albay",
+    "almeirim",
+    "oiapoque",
+    "bohol",
+    "pangasinan",
+    "para",
+    "brazil",
+    "bukidnon",
+    "philippines",
+    "camarines_sur",
+    "cambodia",
+    "quezon",
+    "thailand",
+    "french_guiana",
+    "vietnam",
+    "zamboanga_del_norte",
+    "zamboanga_del_sur",
+    "isabela",
+    "laos",
+    "leyte"
+   ],
+   "test_triples": [
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "amapa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "myanmar",
+     "score": 0.0010673414217308164
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "suriname",
+     "score": 0.0007064217352308333
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "kalimantan",
+     "score": 0.0006505982601083815
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "sabah",
+     "score": 0.0006239253561943769
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "guangdong",
+     "score": 0.0005129184573888779
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "leyte",
+   "relation": "PART_OF",
+   "gold": [
+    "philippines"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "leyte",
+     "PART_OF",
+     "philippines"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "leyte",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.007684796582907438
+    },
+    {
+     "head": "leyte",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0005449427990242839
+    },
+    {
+     "head": "leyte",
+     "relation": "PART_OF",
+     "tail": "malaysia",
+     "score": 0.0005039070383645594
+    },
+    {
+     "head": "leyte",
+     "relation": "PART_OF",
+     "tail": "south_america",
+     "score": 0.0004877831961493939
+    },
+    {
+     "head": "leyte",
+     "relation": "PART_OF",
+     "tail": "china",
+     "score": 0.000372996466467157
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "west_sumatra",
+   "relation": "PART_OF",
+   "gold": [
+    "sumatra"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "west_sumatra",
+     "PART_OF",
+     "sumatra"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "west_sumatra",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.00047226864262484014
+    },
+    {
+     "head": "west_sumatra",
+     "relation": "PART_OF",
+     "tail": "malaysia",
+     "score": 0.00011780411296058446
+    },
+    {
+     "head": "west_sumatra",
+     "relation": "PART_OF",
+     "tail": "north_america",
+     "score": 8.77051570569165e-05
+    },
+    {
+     "head": "west_sumatra",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 7.917465700302273e-05
+    },
+    {
+     "head": "west_sumatra",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 6.121456681285053e-05
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "missouri",
+   "relation": "PART_OF",
+   "gold": [
+    "usa"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "missouri",
+     "PART_OF",
+     "usa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.007813471369445324
+    },
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "west_sumatra",
+     "score": 0.0003492069663479924
+    },
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0002526191819924861
+    },
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.00017907662549987435
+    },
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "india",
+     "score": 0.0001424147340003401
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "almeirim",
+   "relation": "PART_OF",
+   "gold": [
+    "para"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "almeirim",
+     "PART_OF",
+     "para"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "almeirim",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0084147397428751
+    },
+    {
+     "head": "almeirim",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0005179582512937486
+    },
+    {
+     "head": "almeirim",
+     "relation": "PART_OF",
+     "tail": "south_america",
+     "score": 0.0004332468379288912
+    },
+    {
+     "head": "almeirim",
+     "relation": "PART_OF",
+     "tail": "china",
+     "score": 0.0003579797048587352
+    },
+    {
+     "head": "almeirim",
+     "relation": "PART_OF",
+     "tail": "malaysia",
+     "score": 0.0003456269623711705
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "north_carolina",
+   "relation": "PART_OF",
+   "gold": [
+    "usa"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "north_carolina",
+     "PART_OF",
+     "usa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "north_carolina",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.007673304062336683
+    },
+    {
+     "head": "north_carolina",
+     "relation": "PART_OF",
+     "tail": "west_sumatra",
+     "score": 0.00039540044963359833
+    },
+    {
+     "head": "north_carolina",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0002552445512264967
+    },
+    {
+     "head": "north_carolina",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0001913966261781752
+    },
+    {
+     "head": "north_carolina",
+     "relation": "PART_OF",
+     "tail": "china",
+     "score": 0.0001656665262999013
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "quarantine_protocol",
+   "relation": "RECOMMENDED_FOR",
+   "gold": [
+    "cwbd"
+   ],
+   "known": [
+    "vsd"
+   ],
+   "test_triples": [
+    [
+     "quarantine_protocol",
+     "RECOMMENDED_FOR",
+     "cwbd"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "quarantine_protocol",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "cwbd",
+     "score": 0.0003168988332618028
+    },
+    {
+     "head": "quarantine_protocol",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "vsd_ornamental",
+     "score": 4.007737152278423e-05
+    },
+    {
+     "head": "quarantine_protocol",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "other_dieback",
+     "score": 1.6226886145886965e-05
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "kalimantan",
+   "relation": "PART_OF",
+   "gold": [
+    "indonesia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "kalimantan",
+     "PART_OF",
+     "indonesia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "kalimantan",
+     "relation": "PART_OF",
+     "tail": "india",
+     "score": 0.0013451318955048919
+    },
+    {
+     "head": "kalimantan",
+     "relation": "PART_OF",
+     "tail": "china",
+     "score": 0.0008541852002963424
+    },
+    {
+     "head": "kalimantan",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0008188265492208302
+    },
+    {
+     "head": "kalimantan",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0007720208959653974
+    },
+    {
+     "head": "kalimantan",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0004858826578129083
+    }
+   ]
+  },
+  {
+   "split": 0,
+   "head": "vsd",
+   "relation": "HAS_SYMPTOM",
+   "gold": [
+    "streak"
+   ],
+   "known": [
+    "abscission",
+    "chlorosis",
+    "necrosis",
+    "dots",
+    "branch_dieback"
+   ],
+   "test_triples": [
+    [
+     "vsd",
+     "HAS_SYMPTOM",
+     "streak"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "wilting",
+     "score": 0.00020526154548861086
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "plant_death",
+     "score": 0.00020222950843162835
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "streak",
+     "score": 0.0001800254249246791
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "witches_broom",
+     "score": 0.00016424997011199594
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "white_mycelium",
+     "score": 0.00016386625065933913
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "north_lombok",
+   "relation": "PART_OF",
+   "gold": [
+    "ntb"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "north_lombok",
+     "PART_OF",
+     "ntb"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0004603311244864017
+    },
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.00040903020999394357
+    },
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0003860419092234224
+    },
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.00025439981254749
+    },
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "malaysia",
+     "score": 0.00025265265139751136
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "cwbd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "quezon",
+    "oiapoque",
+    "thailand",
+    "leyte",
+    "philippines",
+    "vietnam"
+   ],
+   "known": [
+    "albay",
+    "almeirim",
+    "amapa",
+    "zamboanga_del_sur",
+    "zamboanga_del_norte",
+    "isabela",
+    "laos",
+    "bohol",
+    "pangasinan",
+    "para",
+    "brazil",
+    "french_guiana",
+    "bukidnon",
+    "camarines_sur",
+    "cambodia"
+   ],
+   "test_triples": [
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "quezon"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "oiapoque"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "thailand"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "leyte"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "philippines"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "vietnam"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "quezon",
+     "score": 0.0018589303363114595
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "leyte",
+     "score": 0.0018385917646810412
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "suriname",
+     "score": 0.0012657094048336148
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "thailand",
+     "score": 0.0006933595868758857
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "tamil_nadu",
+     "score": 0.0004209879843983799
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "sumatra",
+    "maluku"
+   ],
+   "known": [
+    "sulawesi",
+    "indonesia",
+    "java",
+    "rempek",
+    "kalimantan",
+    "padang",
+    "padang_pariaman",
+    "limapuluh",
+    "vietnam",
+    "malaysia",
+    "png",
+    "southeast_asia",
+    "melanesia"
+   ],
+   "test_triples": [
+    [
+     "vsd",
+     "REPORTED_IN",
+     "sumatra"
+    ],
+    [
+     "vsd",
+     "REPORTED_IN",
+     "maluku"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "sumatra",
+     "score": 0.0007192885968834162
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "maluku",
+     "score": 0.0006638915510848165
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "ntb",
+     "score": 0.00040588725823909044
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "thailand",
+     "score": 0.00038270195364020765
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "philippines",
+     "score": 0.0003763048443943262
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "vsd_ornamental",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "maryland",
+    "alabama",
+    "texas",
+    "pennsylvania"
+   ],
+   "known": [
+    "missouri",
+    "indiana",
+    "north_carolina",
+    "tennessee",
+    "oklahoma",
+    "oregon",
+    "usa",
+    "florida",
+    "virginia",
+    "south_carolina"
+   ],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "REPORTED_IN",
+     "maryland"
+    ],
+    [
+     "vsd_ornamental",
+     "REPORTED_IN",
+     "alabama"
+    ],
+    [
+     "vsd_ornamental",
+     "REPORTED_IN",
+     "texas"
+    ],
+    [
+     "vsd_ornamental",
+     "REPORTED_IN",
+     "pennsylvania"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "pennsylvania",
+     "score": 0.0009841677965596318
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "alabama",
+     "score": 0.000978953787125647
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "maryland",
+     "score": 0.0009783919667825103
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "texas",
+     "score": 0.0009528959635645151
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "north_lombok",
+     "score": 0.00014217472926247865
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "rt",
+   "relation": "PRESENT_IN",
+   "gold": [
+    "sulawesi",
+    "myanmar",
+    "french_guiana"
+   ],
+   "known": [
+    "amapa",
+    "para",
+    "brazil",
+    "philippines",
+    "cambodia",
+    "png",
+    "china",
+    "sabah",
+    "sumatra",
+    "suriname",
+    "tamil_nadu",
+    "thailand",
+    "vietnam",
+    "west_malaysia",
+    "guangdong",
+    "hainan",
+    "india",
+    "indonesia",
+    "java",
+    "kalimantan",
+    "kerala",
+    "laos",
+    "malaysia",
+    "maluku"
+   ],
+   "test_triples": [
+    [
+     "rt",
+     "PRESENT_IN",
+     "sulawesi"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "myanmar"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "french_guiana"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "sulawesi",
+     "score": 0.0006056619458831847
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "almeirim",
+     "score": 0.0003931205428671092
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "myanmar",
+     "score": 0.0003823035513050854
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "ntb",
+     "score": 0.0003700400120578706
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "rempek",
+     "score": 0.0003669962170533836
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "cwbd",
+   "relation": "HAS_SYMPTOM",
+   "gold": [
+    "vascular_necrosis"
+   ],
+   "known": [
+    "white_mycelium",
+    "wilting",
+    "witches_broom",
+    "plant_death"
+   ],
+   "test_triples": [
+    [
+     "cwbd",
+     "HAS_SYMPTOM",
+     "vascular_necrosis"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "leaf_scorch",
+     "score": 0.00019769236678257585
+    },
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "streak",
+     "score": 0.000185675235115923
+    },
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "stunting",
+     "score": 0.00018247548723593354
+    },
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "chlorosis",
+     "score": 0.00017452302563469857
+    },
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "vascular_necrosis",
+     "score": 0.00010825727076735348
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "indiana",
+   "relation": "PART_OF",
+   "gold": [
+    "usa"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "indiana",
+     "PART_OF",
+     "usa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.014830163680016994
+    },
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0005424351547844708
+    },
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "china",
+     "score": 0.00034545501694083214
+    },
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0002480552648194134
+    },
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.00024600335746072233
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "pcr",
+   "relation": "DETECTS",
+   "gold": [
+    "rt"
+   ],
+   "known": [
+    "csp_us"
+   ],
+   "test_triples": [
+    [
+     "pcr",
+     "DETECTS",
+     "rt"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "rt",
+     "score": 0.0001898021000670269
+    },
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "phomopsis",
+     "score": 3.282775287516415e-05
+    },
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "botryosphaeria",
+     "score": 3.278767326264642e-05
+    },
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "ramicola",
+     "score": 2.5972929506679066e-05
+    },
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "lt",
+     "score": 3.80205460714933e-06
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "cwbd",
+   "relation": "ASSOCIATED_WITH_ORGANISM",
+   "gold": [
+    "rt"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "cwbd",
+     "ASSOCIATED_WITH_ORGANISM",
+     "rt"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "csp_us",
+     "score": 3.654190368251875e-05
+    },
+    {
+     "head": "cwbd",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "t_harzianum",
+     "score": 1.5134834029595368e-05
+    },
+    {
+     "head": "cwbd",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "bacillus",
+     "score": 1.2444717867765576e-05
+    },
+    {
+     "head": "cwbd",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "enterobacter",
+     "score": 1.2246280675753951e-05
+    },
+    {
+     "head": "cwbd",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "asperellum",
+     "score": 1.0011744961957447e-05
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "french_guiana",
+   "relation": "PART_OF",
+   "gold": [
+    "south_america"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "french_guiana",
+     "PART_OF",
+     "south_america"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "french_guiana",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0025127073749899864
+    },
+    {
+     "head": "french_guiana",
+     "relation": "PART_OF",
+     "tail": "brazil",
+     "score": 0.0005752898869104683
+    },
+    {
+     "head": "french_guiana",
+     "relation": "PART_OF",
+     "tail": "south_america",
+     "score": 0.0005422834074124694
+    },
+    {
+     "head": "french_guiana",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.00042305333772674203
+    },
+    {
+     "head": "french_guiana",
+     "relation": "PART_OF",
+     "tail": "china",
+     "score": 0.0003640083596110344
+    }
+   ]
+  },
+  {
+   "split": 1,
+   "head": "removal_burning",
+   "relation": "RECOMMENDED_FOR",
+   "gold": [
+    "cwbd"
+   ],
+   "known": [
+    "vsd_ornamental"
+   ],
+   "test_triples": [
+    [
+     "removal_burning",
+     "RECOMMENDED_FOR",
+     "cwbd"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "cwbd",
+     "score": 0.0003100004978477955
+    },
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "vsd",
+     "score": 0.00027973478427156806
+    },
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "other_dieback",
+     "score": 3.929013109882362e-05
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "removal_burning",
+   "relation": "RECOMMENDED_FOR",
+   "gold": [
+    "cwbd"
+   ],
+   "known": [
+    "vsd_ornamental"
+   ],
+   "test_triples": [
+    [
+     "removal_burning",
+     "RECOMMENDED_FOR",
+     "cwbd"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "cwbd",
+     "score": 0.00029826484387740493
+    },
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "vsd",
+     "score": 0.00020761507039424032
+    },
+    {
+     "head": "removal_burning",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "other_dieback",
+     "score": 5.647509533446282e-05
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "rt",
+   "relation": "PRESENT_IN",
+   "gold": [
+    "indonesia",
+    "tamil_nadu",
+    "java",
+    "kerala",
+    "thailand"
+   ],
+   "known": [
+    "myanmar",
+    "amapa",
+    "para",
+    "brazil",
+    "philippines",
+    "cambodia",
+    "png",
+    "china",
+    "sabah",
+    "sulawesi",
+    "sumatra",
+    "suriname",
+    "french_guiana",
+    "vietnam",
+    "west_malaysia",
+    "guangdong",
+    "hainan",
+    "india",
+    "kalimantan",
+    "laos",
+    "malaysia",
+    "maluku"
+   ],
+   "test_triples": [
+    [
+     "rt",
+     "PRESENT_IN",
+     "indonesia"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "tamil_nadu"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "java"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "kerala"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "thailand"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "ntb",
+     "score": 0.0004154682392254472
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "thailand",
+     "score": 0.00035663865855894983
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "zamboanga_del_norte",
+     "score": 0.00019623803382273763
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "southeast_asia",
+     "score": 0.000179514434421435
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "zamboanga_del_sur",
+     "score": 0.00017678356380201876
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "vietnam",
+    "sulawesi",
+    "padang"
+   ],
+   "known": [
+    "sumatra",
+    "indonesia",
+    "java",
+    "rempek",
+    "kalimantan",
+    "padang_pariaman",
+    "limapuluh",
+    "malaysia",
+    "maluku",
+    "png",
+    "southeast_asia",
+    "melanesia"
+   ],
+   "test_triples": [
+    [
+     "vsd",
+     "REPORTED_IN",
+     "vietnam"
+    ],
+    [
+     "vsd",
+     "REPORTED_IN",
+     "sulawesi"
+    ],
+    [
+     "vsd",
+     "REPORTED_IN",
+     "padang"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "padang",
+     "score": 0.0004053111479151994
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "brazil",
+     "score": 0.0002521662972867489
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "sulawesi",
+     "score": 0.00019229314057156444
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "myanmar",
+     "score": 0.00019035724108107388
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "ntb",
+     "score": 0.0001718418498057872
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "vsd_ornamental",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "oregon"
+   ],
+   "known": [
+    "missouri",
+    "alabama",
+    "indiana",
+    "north_carolina",
+    "tennessee",
+    "texas",
+    "oklahoma",
+    "usa",
+    "florida",
+    "pennsylvania",
+    "virginia",
+    "south_carolina",
+    "maryland"
+   ],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "REPORTED_IN",
+     "oregon"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "oregon",
+     "score": 0.0010665871668606997
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "north_america",
+     "score": 0.00014805939281359315
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "balubus",
+     "score": 0.00011781905050156638
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "brazil",
+     "score": 0.00011482228728709742
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "philippines",
+     "score": 0.00011426351557020098
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "sabah",
+   "relation": "PART_OF",
+   "gold": [
+    "malaysia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "sabah",
+     "PART_OF",
+     "malaysia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.001940628862939775
+    },
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0015328724402934313
+    },
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "south_america",
+     "score": 0.0011509028263390064
+    },
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "china",
+     "score": 0.0010766329942271113
+    },
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0004705415340140462
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "java",
+   "relation": "PART_OF",
+   "gold": [
+    "indonesia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "java",
+     "PART_OF",
+     "indonesia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "west_sumatra",
+     "score": 0.001541989273391664
+    },
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "gangga",
+     "score": 0.0006438312702812254
+    },
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0006013314123265445
+    },
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0005579933640547097
+    },
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "melanesia",
+     "score": 0.0004444040823727846
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "vsd_ornamental",
+   "relation": "ASSOCIATED_WITH_ORGANISM",
+   "gold": [
+    "csp_us"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "ASSOCIATED_WITH_ORGANISM",
+     "csp_us"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "rt",
+     "score": 0.00020569493062794209
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "csp_us",
+     "score": 5.776705620519351e-06
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "lt",
+     "score": 5.3891740208200645e-06
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "ramicola",
+     "score": 1.830297719607188e-06
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "ASSOCIATED_WITH_ORGANISM",
+     "tail": "cas0321",
+     "score": 1.4419875924431835e-06
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "west_malaysia",
+   "relation": "PART_OF",
+   "gold": [
+    "malaysia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "west_malaysia",
+     "PART_OF",
+     "malaysia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0018342711264267564
+    },
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.001732216333039105
+    },
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "china",
+     "score": 0.0012796736555173993
+    },
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "south_america",
+     "score": 0.0010217251256108284
+    },
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0004938878118991852
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "north_lombok",
+   "relation": "PART_OF",
+   "gold": [
+    "ntb"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "north_lombok",
+     "PART_OF",
+     "ntb"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "gangga",
+     "score": 0.00042085355380550027
+    },
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.00035833584843203425
+    },
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.00022847096261102706
+    },
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0001778219302650541
+    },
+    {
+     "head": "north_lombok",
+     "relation": "PART_OF",
+     "tail": "south_america",
+     "score": 0.0001641073467908427
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "albay",
+   "relation": "PART_OF",
+   "gold": [
+    "philippines"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "albay",
+     "PART_OF",
+     "philippines"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "albay",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.004080379381775856
+    },
+    {
+     "head": "albay",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0016040594782680273
+    },
+    {
+     "head": "albay",
+     "relation": "PART_OF",
+     "tail": "amapa",
+     "score": 0.0008462547557428479
+    },
+    {
+     "head": "albay",
+     "relation": "PART_OF",
+     "tail": "para",
+     "score": 0.0007940082577988505
+    },
+    {
+     "head": "albay",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0005868646549060941
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "quezon",
+   "relation": "PART_OF",
+   "gold": [
+    "philippines"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "quezon",
+     "PART_OF",
+     "philippines"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.004230858292430639
+    },
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0013729595812037587
+    },
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "amapa",
+     "score": 0.0008585847681388259
+    },
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "para",
+     "score": 0.0008142510778270662
+    },
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0005786374676972628
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "bohol",
+   "relation": "PART_OF",
+   "gold": [
+    "philippines"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "bohol",
+     "PART_OF",
+     "philippines"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "bohol",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.003527291351929307
+    },
+    {
+     "head": "bohol",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0014969026669859886
+    },
+    {
+     "head": "bohol",
+     "relation": "PART_OF",
+     "tail": "para",
+     "score": 0.0007672258652746677
+    },
+    {
+     "head": "bohol",
+     "relation": "PART_OF",
+     "tail": "amapa",
+     "score": 0.0006987422821111977
+    },
+    {
+     "head": "bohol",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0004160671087447554
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "pcr",
+   "relation": "DETECTS",
+   "gold": [
+    "rt"
+   ],
+   "known": [
+    "csp_us"
+   ],
+   "test_triples": [
+    [
+     "pcr",
+     "DETECTS",
+     "rt"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "rt",
+     "score": 0.0001581482356414199
+    },
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "ramicola",
+     "score": 7.530470611527562e-05
+    },
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "phomopsis",
+     "score": 5.1255694415885955e-05
+    },
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "botryosphaeria",
+     "score": 4.289415301172994e-05
+    },
+    {
+     "head": "pcr",
+     "relation": "DETECTS",
+     "tail": "lt",
+     "score": 1.0135344382433686e-05
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "cwbd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "brazil",
+    "thailand",
+    "bukidnon"
+   ],
+   "known": [
+    "albay",
+    "almeirim",
+    "quezon",
+    "amapa",
+    "zamboanga_del_sur",
+    "zamboanga_del_norte",
+    "isabela",
+    "oiapoque",
+    "laos",
+    "bohol",
+    "pangasinan",
+    "para",
+    "leyte",
+    "french_guiana",
+    "philippines",
+    "camarines_sur",
+    "cambodia",
+    "vietnam"
+   ],
+   "test_triples": [
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "brazil"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "thailand"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "bukidnon"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "bukidnon",
+     "score": 0.0018448365153744817
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "myanmar",
+     "score": 0.001094830222427845
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "suriname",
+     "score": 0.0008298793691210449
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "thailand",
+     "score": 0.000738396542146802
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "brazil",
+     "score": 0.0007213231292553246
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "vsd_ornamental",
+   "relation": "AFFECTS",
+   "gold": [
+    "cornus"
+   ],
+   "known": [
+    "catalpa",
+    "prunus",
+    "acer",
+    "acer_freemanii",
+    "cornus_florida",
+    "quercus",
+    "redbud",
+    "viburnum",
+    "magnolia",
+    "carpinus"
+   ],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "AFFECTS",
+     "cornus"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "AFFECTS",
+     "tail": "cassava",
+     "score": 0.0002902917331084609
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "AFFECTS",
+     "tail": "avocado",
+     "score": 0.00020317091548349708
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "AFFECTS",
+     "tail": "cacao",
+     "score": 0.00019592131138779223
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "AFFECTS",
+     "tail": "lonicera",
+     "score": 0.0001709470961941406
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "AFFECTS",
+     "tail": "cornus",
+     "score": 0.0001619401591597125
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "indonesia",
+   "relation": "PART_OF",
+   "gold": [
+    "southeast_asia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "indonesia",
+     "PART_OF",
+     "southeast_asia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "indonesia",
+     "relation": "PART_OF",
+     "tail": "sumatra",
+     "score": 0.00032628735061734915
+    },
+    {
+     "head": "indonesia",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.00018786457076203078
+    },
+    {
+     "head": "indonesia",
+     "relation": "PART_OF",
+     "tail": "north_lombok",
+     "score": 0.0001097662971005775
+    },
+    {
+     "head": "indonesia",
+     "relation": "PART_OF",
+     "tail": "north_america",
+     "score": 0.00010890240810113028
+    },
+    {
+     "head": "indonesia",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 9.644034435041249e-05
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "zamboanga_del_norte",
+   "relation": "PART_OF",
+   "gold": [
+    "philippines"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "zamboanga_del_norte",
+     "PART_OF",
+     "philippines"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "zamboanga_del_norte",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.003985435701906681
+    },
+    {
+     "head": "zamboanga_del_norte",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0015326936263591051
+    },
+    {
+     "head": "zamboanga_del_norte",
+     "relation": "PART_OF",
+     "tail": "amapa",
+     "score": 0.0008342491928488016
+    },
+    {
+     "head": "zamboanga_del_norte",
+     "relation": "PART_OF",
+     "tail": "para",
+     "score": 0.0008101267158053815
+    },
+    {
+     "head": "zamboanga_del_norte",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0007574253831990063
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "vsd_ornamental",
+   "relation": "HAS_SYMPTOM",
+   "gold": [
+    "plant_death"
+   ],
+   "known": [
+    "wilting",
+    "stunting",
+    "streak",
+    "chlorosis",
+    "leaf_scorch",
+    "branch_dieback"
+   ],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "HAS_SYMPTOM",
+     "plant_death"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "witches_broom",
+     "score": 0.00014416291378438473
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "white_mycelium",
+     "score": 0.0001409969263477251
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "plant_death",
+     "score": 0.0001324522017966956
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "vascular_necrosis",
+     "score": 0.0001245902676600963
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "canker",
+     "score": 8.846550190355629e-05
+    }
+   ]
+  },
+  {
+   "split": 2,
+   "head": "scion_soak_asperellum",
+   "relation": "REDUCED_INCIDENCE_OF",
+   "gold": [
+    "vsd"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "scion_soak_asperellum",
+     "REDUCED_INCIDENCE_OF",
+     "vsd"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "scion_soak_asperellum",
+     "relation": "REDUCED_INCIDENCE_OF",
+     "tail": "vsd",
+     "score": 0.00018637391622178257
+    },
+    {
+     "head": "scion_soak_asperellum",
+     "relation": "REDUCED_INCIDENCE_OF",
+     "tail": "other_dieback",
+     "score": 8.312922545883339e-06
+    },
+    {
+     "head": "scion_soak_asperellum",
+     "relation": "REDUCED_INCIDENCE_OF",
+     "tail": "cwbd",
+     "score": 7.708957127761096e-06
+    },
+    {
+     "head": "scion_soak_asperellum",
+     "relation": "REDUCED_INCIDENCE_OF",
+     "tail": "vsd_ornamental",
+     "score": 3.123867827525828e-06
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "vsd_ornamental",
+   "relation": "HAS_SYMPTOM",
+   "gold": [
+    "chlorosis"
+   ],
+   "known": [
+    "wilting",
+    "stunting",
+    "streak",
+    "leaf_scorch",
+    "branch_dieback",
+    "plant_death"
+   ],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "HAS_SYMPTOM",
+     "chlorosis"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "vascular_necrosis",
+     "score": 0.0004943553358316422
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "witches_broom",
+     "score": 0.00041296047857031226
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "white_mycelium",
+     "score": 0.0003651443403214216
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "chlorosis",
+     "score": 0.00027771544409915805
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "HAS_SYMPTOM",
+     "tail": "phytotoxicity",
+     "score": 0.00026586957392282784
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "cwbd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "leyte",
+    "albay"
+   ],
+   "known": [
+    "almeirim",
+    "amapa",
+    "oiapoque",
+    "bohol",
+    "pangasinan",
+    "para",
+    "brazil",
+    "bukidnon",
+    "philippines",
+    "camarines_sur",
+    "cambodia",
+    "quezon",
+    "thailand",
+    "french_guiana",
+    "vietnam",
+    "zamboanga_del_norte",
+    "zamboanga_del_sur",
+    "isabela",
+    "laos"
+   ],
+   "test_triples": [
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "leyte"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "albay"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "albay",
+     "score": 0.006353382021188736
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "leyte",
+     "score": 0.0055077169090509415
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "myanmar",
+     "score": 0.003056036541238427
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "suriname",
+     "score": 0.0021381706465035677
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "west_malaysia",
+     "score": 0.002125941216945648
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "java",
+   "relation": "PART_OF",
+   "gold": [
+    "indonesia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "java",
+     "PART_OF",
+     "indonesia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.01543138176202774
+    },
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0033741663210093975
+    },
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "west_sumatra",
+     "score": 0.0033448520116508007
+    },
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "melanesia",
+     "score": 0.0023624023888260126
+    },
+    {
+     "head": "java",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0018855921225622296
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "vsd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "vietnam",
+    "malaysia",
+    "rempek",
+    "limapuluh"
+   ],
+   "known": [
+    "sulawesi",
+    "sumatra",
+    "indonesia",
+    "java",
+    "kalimantan",
+    "padang",
+    "padang_pariaman",
+    "maluku",
+    "png",
+    "southeast_asia",
+    "melanesia"
+   ],
+   "test_triples": [
+    [
+     "vsd",
+     "REPORTED_IN",
+     "vietnam"
+    ],
+    [
+     "vsd",
+     "REPORTED_IN",
+     "malaysia"
+    ],
+    [
+     "vsd",
+     "REPORTED_IN",
+     "rempek"
+    ],
+    [
+     "vsd",
+     "REPORTED_IN",
+     "limapuluh"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "limapuluh",
+     "score": 0.0014591105282306671
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "amapa",
+     "score": 0.0010571388993412256
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "bohol",
+     "score": 0.0009932980174198747
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "isabela",
+     "score": 0.0009528647060506046
+    },
+    {
+     "head": "vsd",
+     "relation": "REPORTED_IN",
+     "tail": "brazil",
+     "score": 0.0009461782756261528
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "para",
+   "relation": "PART_OF",
+   "gold": [
+    "brazil"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "para",
+     "PART_OF",
+     "brazil"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "para",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.008686026558279991
+    },
+    {
+     "head": "para",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.00452642235904932
+    },
+    {
+     "head": "para",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0022499465849250555
+    },
+    {
+     "head": "para",
+     "relation": "PART_OF",
+     "tail": "melanesia",
+     "score": 0.0021789746824651957
+    },
+    {
+     "head": "para",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0014531167689710855
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "rt",
+   "relation": "PRESENT_IN",
+   "gold": [
+    "sumatra",
+    "indonesia",
+    "malaysia",
+    "sabah"
+   ],
+   "known": [
+    "myanmar",
+    "amapa",
+    "para",
+    "brazil",
+    "philippines",
+    "cambodia",
+    "png",
+    "china",
+    "sulawesi",
+    "suriname",
+    "tamil_nadu",
+    "thailand",
+    "french_guiana",
+    "vietnam",
+    "west_malaysia",
+    "guangdong",
+    "hainan",
+    "india",
+    "java",
+    "kalimantan",
+    "kerala",
+    "laos",
+    "maluku"
+   ],
+   "test_triples": [
+    [
+     "rt",
+     "PRESENT_IN",
+     "sumatra"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "indonesia"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "malaysia"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "sabah"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "malaysia",
+     "score": 0.000556119077373296
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "indonesia",
+     "score": 0.000555841950699687
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "sumatra",
+     "score": 0.0005280826007947326
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "southeast_asia",
+     "score": 0.0004951353184878826
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "bukidnon",
+     "score": 0.0004800761234946549
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "maryland",
+   "relation": "PART_OF",
+   "gold": [
+    "usa"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "maryland",
+     "PART_OF",
+     "usa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "maryland",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.020526450127363205
+    },
+    {
+     "head": "maryland",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.001532236230559647
+    },
+    {
+     "head": "maryland",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0006578643224202096
+    },
+    {
+     "head": "maryland",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0006419778219424188
+    },
+    {
+     "head": "maryland",
+     "relation": "PART_OF",
+     "tail": "amapa",
+     "score": 0.00032941042445600033
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "philippines",
+   "relation": "PART_OF",
+   "gold": [
+    "southeast_asia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "philippines",
+     "PART_OF",
+     "southeast_asia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "philippines",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.001777345547452569
+    },
+    {
+     "head": "philippines",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0008638802100904286
+    },
+    {
+     "head": "philippines",
+     "relation": "PART_OF",
+     "tail": "brazil",
+     "score": 0.0005670489044860005
+    },
+    {
+     "head": "philippines",
+     "relation": "PART_OF",
+     "tail": "north_america",
+     "score": 0.0005602142191492021
+    },
+    {
+     "head": "philippines",
+     "relation": "PART_OF",
+     "tail": "west_sumatra",
+     "score": 0.0005267804954200983
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "vsd_ornamental",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "oregon"
+   ],
+   "known": [
+    "missouri",
+    "alabama",
+    "indiana",
+    "north_carolina",
+    "tennessee",
+    "oklahoma",
+    "texas",
+    "usa",
+    "florida",
+    "pennsylvania",
+    "virginia",
+    "south_carolina",
+    "maryland"
+   ],
+   "test_triples": [
+    [
+     "vsd_ornamental",
+     "REPORTED_IN",
+     "oregon"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "oregon",
+     "score": 0.0017808879492804408
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "leyte",
+     "score": 0.0012320933165028691
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "isabela",
+     "score": 0.001163748325780034
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "zamboanga_del_norte",
+     "score": 0.0010243502911180258
+    },
+    {
+     "head": "vsd_ornamental",
+     "relation": "REPORTED_IN",
+     "tail": "camarines_sur",
+     "score": 0.000946180138271302
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "vsd",
+   "relation": "HAS_SYMPTOM",
+   "gold": [
+    "branch_dieback",
+    "necrosis"
+   ],
+   "known": [
+    "abscission",
+    "streak",
+    "chlorosis",
+    "dots"
+   ],
+   "test_triples": [
+    [
+     "vsd",
+     "HAS_SYMPTOM",
+     "branch_dieback"
+    ],
+    [
+     "vsd",
+     "HAS_SYMPTOM",
+     "necrosis"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "white_mycelium",
+     "score": 0.0011621779995039105
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "wilting",
+     "score": 0.0010700739221647382
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "plant_death",
+     "score": 0.0009751121397130191
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "phytotoxicity",
+     "score": 0.000752193620428443
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "witches_broom",
+     "score": 0.0007386766374111176
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "rt",
+   "relation": "HAS_HOST",
+   "gold": [
+    "cacao"
+   ],
+   "known": [
+    "lonicera",
+    "cassava"
+   ],
+   "test_triples": [
+    [
+     "rt",
+     "HAS_HOST",
+     "cacao"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "rt",
+     "relation": "HAS_HOST",
+     "tail": "cacao",
+     "score": 0.0003578040050342679
+    },
+    {
+     "head": "rt",
+     "relation": "HAS_HOST",
+     "tail": "magnolia",
+     "score": 0.0003114811552222818
+    },
+    {
+     "head": "rt",
+     "relation": "HAS_HOST",
+     "tail": "redbud",
+     "score": 0.0002761478826869279
+    },
+    {
+     "head": "rt",
+     "relation": "HAS_HOST",
+     "tail": "acer",
+     "score": 0.00027030849014408886
+    },
+    {
+     "head": "rt",
+     "relation": "HAS_HOST",
+     "tail": "viburnum",
+     "score": 0.0002617704449221492
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "florida",
+   "relation": "PART_OF",
+   "gold": [
+    "usa"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "florida",
+     "PART_OF",
+     "usa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "florida",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.028772812336683273
+    },
+    {
+     "head": "florida",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0018346912693232298
+    },
+    {
+     "head": "florida",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.000681977195199579
+    },
+    {
+     "head": "florida",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0006533614359796047
+    },
+    {
+     "head": "florida",
+     "relation": "PART_OF",
+     "tail": "west_sumatra",
+     "score": 0.00033922059810720384
+    }
+   ]
+  },
+  {
+   "split": 3,
+   "head": "bacterial_elicitor",
+   "relation": "REDUCED_SEVERITY_OF",
+   "gold": [
+    "vsd"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "bacterial_elicitor",
+     "REDUCED_SEVERITY_OF",
+     "vsd"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "bacterial_elicitor",
+     "relation": "REDUCED_SEVERITY_OF",
+     "tail": "vsd",
+     "score": 0.0002710837870836258
+    },
+    {
+     "head": "bacterial_elicitor",
+     "relation": "REDUCED_SEVERITY_OF",
+     "tail": "cwbd",
+     "score": 3.633584128692746e-05
+    },
+    {
+     "head": "bacterial_elicitor",
+     "relation": "REDUCED_SEVERITY_OF",
+     "tail": "vsd_ornamental",
+     "score": 2.2099582565715536e-05
+    },
+    {
+     "head": "bacterial_elicitor",
+     "relation": "REDUCED_SEVERITY_OF",
+     "tail": "other_dieback",
+     "score": 8.709937901585363e-06
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "tennessee",
+   "relation": "PART_OF",
+   "gold": [
+    "usa"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "tennessee",
+     "PART_OF",
+     "usa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "tennessee",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.014302604831755161
+    },
+    {
+     "head": "tennessee",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.00021083922183606774
+    },
+    {
+     "head": "tennessee",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.00021004884911235422
+    },
+    {
+     "head": "tennessee",
+     "relation": "PART_OF",
+     "tail": "brazil",
+     "score": 0.00016345690528396517
+    },
+    {
+     "head": "tennessee",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.00015816633822396398
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "rt",
+   "relation": "PRESENT_IN",
+   "gold": [
+    "china",
+    "sumatra",
+    "myanmar",
+    "brazil",
+    "maluku"
+   ],
+   "known": [
+    "amapa",
+    "para",
+    "philippines",
+    "cambodia",
+    "png",
+    "sabah",
+    "sulawesi",
+    "suriname",
+    "tamil_nadu",
+    "thailand",
+    "french_guiana",
+    "vietnam",
+    "west_malaysia",
+    "guangdong",
+    "hainan",
+    "india",
+    "indonesia",
+    "java",
+    "kalimantan",
+    "kerala",
+    "laos",
+    "malaysia"
+   ],
+   "test_triples": [
+    [
+     "rt",
+     "PRESENT_IN",
+     "china"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "sumatra"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "myanmar"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "brazil"
+    ],
+    [
+     "rt",
+     "PRESENT_IN",
+     "maluku"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "myanmar",
+     "score": 0.00045619544107466936
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "gangga",
+     "score": 0.00026027922285720706
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "ntb",
+     "score": 0.00022836793505121022
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "south_america",
+     "score": 0.0002184814802603796
+    },
+    {
+     "head": "rt",
+     "relation": "PRESENT_IN",
+     "tail": "padang",
+     "score": 0.00020128667529206723
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "cwbd",
+   "relation": "REPORTED_IN",
+   "gold": [
+    "laos",
+    "brazil",
+    "zamboanga_del_norte"
+   ],
+   "known": [
+    "albay",
+    "almeirim",
+    "quezon",
+    "amapa",
+    "zamboanga_del_sur",
+    "isabela",
+    "oiapoque",
+    "thailand",
+    "bohol",
+    "pangasinan",
+    "para",
+    "leyte",
+    "french_guiana",
+    "bukidnon",
+    "vietnam",
+    "camarines_sur",
+    "cambodia",
+    "philippines"
+   ],
+   "test_triples": [
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "laos"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "brazil"
+    ],
+    [
+     "cwbd",
+     "REPORTED_IN",
+     "zamboanga_del_norte"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "zamboanga_del_norte",
+     "score": 0.0009831556817516685
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "west_malaysia",
+     "score": 0.00036607671063393354
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "sabah",
+     "score": 0.0003368839097674936
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "kalimantan",
+     "score": 0.0003265198029112071
+    },
+    {
+     "head": "cwbd",
+     "relation": "REPORTED_IN",
+     "tail": "suriname",
+     "score": 0.000318308622809127
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "missouri",
+   "relation": "PART_OF",
+   "gold": [
+    "usa"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "missouri",
+     "PART_OF",
+     "usa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.015837369486689568
+    },
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0002669910609256476
+    },
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.00020035781199112535
+    },
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.00017781072529032826
+    },
+    {
+     "head": "missouri",
+     "relation": "PART_OF",
+     "tail": "brazil",
+     "score": 0.00015591098053846508
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "cwbd",
+   "relation": "HAS_SYMPTOM",
+   "gold": [
+    "wilting",
+    "plant_death",
+    "vascular_necrosis"
+   ],
+   "known": [
+    "white_mycelium",
+    "witches_broom"
+   ],
+   "test_triples": [
+    [
+     "cwbd",
+     "HAS_SYMPTOM",
+     "wilting"
+    ],
+    [
+     "cwbd",
+     "HAS_SYMPTOM",
+     "plant_death"
+    ],
+    [
+     "cwbd",
+     "HAS_SYMPTOM",
+     "vascular_necrosis"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "streak",
+     "score": 0.0002417748182779178
+    },
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "branch_dieback",
+     "score": 0.00015268867718987167
+    },
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "phytotoxicity",
+     "score": 0.0001516105985501781
+    },
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "dots",
+     "score": 0.00010113899770658463
+    },
+    {
+     "head": "cwbd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "abscission",
+     "score": 9.651725122239441e-05
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "guangdong",
+   "relation": "PART_OF",
+   "gold": [
+    "china"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "guangdong",
+     "PART_OF",
+     "china"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "guangdong",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0014345071977004409
+    },
+    {
+     "head": "guangdong",
+     "relation": "PART_OF",
+     "tail": "india",
+     "score": 0.0008368267444893718
+    },
+    {
+     "head": "guangdong",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0006295392522588372
+    },
+    {
+     "head": "guangdong",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0003966079093515873
+    },
+    {
+     "head": "guangdong",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.00031326324096880853
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "quezon",
+   "relation": "PART_OF",
+   "gold": [
+    "philippines"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "quezon",
+     "PART_OF",
+     "philippines"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.004965688567608595
+    },
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0005355383036658168
+    },
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "amapa",
+     "score": 0.000327936140820384
+    },
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0003238536592107266
+    },
+    {
+     "head": "quezon",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0002710804110392928
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "malaysia",
+   "relation": "PART_OF",
+   "gold": [
+    "southeast_asia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "malaysia",
+     "PART_OF",
+     "southeast_asia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "malaysia",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0023026110138744116
+    },
+    {
+     "head": "malaysia",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0017669490771368146
+    },
+    {
+     "head": "malaysia",
+     "relation": "PART_OF",
+     "tail": "west_sumatra",
+     "score": 0.0008641906315460801
+    },
+    {
+     "head": "malaysia",
+     "relation": "PART_OF",
+     "tail": "india",
+     "score": 0.0003810824127867818
+    },
+    {
+     "head": "malaysia",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0002890621835831553
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "quarantine_protocol",
+   "relation": "RECOMMENDED_FOR",
+   "gold": [
+    "cwbd"
+   ],
+   "known": [
+    "vsd"
+   ],
+   "test_triples": [
+    [
+     "quarantine_protocol",
+     "RECOMMENDED_FOR",
+     "cwbd"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "quarantine_protocol",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "cwbd",
+     "score": 0.00022399096633307636
+    },
+    {
+     "head": "quarantine_protocol",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "vsd_ornamental",
+     "score": 6.333564670057967e-05
+    },
+    {
+     "head": "quarantine_protocol",
+     "relation": "RECOMMENDED_FOR",
+     "tail": "other_dieback",
+     "score": 4.269414421287365e-05
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "west_malaysia",
+   "relation": "PART_OF",
+   "gold": [
+    "malaysia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "west_malaysia",
+     "PART_OF",
+     "malaysia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0014213204849511385
+    },
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "india",
+     "score": 0.0005012511974200606
+    },
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.00040542901842854917
+    },
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0003634933673311025
+    },
+    {
+     "head": "west_malaysia",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0002937078243121505
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "pangasinan",
+   "relation": "PART_OF",
+   "gold": [
+    "philippines"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "pangasinan",
+     "PART_OF",
+     "philippines"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "pangasinan",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.005713156424462795
+    },
+    {
+     "head": "pangasinan",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0005588452331721783
+    },
+    {
+     "head": "pangasinan",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0003344185242895037
+    },
+    {
+     "head": "pangasinan",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.00027503410819917917
+    },
+    {
+     "head": "pangasinan",
+     "relation": "PART_OF",
+     "tail": "amapa",
+     "score": 0.00024199276231229305
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "camarines_sur",
+   "relation": "PART_OF",
+   "gold": [
+    "philippines"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "camarines_sur",
+     "PART_OF",
+     "philippines"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "camarines_sur",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.004777196794748306
+    },
+    {
+     "head": "camarines_sur",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.00046208020648919046
+    },
+    {
+     "head": "camarines_sur",
+     "relation": "PART_OF",
+     "tail": "amapa",
+     "score": 0.00036679807817563415
+    },
+    {
+     "head": "camarines_sur",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.00033523025922477245
+    },
+    {
+     "head": "camarines_sur",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0002856995561160147
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "vsd",
+   "relation": "HAS_SYMPTOM",
+   "gold": [
+    "chlorosis"
+   ],
+   "known": [
+    "abscission",
+    "streak",
+    "necrosis",
+    "dots",
+    "branch_dieback"
+   ],
+   "test_triples": [
+    [
+     "vsd",
+     "HAS_SYMPTOM",
+     "chlorosis"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "white_mycelium",
+     "score": 0.00022559717763215303
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "witches_broom",
+     "score": 0.00021983301849104464
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "vascular_necrosis",
+     "score": 0.00018812899361364543
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "plant_death",
+     "score": 0.0001288480416405946
+    },
+    {
+     "head": "vsd",
+     "relation": "HAS_SYMPTOM",
+     "tail": "phytotoxicity",
+     "score": 0.00012060616427334026
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "sabah",
+   "relation": "PART_OF",
+   "gold": [
+    "malaysia"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "sabah",
+     "PART_OF",
+     "malaysia"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0019902230706065893
+    },
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "india",
+     "score": 0.0009025972103700042
+    },
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.0005366425029933453
+    },
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.0005068182363174856
+    },
+    {
+     "head": "sabah",
+     "relation": "PART_OF",
+     "tail": "philippines",
+     "score": 0.0003377222456037998
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "cwbd",
+   "relation": "AFFECTS",
+   "gold": [
+    "cassava"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "cwbd",
+     "AFFECTS",
+     "cassava"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "cwbd",
+     "relation": "AFFECTS",
+     "tail": "cacao",
+     "score": 5.709691686206497e-05
+    },
+    {
+     "head": "cwbd",
+     "relation": "AFFECTS",
+     "tail": "acer_freemanii",
+     "score": 2.1094650946906768e-05
+    },
+    {
+     "head": "cwbd",
+     "relation": "AFFECTS",
+     "tail": "acer",
+     "score": 2.0539240722428076e-05
+    },
+    {
+     "head": "cwbd",
+     "relation": "AFFECTS",
+     "tail": "carpinus",
+     "score": 1.9724062440218404e-05
+    },
+    {
+     "head": "cwbd",
+     "relation": "AFFECTS",
+     "tail": "viburnum",
+     "score": 1.4176686818245798e-05
+    }
+   ]
+  },
+  {
+   "split": 4,
+   "head": "indiana",
+   "relation": "PART_OF",
+   "gold": [
+    "usa"
+   ],
+   "known": [],
+   "test_triples": [
+    [
+     "indiana",
+     "PART_OF",
+     "usa"
+    ]
+   ],
+   "predictions": [
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "usa",
+     "score": 0.01498846709728241
+    },
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "brazil",
+     "score": 0.0003178855695296079
+    },
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "southeast_asia",
+     "score": 0.0002973687369376421
+    },
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "indonesia",
+     "score": 0.00017678474250715226
+    },
+    {
+     "head": "indiana",
+     "relation": "PART_OF",
+     "tail": "south_america",
+     "score": 0.0001397398445988074
+    }
+   ]
+  }
+ ]
+}

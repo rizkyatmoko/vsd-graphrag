@@ -1,0 +1,5 @@
+[predict] split 0: 15 held-out queries
+[predict] split 1: 11 held-out queries
+[predict] split 2: 19 held-out queries
+[predict] split 3: 13 held-out queries
+[predict] split 4: 16 held-out queries

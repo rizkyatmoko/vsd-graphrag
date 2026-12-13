@@ -1,0 +1,226 @@
+relation	rank	head	tail	ensemble_score	models_agreeing_top3	category	best_path
+REPORTED_IN	1	Cassava witches' broom disease	Myanmar	0.9167	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[PRESENT_IN]-> Myanmar
+REPORTED_IN	2	VSD	Nusa Tenggara Barat	0.8438	3/3	tersirat_hierarki	VSD -[REPORTED_IN]-> Indonesia <-[PART_OF]- Nusa Tenggara Barat
+REPORTED_IN	3	Cassava witches' broom disease	Suriname	0.8333	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[PRESENT_IN]-> Suriname
+REPORTED_IN	4	VSD	Sumatera Barat	0.7431	3/3	tersirat_hierarki	VSD -[REPORTED_IN]-> Padang Pariaman -[PART_OF]-> Sumatera Barat
+REPORTED_IN	5	VSD	Kamboja	0.62	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae -[PRESENT_IN]-> Kamboja
+REPORTED_IN	6	Cassava witches' broom disease	Kerala	0.6091	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[PRESENT_IN]-> Kerala
+REPORTED_IN	7	VSD tanaman hias berkayu (AS)	Amerika Utara	0.608	3/3	tersirat_hierarki	VSD tanaman hias berkayu (AS) -[REPORTED_IN]-> Amerika Serikat -[PART_OF]-> Amerika Utara
+REPORTED_IN	8	Cassava witches' broom disease	Hainan	0.5878	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[PRESENT_IN]-> Hainan
+REPORTED_IN	9	Cassava witches' broom disease	Guangdong	0.586	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[PRESENT_IN]-> Guangdong
+REPORTED_IN	10	Cassava witches' broom disease	Tamil Nadu	0.5846	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[PRESENT_IN]-> Tamil Nadu
+REPORTED_IN	11	VSD	Thailand	0.575	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae -[PRESENT_IN]-> Thailand
+REPORTED_IN	12	Cassava witches' broom disease	Maluku	0.5687	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[PRESENT_IN]-> Maluku
+REPORTED_IN	13	VSD	Laos	0.5655	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae -[PRESENT_IN]-> Laos
+REPORTED_IN	14	Cassava witches' broom disease	Malaysia	0.5556	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[PRESENT_IN]-> Malaysia
+REPORTED_IN	15	Cassava witches' broom disease	Balubus	0.5425	3/3	kandidat_baru	
+PRESENT_IN	1	Ceratobasidium sp. (VSD AS)	Malaysia Barat	0.7569	3/3	kandidat_baru	Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[PRESENT_IN]-> Malaysia Barat
+PRESENT_IN	2	Ceratobasidium sp. (VSD AS)	Sabah	0.7295	3/3	kandidat_baru	Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[PRESENT_IN]-> Sabah
+PRESENT_IN	3	Rhizoctonia theobromae	Asia Tenggara	0.7127	3/3	tersirat_hierarki	Rhizoctonia theobromae -[PRESENT_IN]-> Kamboja -[PART_OF]-> Asia Tenggara
+PRESENT_IN	4	Rhizoctonia theobromae	Pangasinan	0.7093	3/3	tersirat_laporan_penyakit	Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[REPORTED_IN]-> Pangasinan
+PRESENT_IN	5	Rhizoctonia theobromae	Almeirim	0.6843	3/3	tersirat_laporan_penyakit	Rhizoctonia theobromae -[PRESENT_IN]-> Pará <-[PART_OF]- Almeirim
+PRESENT_IN	6	Rhizoctonia theobromae	Nusa Tenggara Barat	0.6477	3/3	tersirat_laporan_penyakit	Rhizoctonia theobromae -[PRESENT_IN]-> Indonesia <-[PART_OF]- Nusa Tenggara Barat
+PRESENT_IN	7	Lasiodiplodia theobromae	India	0.6149	3/3	jalur_relasi_negatif	Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae -[PRESENT_IN]-> India
+PRESENT_IN	8	Rhizoctonia theobromae	Rempek	0.607	3/3	tersirat_laporan_penyakit	Rhizoctonia theobromae <-[CAUSED_BY]- VSD -[REPORTED_IN]-> Rempek
+PRESENT_IN	9	Rhizoctonia theobromae	Zamboanga del Sur	0.6045	3/3	tersirat_laporan_penyakit	Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[REPORTED_IN]-> Zamboanga del Sur
+PRESENT_IN	10	Rhizoctonia theobromae	Amerika Selatan	0.5999	3/3	tersirat_hierarki	Rhizoctonia theobromae -[PRESENT_IN]-> Suriname -[PART_OF]-> Amerika Selatan
+PRESENT_IN	11	Rhizoctonia theobromae	Isabela	0.582	3/3	tersirat_laporan_penyakit	Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[REPORTED_IN]-> Isabela
+PRESENT_IN	12	Rhizoctonia theobromae	Melanesia	0.5709	3/3	tersirat_hierarki	Rhizoctonia theobromae -[PRESENT_IN]-> Papua Nugini -[PART_OF]-> Melanesia
+PRESENT_IN	13	Ceratobasidium sp. (VSD AS)	Jawa	0.5693	3/3	kandidat_baru	Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[PRESENT_IN]-> Jawa
+PRESENT_IN	14	Ceratobasidium sp. (VSD AS)	Maluku	0.5684	3/3	kandidat_baru	Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[PRESENT_IN]-> Maluku
+PRESENT_IN	15	Rhizoctonia theobromae	Leyte	0.5675	3/3	tersirat_laporan_penyakit	Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[REPORTED_IN]-> Leyte
+HAS_HOST	1	Rhizoctonia theobromae	Persea americana	0.8485	3/3	bertentangan_dengan_klaim	Rhizoctonia theobromae -[DOUBTFUL_HOST]-> Persea americana
+HAS_HOST	2	Rhizoctonia theobromae	Carpinus (genus)	0.7917	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Carpinus (genus)
+HAS_HOST	3	Lasiodiplodia theobromae	Manihot esculenta	0.7333	3/3	jalur_relasi_negatif	Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae -[HAS_HOST]-> Manihot esculenta
+HAS_HOST	4	Lasiodiplodia theobromae	Theobroma cacao	0.7212	3/3	jalur_relasi_negatif	Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae -[HAS_HOST]-> Theobroma cacao
+HAS_HOST	5	Rhizoctonia theobromae	Viburnum (genus)	0.6444	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Viburnum (genus)
+HAS_HOST	6	Rhizoctonia theobromae	Acer × freemanii	0.6306	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Acer × freemanii
+HAS_HOST	7	Rhizoctonia theobromae	Acer (genus)	0.6193	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Acer (genus)
+HAS_HOST	8	Rhizoctonia theobromae	Catalpa (genus)	0.5979	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Catalpa (genus)
+HAS_HOST	9	Rhizoctonia theobromae	Quercus (genus)	0.5972	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Quercus (genus)
+HAS_HOST	10	Lasiodiplodia theobromae	Lonicera japonica	0.5952	3/3	jalur_relasi_negatif	Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae -[HAS_HOST]-> Lonicera japonica
+HAS_HOST	11	Rhizoctonia theobromae	Prunus (genus)	0.5833	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Prunus (genus)
+HAS_HOST	12	Rhizoctonia theobromae	Cercis canadensis	0.5738	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Cercis canadensis
+HAS_HOST	13	Rhizoctonia theobromae	Cornus florida	0.559	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Cornus florida
+HAS_HOST	14	Rhizoctonia theobromae	Cornus (genus)	0.5532	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Cornus (genus)
+HAS_HOST	15	Rhizoctonia theobromae	Magnolia (genus)	0.5527	3/3	kandidat_baru	Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Magnolia (genus)
+AFFECTS	1	VSD tanaman hias berkayu (AS)	Lonicera japonica	0.8889	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[ASSOCIATED_WITH_ORGANISM]-> Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[HAS_HOST]-> Lonicera japonica
+AFFECTS	2	VSD tanaman hias berkayu (AS)	Persea americana	0.8333	3/3	jalur_relasi_negatif	VSD tanaman hias berkayu (AS) -[ASSOCIATED_WITH_ORGANISM]-> Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[DOUBTFUL_HOST]-> Persea americana
+AFFECTS	3	Cassava witches' broom disease	Theobroma cacao	0.75	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[HAS_HOST]-> Theobroma cacao
+AFFECTS	4	VSD tanaman hias berkayu (AS)	Manihot esculenta	0.6806	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[ASSOCIATED_WITH_ORGANISM]-> Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[HAS_HOST]-> Manihot esculenta
+AFFECTS	5	VSD	Manihot esculenta	0.6667	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae -[HAS_HOST]-> Manihot esculenta
+AFFECTS	6	Cassava witches' broom disease	Cornus (genus)	0.6111	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Cornus (genus)
+AFFECTS	7	Cassava witches' broom disease	Acer (genus)	0.5962	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Acer (genus)
+AFFECTS	8	Cassava witches' broom disease	Prunus (genus)	0.5869	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Prunus (genus)
+AFFECTS	9	Cassava witches' broom disease	Lonicera japonica	0.5833	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[HAS_HOST]-> Lonicera japonica
+AFFECTS	10	Cassava witches' broom disease	Viburnum (genus)	0.5833	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Viburnum (genus)
+AFFECTS	11	Cassava witches' broom disease	Cercis canadensis	0.5652	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Cercis canadensis
+AFFECTS	12	Cassava witches' broom disease	Carpinus (genus)	0.5608	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Carpinus (genus)
+AFFECTS	13	Cassava witches' broom disease	Catalpa (genus)	0.5575	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Catalpa (genus)
+AFFECTS	14	VSD tanaman hias berkayu (AS)	Theobroma cacao	0.5556	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[HAS_SYMPTOM]-> Garis cokelat xilem <-[HAS_SYMPTOM]- VSD -[AFFECTS]-> Theobroma cacao
+AFFECTS	15	VSD	Acer × freemanii	0.5099	3/3	kandidat_baru	VSD -[HAS_SYMPTOM]-> Garis cokelat xilem <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[AFFECTS]-> Acer × freemanii
+HAS_SYMPTOM	1	Cassava witches' broom disease	Garis cokelat xilem	0.7639	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD -[HAS_SYMPTOM]-> Garis cokelat xilem
+HAS_SYMPTOM	2	Cassava witches' broom disease	Pertumbuhan kerdil	0.6944	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[HAS_SYMPTOM]-> Pertumbuhan kerdil
+HAS_SYMPTOM	3	VSD	Layu	0.6806	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[HAS_SYMPTOM]-> Layu
+HAS_SYMPTOM	4	VSD tanaman hias berkayu (AS)	Lapisan miselium putih pada tunas	0.6389	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- Cassava witches' broom disease -[HAS_SYMPTOM]-> Lapisan miselium putih pada tunas
+HAS_SYMPTOM	5	Cassava witches' broom disease	Tepi daun hangus	0.6319	3/3	kandidat_baru	Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) -[HAS_SYMPTOM]-> Tepi daun hangus
+HAS_SYMPTOM	6	VSD	Nekrosis pembuluh	0.6296	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[HAS_SYMPTOM]-> Nekrosis pembuluh
+HAS_SYMPTOM	7	Cassava witches' broom disease	Gugur daun	0.628	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD -[HAS_SYMPTOM]-> Gugur daun
+HAS_SYMPTOM	8	VSD tanaman hias berkayu (AS)	Nekrosis pembuluh	0.625	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- Cassava witches' broom disease -[HAS_SYMPTOM]-> Nekrosis pembuluh
+HAS_SYMPTOM	9	VSD	Kematian tanaman	0.6167	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman
+HAS_SYMPTOM	10	Cassava witches' broom disease	Kematian cabang	0.6111	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD -[HAS_SYMPTOM]-> Kematian cabang
+HAS_SYMPTOM	11	Cassava witches' broom disease	Fitotoksisitas	0.6032	3/3	kandidat_baru	
+HAS_SYMPTOM	12	Cassava witches' broom disease	Klorosis	0.6	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD -[HAS_SYMPTOM]-> Klorosis
+HAS_SYMPTOM	13	VSD	Fitotoksisitas	0.5833	3/3	kandidat_baru	VSD <-[REDUCED_INCIDENCE_OF]- Propikonazol -[CAN_CAUSE]-> Fitotoksisitas
+HAS_SYMPTOM	14	Cassava witches' broom disease	Noktah pada bekas duduk daun	0.5486	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD -[HAS_SYMPTOM]-> Noktah pada bekas duduk daun
+HAS_SYMPTOM	15	VSD	Lapisan miselium putih pada tunas	0.5146	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[HAS_SYMPTOM]-> Lapisan miselium putih pada tunas
+CAUSED_BY	1	Mati ranting kakao	Fitoplasma	0.8889	3/3	kandidat_baru	
+CAUSED_BY	2	Cassava witches' broom disease	Rhizoctonia theobromae	0.8333	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae
+CAUSED_BY	3	Cassava witches' broom disease	Lasiodiplodia theobromae	0.75	3/3	jalur_relasi_negatif	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+CAUSED_BY	4	VSD	Ceratobasidium sp. (VSD AS)	0.7222	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS)
+CAUSED_BY	5	VSD	Lasiodiplodia theobromae	0.7222	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+CAUSED_BY	6	Mati ranting kakao	Rhizoctonia theobromae	0.6111	3/3	kandidat_baru	Mati ranting kakao -[CAUSED_BY]-> Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae
+CAUSED_BY	7	VSD	Botryosphaeria spp.	0.6083	3/3	kandidat_baru	VSD -[HAS_SYMPTOM]-> Garis cokelat xilem <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Botryosphaeria spp.
+CAUSED_BY	8	VSD	Phomopsis spp.	0.6028	3/3	kandidat_baru	VSD -[HAS_SYMPTOM]-> Garis cokelat xilem <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Phomopsis spp.
+CAUSED_BY	9	VSD tanaman hias berkayu (AS)	Rhizoctonia theobromae	0.5972	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[ASSOCIATED_WITH_ORGANISM]-> Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae
+CAUSED_BY	10	VSD tanaman hias berkayu (AS)	Ceratobasidium sp. (VSD AS)	0.5694	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[ASSOCIATED_WITH_ORGANISM]-> Ceratobasidium sp. (VSD AS)
+CAUSED_BY	11	VSD	Fitoplasma	0.4167	3/3	jalur_relasi_negatif	VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+CAUSED_BY	12	VSD tanaman hias berkayu (AS)	Lasiodiplodia theobromae	0.4167	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[HAS_SYMPTOM]-> Garis cokelat xilem <-[INDUCED_SYMPTOM]- CAS0321 -[ISOLATE_OF]-> Lasiodiplodia theobromae
+CAUSED_BY	13	VSD tanaman hias berkayu (AS)	Ceratobasidium ramicola	0.3917	2/3	kandidat_baru	
+CAUSED_BY	14	Mati ranting kakao	Ceratobasidium sp. (VSD AS)	0.3889	3/3	jalur_relasi_negatif	Mati ranting kakao -[CAUSED_BY]-> Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS)
+CAUSED_BY	15	Mati ranting kakao	Ceratobasidium ramicola	0.375	2/3	kandidat_baru	
+ASSOCIATED_WITH_ORGANISM	1	Cassava witches' broom disease	Ceratobasidium sp. (VSD AS)	0.9167	3/3	kandidat_baru	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS)
+ASSOCIATED_WITH_ORGANISM	2	VSD tanaman hias berkayu (AS)	Rhizoctonia theobromae	0.8889	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[ASSOCIATED_WITH_ORGANISM]-> Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae
+ASSOCIATED_WITH_ORGANISM	3	VSD	Rhizoctonia theobromae	0.75	3/3	tersirat_relasi_lebih_kuat	VSD -[CAUSED_BY]-> Rhizoctonia theobromae
+ASSOCIATED_WITH_ORGANISM	4	VSD tanaman hias berkayu (AS)	Botryosphaeria spp.	0.6583	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Botryosphaeria spp.
+ASSOCIATED_WITH_ORGANISM	5	VSD tanaman hias berkayu (AS)	Phomopsis spp.	0.6528	3/3	kandidat_baru	VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Phomopsis spp.
+ASSOCIATED_WITH_ORGANISM	6	VSD tanaman hias berkayu (AS)	Ceratobasidium ramicola	0.6528	3/3	kandidat_baru	
+ASSOCIATED_WITH_ORGANISM	7	VSD	Ceratobasidium sp. (VSD AS)	0.6389	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS)
+ASSOCIATED_WITH_ORGANISM	8	Cassava witches' broom disease	Lasiodiplodia theobromae	0.5556	3/3	jalur_relasi_negatif	Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+ASSOCIATED_WITH_ORGANISM	9	Mati ranting kakao	Rhizoctonia theobromae	0.5278	3/3	kandidat_baru	Mati ranting kakao -[CAUSED_BY]-> Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae
+ASSOCIATED_WITH_ORGANISM	10	Cassava witches' broom disease	Fitoplasma	0.4722	3/3	bertentangan_dengan_klaim	Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+ASSOCIATED_WITH_ORGANISM	11	Mati ranting kakao	Lasiodiplodia theobromae	0.4583	3/3	tersirat_relasi_lebih_kuat	Mati ranting kakao -[CAUSED_BY]-> Lasiodiplodia theobromae
+ASSOCIATED_WITH_ORGANISM	12	Mati ranting kakao	Ceratobasidium sp. (VSD AS)	0.4444	3/3	jalur_relasi_negatif	Mati ranting kakao -[CAUSED_BY]-> Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS)
+ASSOCIATED_WITH_ORGANISM	13	VSD tanaman hias berkayu (AS)	Lasiodiplodia theobromae	0.4361	2/3	kandidat_baru	VSD tanaman hias berkayu (AS) -[HAS_SYMPTOM]-> Garis cokelat xilem <-[INDUCED_SYMPTOM]- CAS0321 -[ISOLATE_OF]-> Lasiodiplodia theobromae
+ASSOCIATED_WITH_ORGANISM	14	VSD	Lasiodiplodia theobromae	0.4306	3/3	kandidat_baru	VSD -[CAUSED_BY]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+ASSOCIATED_WITH_ORGANISM	15	VSD	Fitoplasma	0.4266	2/3	jalur_relasi_negatif	VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+DETECTS	1	Identifikasi morfologi	Rhizoctonia theobromae	0.9167	3/3	kandidat_baru	
+DETECTS	2	PCR real-time (qPCR)	Rhizoctonia theobromae	0.8333	3/3	kandidat_baru	PCR real-time (qPCR) -[DETECTS]-> Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae
+DETECTS	3	Identifikasi morfologi	Ceratobasidium sp. (VSD AS)	0.75	3/3	kandidat_baru	
+DETECTS	4	RNAscope (hibridisasi in situ)	Ceratobasidium sp. (VSD AS)	0.7222	3/3	kandidat_baru	RNAscope (hibridisasi in situ) -[DETECTS]-> Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS)
+DETECTS	5	Transkriptomik jaringan batang	Ceratobasidium sp. (VSD AS)	0.6944	3/3	kandidat_baru	Transkriptomik jaringan batang -[DETECTS]-> Rhizoctonia theobromae <-[PHYLOGENETICALLY_CLOSE_TO]- Ceratobasidium sp. (VSD AS)
+DETECTS	6	PCR	Phomopsis spp.	0.6306	2/3	kandidat_baru	PCR -[DETECTS]-> Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Phomopsis spp.
+DETECTS	7	RNAscope (hibridisasi in situ)	Lasiodiplodia theobromae	0.625	3/3	jalur_relasi_negatif	RNAscope (hibridisasi in situ) -[DETECTS]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+DETECTS	8	Sekuensing metagenomik	Phomopsis spp.	0.5889	3/3	kandidat_baru	Sekuensing metagenomik -[DETECTS]-> Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Phomopsis spp.
+DETECTS	9	PCR real-time (qPCR)	Phomopsis spp.	0.5833	3/3	kandidat_baru	PCR real-time (qPCR) -[DETECTS]-> Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Phomopsis spp.
+DETECTS	10	RNAscope (hibridisasi in situ)	Fitoplasma	0.5417	3/3	jalur_relasi_negatif	RNAscope (hibridisasi in situ) -[DETECTS]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+DETECTS	11	PCR real-time (qPCR)	Botryosphaeria spp.	0.5333	3/3	kandidat_baru	PCR real-time (qPCR) -[DETECTS]-> Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Botryosphaeria spp.
+DETECTS	12	PCR real-time (qPCR)	Ceratobasidium ramicola	0.5139	3/3	kandidat_baru	
+DETECTS	13	PCR	Botryosphaeria spp.	0.5139	3/3	kandidat_baru	PCR -[DETECTS]-> Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Botryosphaeria spp.
+DETECTS	14	Sekuensing metagenomik	Lasiodiplodia theobromae	0.5056	2/3	jalur_relasi_negatif	Sekuensing metagenomik -[DETECTS]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+DETECTS	15	Transkriptomik jaringan batang	Lasiodiplodia theobromae	0.4722	3/3	jalur_relasi_negatif	Transkriptomik jaringan batang -[DETECTS]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+COLONIZES	1	Ceratobasidium sp. (VSD AS)	Epidermis batang	0.9167	3/3	kandidat_baru	Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[COLONIZES]-> Epidermis batang
+COLONIZES	2	Rhizoctonia theobromae	Bekas duduk daun	0.7917	3/3	kandidat_baru	
+COLONIZES	3	Ceratobasidium sp. (VSD AS)	Xilem	0.75	3/3	kandidat_baru	Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[COLONIZES]-> Xilem
+COLONIZES	4	Rhizoctonia theobromae	Batang bawah	0.7431	3/3	kandidat_baru	
+COLONIZES	5	Rhizoctonia theobromae	Daun muda kakao	0.7292	3/3	kandidat_baru	Rhizoctonia theobromae -[PENETRATES]-> Daun muda kakao
+COLONIZES	6	Rhizoctonia theobromae	Batang atas	0.7	3/3	kandidat_baru	
+COLONIZES	7	Rhizoctonia theobromae	Jaringan kakao	0.6349	3/3	kandidat_baru	
+COLONIZES	8	Lasiodiplodia theobromae	Xilem	0.6042	3/3	jalur_relasi_negatif	Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae -[COLONIZES]-> Xilem
+COLONIZES	9	Rhizoctonia theobromae	Daun kakao	0.6028	3/3	kandidat_baru	
+COLONIZES	10	Rhizoctonia theobromae	Ranting kakao	0.5794	3/3	kandidat_baru	
+COLONIZES	11	Rhizoctonia theobromae	Batang kakao	0.578	3/3	kandidat_baru	
+COLONIZES	12	Fitoplasma	Xilem	0.5208	3/3	jalur_relasi_negatif	Fitoplasma <-[CAUSE_NOT_SUPPORTED]- Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae -[COLONIZES]-> Xilem
+COLONIZES	13	Lasiodiplodia theobromae	Epidermis batang	0.5185	3/3	jalur_relasi_negatif	Lasiodiplodia theobromae <-[NOT_SAME_AS]- Rhizoctonia theobromae -[COLONIZES]-> Epidermis batang
+COLONIZES	14	Botryosphaeria spp.	Batang bawah	0.4421	2/3	kandidat_baru	
+COLONIZES	15	Phomopsis spp.	Batang bawah	0.4365	2/3	kandidat_baru	
+CAN_CARRY	1	Biji kakao	Rhizoctonia theobromae	1.0	3/3	jalur_relasi_negatif	Biji kakao -[TRANSMISSION_NOT_DEMONSTRATED_FOR]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae
+CAN_CARRY	2	Bahan vegetatif kakao	Lasiodiplodia theobromae	0.7917	3/3	jalur_relasi_negatif	Bahan vegetatif kakao -[CAN_CARRY]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+CAN_CARRY	3	Bibit kakao	Lasiodiplodia theobromae	0.7833	3/3	jalur_relasi_negatif	Bibit kakao -[CAN_CARRY]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+CAN_CARRY	4	Klon kakao	Rhizoctonia theobromae	0.7222	3/3	kandidat_baru	
+CAN_CARRY	5	Bahan sambungan kakao	Rhizoctonia theobromae	0.6944	3/3	kandidat_baru	
+CAN_CARRY	6	Stek batang singkong	Lasiodiplodia theobromae	0.625	3/3	jalur_relasi_negatif	Stek batang singkong -[CAN_CARRY]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+CAN_CARRY	7	Kakao bergejala VSD	Rhizoctonia theobromae	0.625	3/3	kandidat_baru	
+CAN_CARRY	8	Bibit kakao	Fitoplasma	0.6071	3/3	jalur_relasi_negatif	Bibit kakao -[CAN_CARRY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+CAN_CARRY	9	Kakao muda di samping singkong bergejala CWBD (Guyana Prancis)	Rhizoctonia theobromae	0.6	3/3	kandidat_baru	Kakao muda di samping singkong bergejala CWBD (Guyana Prancis) -[TESTED_POSITIVE_FOR]-> Rhizoctonia theobromae
+CAN_CARRY	10	Biji kakao	Lasiodiplodia theobromae	0.4778	3/3	jalur_relasi_negatif	Biji kakao -[TRANSMISSION_NOT_DEMONSTRATED_FOR]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+CAN_CARRY	11	Stek batang singkong	Fitoplasma	0.45	3/3	jalur_relasi_negatif	Stek batang singkong -[CAN_CARRY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+CAN_CARRY	12	Biji kakao	Fitoplasma	0.4306	3/3	kandidat_baru	
+CAN_CARRY	13	Bahan vegetatif kakao	Fitoplasma	0.4083	3/3	jalur_relasi_negatif	Bahan vegetatif kakao -[CAN_CARRY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+CAN_CARRY	14	Klon kakao	Lasiodiplodia theobromae	0.3944	3/3	kandidat_baru	
+CAN_CARRY	15	Bahan sambungan kakao	Lasiodiplodia theobromae	0.3472	3/3	kandidat_baru	
+SHOWED_RESISTANCE_TO	1	Klon 26	VSD	0.875	3/3	kandidat_baru	
+SHOWED_RESISTANCE_TO	2	ICCRI03	VSD tanaman hias berkayu (AS)	0.7778	3/3	kandidat_baru	ICCRI03 -[SHOWED_RESISTANCE_TO]-> VSD -[HAS_SYMPTOM]-> Garis cokelat xilem <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS)
+SHOWED_RESISTANCE_TO	3	M-04	VSD	0.7556	3/3	bertentangan_dengan_klaim	M-04 -[MORE_SUSCEPTIBLE_TO]-> VSD
+SHOWED_RESISTANCE_TO	4	Sulawesi 1	Cassava witches' broom disease	0.7292	3/3	kandidat_baru	Sulawesi 1 -[SHOWED_RESISTANCE_TO]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+SHOWED_RESISTANCE_TO	5	BB-01	VSD	0.7	3/3	kandidat_baru	
+SHOWED_RESISTANCE_TO	6	Scavina 6	VSD	0.6722	3/3	kandidat_baru	Scavina 6 <-[HAS_PARENT]- ICCRI03 -[SHOWED_RESISTANCE_TO]-> VSD
+SHOWED_RESISTANCE_TO	7	GeniJ	Cassava witches' broom disease	0.6444	3/3	kandidat_baru	GeniJ -[SHOWED_RESISTANCE_TO]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+SHOWED_RESISTANCE_TO	8	RB	VSD	0.6389	3/3	kandidat_baru	
+SHOWED_RESISTANCE_TO	9	ICCRI03	Cassava witches' broom disease	0.6389	3/3	kandidat_baru	ICCRI03 -[SHOWED_RESISTANCE_TO]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+SHOWED_RESISTANCE_TO	10	MCC-01	VSD	0.5833	3/3	bertentangan_dengan_klaim	MCC-01 -[MORE_SUSCEPTIBLE_TO]-> VSD
+SHOWED_RESISTANCE_TO	11	M-05	Cassava witches' broom disease	0.581	3/3	kandidat_baru	M-05 -[SHOWED_RESISTANCE_TO]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+SHOWED_RESISTANCE_TO	12	PBC123	Cassava witches' broom disease	0.5694	3/3	kandidat_baru	PBC123 -[SHOWED_RESISTANCE_TO]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+SHOWED_RESISTANCE_TO	13	PBC123	VSD tanaman hias berkayu (AS)	0.5625	3/3	kandidat_baru	PBC123 -[SHOWED_RESISTANCE_TO]-> VSD -[HAS_SYMPTOM]-> Garis cokelat xilem <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS)
+SHOWED_RESISTANCE_TO	14	KW617	Cassava witches' broom disease	0.5222	3/3	kandidat_baru	KW617 -[SHOWED_RESISTANCE_TO]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+SHOWED_RESISTANCE_TO	15	GeniJ	VSD tanaman hias berkayu (AS)	0.4821	3/3	kandidat_baru	GeniJ -[SHOWED_RESISTANCE_TO]-> VSD -[HAS_SYMPTOM]-> Garis cokelat xilem <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS)
+RECOMMENDED_FOR	1	Protokol karantina tumbuhan	VSD tanaman hias berkayu (AS)	0.8889	3/3	kandidat_baru	Protokol karantina tumbuhan -[RECOMMENDED_FOR]-> Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS)
+RECOMMENDED_FOR	2	Fungisida sistemik	VSD	0.7667	3/3	kandidat_baru	
+RECOMMENDED_FOR	3	Pangkasan sanitasi	Cassava witches' broom disease	0.7269	3/3	kandidat_baru	Pangkasan sanitasi -[RECOMMENDED_FOR]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+RECOMMENDED_FOR	4	Pembongkaran dan pembakaran tanaman terinfeksi	VSD	0.7056	3/3	kandidat_baru	Pembongkaran dan pembakaran tanaman terinfeksi -[RECOMMENDED_FOR]-> Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD
+RECOMMENDED_FOR	5	Bahan tanam bebas Ceratobasidium	VSD	0.6556	3/3	kandidat_baru	Bahan tanam bebas Ceratobasidium -[RECOMMENDED_FOR]-> Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD
+RECOMMENDED_FOR	6	Karantina antara	Cassava witches' broom disease	0.6556	3/3	kandidat_baru	Karantina antara -[RECOMMENDED_FOR]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+RECOMMENDED_FOR	7	Sanitasi alat pertanian	VSD	0.6435	3/3	kandidat_baru	Sanitasi alat pertanian -[RECOMMENDED_FOR]-> Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD
+RECOMMENDED_FOR	8	Pembongkaran dan pembakaran tanaman terinfeksi	Mati ranting kakao	0.6389	3/3	kandidat_baru	
+RECOMMENDED_FOR	9	Kompos sisa tanaman	Cassava witches' broom disease	0.6296	3/3	kandidat_baru	Kompos sisa tanaman -[REDUCED_INCIDENCE_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+RECOMMENDED_FOR	10	Kocoran tanah	Cassava witches' broom disease	0.6152	3/3	jalur_relasi_negatif	Kocoran tanah -[NO_CONTROL_OBSERVED_FOR]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+RECOMMENDED_FOR	11	Metabolit Trichoderma	Cassava witches' broom disease	0.5611	3/3	kandidat_baru	
+RECOMMENDED_FOR	12	Sanitasi alat pertanian	VSD tanaman hias berkayu (AS)	0.5556	3/3	kandidat_baru	Sanitasi alat pertanian -[RECOMMENDED_FOR]-> Cassava witches' broom disease -[HAS_SYMPTOM]-> Kematian tanaman <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS)
+RECOMMENDED_FOR	13	Penyemprotan daun	Cassava witches' broom disease	0.5446	3/3	jalur_relasi_negatif	Penyemprotan daun -[NO_CONTROL_OBSERVED_FOR]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+RECOMMENDED_FOR	14	Protokol karantina tumbuhan	Mati ranting kakao	0.5119	3/3	kandidat_baru	
+RECOMMENDED_FOR	15	Kombinasi Trichoderma dan kompos	Cassava witches' broom disease	0.4988	3/3	kandidat_baru	Kombinasi Trichoderma dan kompos -[REDUCED_INCIDENCE_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_INCIDENCE_OF	1	T. asperellum sebagai elisitor ketahanan sistemik	VSD	0.9167	3/3	bertentangan_dengan_klaim	T. asperellum sebagai elisitor ketahanan sistemik -[NO_CONTROL_OBSERVED_FOR]-> VSD
+REDUCED_INCIDENCE_OF	2	Propikonazol	Cassava witches' broom disease	0.75	3/3	kandidat_baru	Propikonazol -[REDUCED_INCIDENCE_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_INCIDENCE_OF	3	Fungisida sistemik	VSD	0.7278	3/3	kandidat_baru	
+REDUCED_INCIDENCE_OF	4	Perendaman entres dengan T. asperellum saat sambung samping	VSD tanaman hias berkayu (AS)	0.6583	3/3	kandidat_baru	Perendaman entres dengan T. asperellum saat sambung samping -[REDUCED_INCIDENCE_OF]-> VSD -[HAS_SYMPTOM]-> Garis cokelat xilem <-[HAS_SYMPTOM]- VSD tanaman hias berkayu (AS)
+REDUCED_INCIDENCE_OF	5	Metabolit Trichoderma	VSD	0.6528	3/3	kandidat_baru	
+REDUCED_INCIDENCE_OF	6	Metabolit T. amazonicum LP3	VSD	0.6183	3/3	kandidat_baru	Metabolit T. amazonicum LP3 -[REDUCED_SEVERITY_OF]-> VSD
+REDUCED_INCIDENCE_OF	7	Pembongkaran dan pembakaran tanaman terinfeksi	VSD	0.6153	3/3	kandidat_baru	Pembongkaran dan pembakaran tanaman terinfeksi -[RECOMMENDED_FOR]-> Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD
+REDUCED_INCIDENCE_OF	8	Kompos sisa tanaman	Cassava witches' broom disease	0.6019	3/3	kandidat_baru	Kompos sisa tanaman -[REDUCED_INCIDENCE_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_INCIDENCE_OF	9	Metabolit T. virens LP1	VSD	0.5972	3/3	kandidat_baru	Metabolit T. virens LP1 -[REDUCED_SEVERITY_OF]-> VSD
+REDUCED_INCIDENCE_OF	10	Perendaman entres dengan T. asperellum saat sambung samping	Cassava witches' broom disease	0.5833	3/3	kandidat_baru	Perendaman entres dengan T. asperellum saat sambung samping -[REDUCED_INCIDENCE_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_INCIDENCE_OF	11	Inokulasi elisitor bakteri	VSD	0.5707	3/3	kandidat_baru	Inokulasi elisitor bakteri -[REDUCED_SEVERITY_OF]-> VSD
+REDUCED_INCIDENCE_OF	12	Penyemprotan daun	VSD	0.5661	3/3	bertentangan_dengan_klaim	Penyemprotan daun -[NO_CONTROL_OBSERVED_FOR]-> VSD
+REDUCED_INCIDENCE_OF	13	Kocoran tanah	VSD	0.563	3/3	bertentangan_dengan_klaim	Kocoran tanah -[NO_CONTROL_OBSERVED_FOR]-> VSD
+REDUCED_INCIDENCE_OF	14	Pangkasan sanitasi	VSD	0.5619	3/3	kandidat_baru	Pangkasan sanitasi -[RECOMMENDED_FOR]-> VSD
+REDUCED_INCIDENCE_OF	15	Kombinasi Trichoderma dan kompos	Cassava witches' broom disease	0.5516	3/3	kandidat_baru	Kombinasi Trichoderma dan kompos -[REDUCED_INCIDENCE_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_SEVERITY_OF	1	Perlakuan T. harzianum	Cassava witches' broom disease	0.8452	3/3	kandidat_baru	Perlakuan T. harzianum -[REDUCED_SEVERITY_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_SEVERITY_OF	2	Metabolit Trichoderma	VSD	0.7389	3/3	kandidat_baru	
+REDUCED_SEVERITY_OF	3	Kocoran tanah	VSD	0.709	3/3	bertentangan_dengan_klaim	Kocoran tanah -[NO_CONTROL_OBSERVED_FOR]-> VSD
+REDUCED_SEVERITY_OF	4	Perendaman entres dengan T. asperellum saat sambung samping	VSD	0.6934	3/3	kandidat_baru	Perendaman entres dengan T. asperellum saat sambung samping -[REDUCED_INCIDENCE_OF]-> VSD
+REDUCED_SEVERITY_OF	5	T. asperellum sebagai elisitor ketahanan sistemik	VSD	0.6786	3/3	bertentangan_dengan_klaim	T. asperellum sebagai elisitor ketahanan sistemik -[NO_CONTROL_OBSERVED_FOR]-> VSD
+REDUCED_SEVERITY_OF	6	Metabolit T. virens LP1	Cassava witches' broom disease	0.6389	3/3	kandidat_baru	Metabolit T. virens LP1 -[REDUCED_SEVERITY_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_SEVERITY_OF	7	Inokulasi elisitor bakteri	Cassava witches' broom disease	0.6296	3/3	kandidat_baru	Inokulasi elisitor bakteri -[REDUCED_SEVERITY_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_SEVERITY_OF	8	Fungisida sistemik	VSD	0.6263	3/3	kandidat_baru	
+REDUCED_SEVERITY_OF	9	Metabolit T. amazonicum LP3	Cassava witches' broom disease	0.6239	3/3	kandidat_baru	Metabolit T. amazonicum LP3 -[REDUCED_SEVERITY_OF]-> VSD -[CAUSED_BY]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease
+REDUCED_SEVERITY_OF	10	Kombinasi Trichoderma dan kompos	VSD	0.5915	3/3	kandidat_baru	Kombinasi Trichoderma dan kompos -[REDUCED_INCIDENCE_OF]-> VSD
+REDUCED_SEVERITY_OF	11	Kompos sisa tanaman	VSD	0.5889	3/3	kandidat_baru	Kompos sisa tanaman -[REDUCED_INCIDENCE_OF]-> VSD
+REDUCED_SEVERITY_OF	12	Pangkasan sanitasi	VSD	0.5861	3/3	kandidat_baru	Pangkasan sanitasi -[RECOMMENDED_FOR]-> VSD
+REDUCED_SEVERITY_OF	13	Karantina antara	VSD	0.5849	3/3	kandidat_baru	Karantina antara -[RECOMMENDED_FOR]-> VSD
+REDUCED_SEVERITY_OF	14	Penyemprotan daun	VSD	0.5792	3/3	bertentangan_dengan_klaim	Penyemprotan daun -[NO_CONTROL_OBSERVED_FOR]-> VSD
+REDUCED_SEVERITY_OF	15	Bahan tanam bebas Ceratobasidium	VSD	0.5786	3/3	kandidat_baru	Bahan tanam bebas Ceratobasidium -[RECOMMENDED_FOR]-> Cassava witches' broom disease -[ASSOCIATED_WITH_ORGANISM]-> Rhizoctonia theobromae <-[CAUSED_BY]- VSD
+PATHWAY_FOR	1	Alat pangkas dan sambung	Rhizoctonia theobromae	1.0	3/3	kandidat_baru	Alat pangkas dan sambung -[SUSPECTED_PATHWAY_FOR]-> Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae
+PATHWAY_FOR	2	Perdagangan dan perpindahan bahan tanam jarak jauh	Ceratobasidium sp. (VSD AS)	0.8056	3/3	kandidat_baru	Perdagangan dan perpindahan bahan tanam jarak jauh -[SUSPECTED_PATHWAY_FOR]-> Ceratobasidium sp. (VSD AS)
+PATHWAY_FOR	3	Perdagangan dan perpindahan bahan tanam jarak jauh	Lasiodiplodia theobromae	0.8056	3/3	jalur_relasi_negatif	Perdagangan dan perpindahan bahan tanam jarak jauh -[PATHWAY_FOR]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+PATHWAY_FOR	4	Penyambungan (grafting)	Rhizoctonia theobromae	0.7222	3/3	tersirat_relasi_lebih_kuat	Penyambungan (grafting) -[CAN_TRANSMIT]-> Rhizoctonia theobromae
+PATHWAY_FOR	5	Perpindahan bahan tanam	Rhizoctonia theobromae	0.6944	3/3	kandidat_baru	
+PATHWAY_FOR	6	Perdagangan dan perpindahan bahan tanam jarak jauh	Fitoplasma	0.6111	3/3	jalur_relasi_negatif	Perdagangan dan perpindahan bahan tanam jarak jauh -[PATHWAY_FOR]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+PATHWAY_FOR	7	Perdagangan dan perpindahan bahan tanam jarak jauh	Phomopsis spp.	0.5278	3/3	kandidat_baru	Perdagangan dan perpindahan bahan tanam jarak jauh -[SUSPECTED_PATHWAY_FOR]-> Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Phomopsis spp.
+PATHWAY_FOR	8	Perdagangan dan perpindahan bahan tanam jarak jauh	Botryosphaeria spp.	0.5167	3/3	kandidat_baru	Perdagangan dan perpindahan bahan tanam jarak jauh -[SUSPECTED_PATHWAY_FOR]-> Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Botryosphaeria spp.
+PATHWAY_FOR	9	Penyambungan (grafting)	Lasiodiplodia theobromae	0.4861	3/3	jalur_relasi_negatif	Penyambungan (grafting) -[CAN_TRANSMIT]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+PATHWAY_FOR	10	Alat pangkas dan sambung	Lasiodiplodia theobromae	0.4722	3/3	jalur_relasi_negatif	Alat pangkas dan sambung -[SUSPECTED_PATHWAY_FOR]-> Ceratobasidium sp. (VSD AS) -[PHYLOGENETICALLY_CLOSE_TO]-> Rhizoctonia theobromae -[NOT_SAME_AS]-> Lasiodiplodia theobromae
+PATHWAY_FOR	11	Alat pangkas dan sambung	Ceratobasidium sp. (VSD AS)	0.4306	3/3	kandidat_baru	Alat pangkas dan sambung -[SUSPECTED_PATHWAY_FOR]-> Ceratobasidium sp. (VSD AS)
+PATHWAY_FOR	12	Penyambungan (grafting)	Fitoplasma	0.4028	2/3	jalur_relasi_negatif	Penyambungan (grafting) -[CAN_TRANSMIT]-> Rhizoctonia theobromae <-[ASSOCIATED_WITH_ORGANISM]- Cassava witches' broom disease -[CAUSE_NOT_SUPPORTED]-> Fitoplasma
+PATHWAY_FOR	13	Perdagangan dan perpindahan bahan tanam jarak jauh	Ceratobasidium ramicola	0.4028	3/3	kandidat_baru	
+PATHWAY_FOR	14	Alat pangkas dan sambung	Ceratobasidium ramicola	0.396	3/3	kandidat_baru	
+PATHWAY_FOR	15	Alat pangkas dan sambung	Phomopsis spp.	0.3905	3/3	kandidat_baru	Alat pangkas dan sambung -[SUSPECTED_PATHWAY_FOR]-> Ceratobasidium sp. (VSD AS) <-[ASSOCIATED_WITH_ORGANISM]- VSD tanaman hias berkayu (AS) <-[SECONDARY_COLONIZER_IN]- Phomopsis spp.

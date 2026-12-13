@@ -1,0 +1,27 @@
+[qa] resuming with 45 A rows and 0 B rows
+[qa-A] split 3: 13 questions (385s)
+[qa-A] split 4: 16 questions (798s)
+[qa-B] 10/38 questions (1057s)
+[qa-B] 20/38 questions (1303s)
+[qa-B] 30/38 questions (1509s)
+[qa-B] 38 questions (1672s)
+{
+ "A_none_hit": 0.47297297297297297,
+ "A_kg_hit": 0.24324324324324326,
+ "A_kg+kge_hit": 0.7837837837837838,
+ "A_oracle_hit": 0.9459459459459459,
+ "A_n": 74,
+ "A_gold_in_top5": 0.7837837837837838,
+ "A_kge_new_hits": 43,
+ "A_kge_new_hits_hedged": 43,
+ "B_none_hit": 0.02631578947368421,
+ "B_none_recall": 0.02631578947368421,
+ "B_none_cites": 0.0,
+ "B_vector_hit": 0.6842105263157895,
+ "B_vector_recall": 0.662280701754386,
+ "B_vector_cites": 0.7105263157894737,
+ "B_graph_hit": 1.0,
+ "B_graph_recall": 1.0,
+ "B_graph_cites": 0.9210526315789473,
+ "B_n": 38
+}

@@ -1,0 +1,4 @@
+device=cuda (NVIDIA GeForce RTX 5060 Ti) entities=233 relations=55 semantic=291 background=232
+[ablation] 10/16 (231s)
+[ablation] RotatE: typed MRR curated-only 0.732 -> with enrichment 0.741 (n=16)
+done in 365s

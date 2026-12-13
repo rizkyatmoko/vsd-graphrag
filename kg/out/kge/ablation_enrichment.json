@@ -1,0 +1,331 @@
+{
+ "model": "RotatE",
+ "config": {
+  "model": "RotatE",
+  "embedding_dim": 32,
+  "lr": 0.005954553793888988,
+  "batch_size": 128,
+  "loss": "ce",
+  "label_smoothing": 0.0,
+  "n3": 0.001,
+  "weight_decay": 1e-06
+ },
+ "epochs": 360,
+ "seeds": [
+  11,
+  12
+ ],
+ "n_heldout": 16,
+ "summary": {
+  "typed_rr": {
+   "curated_only": 0.7316592261904762,
+   "curated_plus_enrichment": 0.7406622023809524,
+   "diff": 0.009002976190476193,
+   "ci95": [
+    -0.054389880952380946,
+    0.07829055059523787
+   ],
+   "better": 4,
+   "worse": 5,
+   "same": 7
+  },
+  "raw_rr": {
+   "curated_only": 0.5341842223981941,
+   "curated_plus_enrichment": 0.5696737800239081,
+   "diff": 0.035489557625714,
+   "ci95": [
+    -0.02479577150649185,
+    0.10218881262179424
+   ],
+   "better": 8,
+   "worse": 5,
+   "same": 3
+  },
+  "typed_hits3": {
+   "curated_only": 0.875,
+   "curated_plus_enrichment": 0.890625,
+   "diff": 0.015625,
+   "ci95": [
+    0.0,
+    0.046875
+   ],
+   "better": 1,
+   "worse": 0,
+   "same": 15
+  }
+ },
+ "per_triple": [
+  {
+   "triple": [
+    "vsd",
+    "CAUSED_BY",
+    "rt"
+   ],
+   "curated_only": {
+    "typed_rr": 0.5,
+    "raw_rr": 0.5,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.875,
+    "raw_rr": 0.875,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "vsd",
+    "HAS_SYMPTOM",
+    "necrosis"
+   ],
+   "curated_only": {
+    "typed_rr": 0.75,
+    "raw_rr": 0.75,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.75,
+    "raw_rr": 0.75,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "vsd",
+    "HAS_SYMPTOM",
+    "streak"
+   ],
+   "curated_only": {
+    "typed_rr": 0.75,
+    "raw_rr": 0.75,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.875,
+    "raw_rr": 0.875,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "kw617",
+    "SHOWED_RESISTANCE_TO",
+    "vsd"
+   ],
+   "curated_only": {
+    "typed_rr": 0.875,
+    "raw_rr": 0.875,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.7083333333333333,
+    "raw_rr": 0.7083333333333333,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "iccri03",
+    "SHOWED_RESISTANCE_TO",
+    "vsd"
+   ],
+   "curated_only": {
+    "typed_rr": 0.7083333333333333,
+    "raw_rr": 0.7083333333333333,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.7083333333333333,
+    "raw_rr": 0.7083333333333333,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "kw617",
+    "HAS_PARENT",
+    "s1"
+   ],
+   "curated_only": {
+    "typed_rr": 0.2375,
+    "raw_rr": 0.21666666666666667,
+    "typed_hits3": 0.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.2375,
+    "raw_rr": 0.2375,
+    "typed_hits3": 0.0
+   }
+  },
+  {
+   "triple": [
+    "m05",
+    "SHOWED_RESISTANCE_TO",
+    "vsd"
+   ],
+   "curated_only": {
+    "typed_rr": 1.0,
+    "raw_rr": 1.0,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 1.0,
+    "raw_rr": 1.0,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "s1",
+    "SHOWED_RESISTANCE_TO",
+    "vsd"
+   ],
+   "curated_only": {
+    "typed_rr": 1.0,
+    "raw_rr": 1.0,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.875,
+    "raw_rr": 0.875,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "m05",
+    "NO_SIGNIFICANT_REDUCTION_FOR",
+    "vsd"
+   ],
+   "curated_only": {
+    "typed_rr": 0.8333333333333333,
+    "raw_rr": 0.8333333333333333,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 1.0,
+    "raw_rr": 1.0,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "s1",
+    "NO_SIGNIFICANT_REDUCTION_FOR",
+    "vsd"
+   ],
+   "curated_only": {
+    "typed_rr": 0.75,
+    "raw_rr": 0.75,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.7083333333333333,
+    "raw_rr": 0.7083333333333333,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "propiconazole",
+    "REDUCED_INCIDENCE_OF",
+    "vsd"
+   ],
+   "curated_only": {
+    "typed_rr": 0.5857142857142856,
+    "raw_rr": 0.5857142857142856,
+    "typed_hits3": 0.5
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.5714285714285714,
+    "raw_rr": 0.5714285714285714,
+    "typed_hits3": 0.5
+   }
+  },
+  {
+   "triple": [
+    "propiconazole",
+    "NO_CURATIVE_EFFECT_FOR",
+    "vsd"
+   ],
+   "curated_only": {
+    "typed_rr": 1.0,
+    "raw_rr": 0.05336956521739131,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.75,
+    "raw_rr": 0.18229166666666663,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "cas0321",
+    "ISOLATE_OF",
+    "lt"
+   ],
+   "curated_only": {
+    "typed_rr": 0.75,
+    "raw_rr": 0.0296830323353797,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.75,
+    "raw_rr": 0.15673076923076923,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "cas0321",
+    "INDUCED_SYMPTOM",
+    "streak"
+   ],
+   "curated_only": {
+    "typed_rr": 0.5916666666666667,
+    "raw_rr": 0.024189078465394254,
+    "typed_hits3": 0.5
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.6666666666666667,
+    "raw_rr": 0.09210526315789473,
+    "typed_hits3": 0.75
+   }
+  },
+  {
+   "triple": [
+    "other_dieback",
+    "CAUSED_BY",
+    "lt"
+   ],
+   "curated_only": {
+    "typed_rr": 0.5,
+    "raw_rr": 0.3833333333333333,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.5,
+    "raw_rr": 0.2558139534883721,
+    "typed_hits3": 1.0
+   }
+  },
+  {
+   "triple": [
+    "rt",
+    "NOT_SAME_AS",
+    "lt"
+   ],
+   "curated_only": {
+    "typed_rr": 0.875,
+    "raw_rr": 0.08732492997198879,
+    "typed_hits3": 1.0
+   },
+   "curated_plus_enrichment": {
+    "typed_rr": 0.875,
+    "raw_rr": 0.1189102564102564,
+    "typed_hits3": 1.0
+   }
+  }
+ ]
+}
